@@ -1,0 +1,70 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-16T01:40:41 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-16T01:40:41	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=196.2738832+-6.4404431&-c.rs=6&-out.max=25&-out.add=_r&-sort=_r&-source=VII%2F292	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=196.273883-06.440443,rs=6.	
+#Constraint -source=VII/292
+
+#RESOURCE=yCat_7292
+#Name: VII/292
+#Title: DESI Legacy Imaging Surveys DR8 photometric redshifts (Duncan, 2022)
+#INFO	ivoid=ivo://cds.vizier/vii/292	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/vii/292	    IVOID of underlying data collection
+#INFO	creator=Duncan K.J.	    First author or institution
+#INFO	cites=bibcode:2022MNRAS.512.3662D	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VII/292	    Dataset landing page
+#INFO	publication_date=2025-06-18	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	VII_292_north:
+#Name: VII/292/north
+#Title: Legacy Surveys DR8 North Photometric Redshifts catalog (323 213 867 sources)
+#Column	_r	(F5.3)	Distance from center (196.273883200000-06.440443100000)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	id	(I16)	Unique object identifier combining release, brickid and objid (id)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F16.12)	Right Ascension (J2000.0) (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F16.12)	Declination (J2000.0) (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	release	(I4)	LS DR8 release number - denoting the camera and filter set used (release)	[ucd=instr.setup;instr.filter]
+#Column	brickid	(I6)	LS DR8 brick number (brickid)	[ucd=meta.id]
+#Column	objid	(I5)	LS DR 8 catalogue object number within this brick (objid)	[ucd=meta.id]
+#Column	type	(A4)	Optical morphological model: PSF, REX, DEV, EXP or COMP (type) (1)	[ucd=src.morph.type;meta.modelled]
+#Column	pstar	(F6.3)	? Star likelihood based on colours from GMM star-QSO classification (pstar)	[ucd=stat.likelihood]
+#Column	gmmcomp	(A2)	Best-matching GMM component used to derive photo-z estimate (gmmcomp)	[ucd=stat.param]
+#Column	zphot	(F6.3)	Photo-z estimate - mean of the normally distributed photo-z posterior (zphot)	[ucd=src.redshift.phot]
+#Column	e_zphot	(F6.3)	? Uncertainty on zphot - standard deviation of the normally distributed photo-z posterior (zphot_err)	[ucd=stat.error]
+#Column	fclean	(I1)	? Photometry reliability flag, =1 for sources free of blending or imaging artefacts (flag_clean)	[ucd=meta.code]
+#Column	fqual	(I1)	Photo-z reliability flag, =1 for sources expected to have well-constrained estimates and 'flag_clean = 1' (flag_qual)	[ucd=meta.code.qual]
+#Table	VII_292_south:
+#Name: VII/292/south
+#Title: Legacy Surveys DR8 South Photometric Redshifts catalog (1 252 523 992 sources)
+#Column	_r	(F5.3)	Distance from center (196.273883200000-06.440443100000)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	id	(I16)	Unique object identifier combining release, brickid and objid (id)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F16.12)	Right Ascension (J2000.0) (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F16.12)	Declination (J2000.0) (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	release	(I4)	LS DR8 release number - denoting the camera and filter set used (release)	[ucd=instr.setup;instr.filter]
+#Column	brickid	(I6)	LS DR8 brick number (brickid)	[ucd=meta.id]
+#Column	objid	(I5)	LS DR 8 catalogue object number within this brick (objid)	[ucd=meta.id]
+#Column	type	(A4)	Optical morphological model: PSF, REX, DEV, EXP or COMP (type) (1)	[ucd=src.morph.type;meta.modelled]
+#Column	pstar	(F6.3)	? Star likelihood based on colours from GMM star-QSO classification (pstar)	[ucd=stat.likelihood]
+#Column	gmmcomp	(A2)	Best-matching GMM component used to derive photo-z estimate (gmmcomp)	[ucd=stat.param]
+#Column	zphot	(F6.3)	Photo-z estimate - mean of the normally distributed photo-z posterior (zphot)	[ucd=src.redshift.phot]
+#Column	e_zphot	(F6.3)	? Uncertainty on zphot - standard deviation of the normally distributed photo-z posterior (zphot_err)	[ucd=stat.error]
+#Column	fclean	(I1)	? Photometry reliability flag, =1 for sources free of blending or imaging artefacts (flag_clean)	[ucd=meta.code]
+#Column	fqual	(I1)	Photo-z reliability flag, =1 for sources expected to have well-constrained estimates and 'flag_clean = 1' (flag_qual)	[ucd=meta.code.qual]
+_r	id	RAJ2000	DEJ2000	release	brickid	objid	type	pstar	gmmcomp	zphot	e_zphot	fclean	fqual
+arcsec	 	deg	deg	 	 	 	 	 	 	 	 	 	
+-----	----------------	----------------	----------------	----	------	-----	----	------	--	------	------	-	-
+0.010	8000293768004408	196.273884382435	-06.440445505505	8000	293768	 4408	DEV 	 0.002	D3	 0.567	 0.043	0	0
+3.890	8000293768004410	196.274726040749	-06.441125764017	8000	293768	 4410	REX 	 0.382	R7	 0.512	 0.179	0	0
+4.484	8000293768004409	196.273462947084	-06.441616591737	8000	293768	 4409	DEV 	 0.000	D9	 0.663	 0.055	1	1
+4.521	8000293768004411	196.272621779858	-06.440367062076	8000	293768	 4411	PSF 	 0.003	P1	 0.197	 0.242	0	0
+

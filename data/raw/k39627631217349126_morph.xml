@@ -1,0 +1,127 @@
+<?xml version="1.0"?>
+<VOTABLE xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.4">
+ <RESOURCE type="results">
+  <INFO name="QUERY_STATUS" value="OK">No errors detected in query preprocessing</INFO>
+  <TABLE>
+   <DESCRIPTION>Query result for:&#xA;select * from morx where ra BETWEEN 196.269690113 AND 196.278076372 AND dec BETWEEN -6.444609811 AND -6.436276477</DESCRIPTION>
+   <FIELD datatype="char" arraysize="*" name="__row"/>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id;meta.main" name="name">
+    <DESCRIPTION>Source Designation or Identification from Literature</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.ra;meta.main" precision="F6" name="ra">
+    <DESCRIPTION>Right Ascension</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.dec;meta.main" precision="F6" name="dec">
+    <DESCRIPTION>Declination</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.galactic.lon" precision="F6" name="lii">
+    <DESCRIPTION>Galactic Longitude</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.galactic.lat" precision="F6" name="bii">
+    <DESCRIPTION>Galactic Latitude</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="src.class" name="broad_type">
+    <DESCRIPTION>Classification of Object and Associations</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="mag" datatype="double" ucd="phot.mag;em.opt.R" precision="F2" name="rmag" width="5">
+    <DESCRIPTION>Red Optical Magnitude</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="mag" datatype="double" ucd="phot.mag;em.opt.B" precision="F2" name="bmag" width="5">
+    <DESCRIPTION>Blue Optical Magnitude</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.code;em.opt" name="optical_flags">
+    <DESCRIPTION>Flag Indicates Comment on Optical Object</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.code;instr.det.psf;em.opt.R" name="red_psf_flag">
+    <DESCRIPTION>Flag [-1nx] Indicates Red Optical PSF Class</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.code;instr.det.psf;em.opt.B" name="blue_psf_flag">
+    <DESCRIPTION>Flag [-1nx] Indicates Blue Optical PSF Class</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="src.redshift" precision="F3" name="redshift" width="6">
+    <DESCRIPTION>Redshift from the Literature</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.ref" name="ref_source">
+    <DESCRIPTION>Citation for Name</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.ref;src.redshift" name="ref_redshift">
+    <DESCRIPTION>Citation for Redshift</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="percent" datatype="short" ucd="stat.likelihood;em.radio;em.X-ray" name="radio_xray_likelihood" width="3">
+    <DESCRIPTION>Radio/X-Ray (RX) Association Likelihood</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD unit="percent" datatype="short" ucd="stat.probability" name="qso_prob" width="3">
+    <DESCRIPTION>Probability That This Object Is a QSO</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD unit="percent" datatype="short" ucd="stat.probability" name="galaxy_prob" width="3">
+    <DESCRIPTION>Probability That This Object Is a Galaxy</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD unit="percent" datatype="short" ucd="stat.probability" name="star_prob" width="3">
+    <DESCRIPTION>Probability That This Object Is a Star</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD unit="percent" datatype="short" ucd="stat.likelihood;em.radio" name="radio_likelihood" width="3">
+    <DESCRIPTION>Radio Association Likelihood</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD unit="percent" datatype="short" ucd="stat.likelihood;em.X-ray" name="xray_likelihood" width="3">
+    <DESCRIPTION>X-Ray Association Likelihood</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id.cross;em.X-ray" name="cxo_name">
+    <DESCRIPTION>Chandra X-Ray Detection Identification, If Any</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id.cross;em.X-ray" name="xmm_name">
+    <DESCRIPTION>XMM-Newton X-Ray Detection Identification, If Any</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id.cross;em.X-ray" name="swift_name">
+    <DESCRIPTION>Swift X-Ray Detection Identification, If Any</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id.cross;em.X-ray" name="rosat_or_xmmslew_name">
+    <DESCRIPTION>ROSAT/XMM-Slew X-Ray Detection Identification, If Any</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id.cross;em.radio" name="vlass_name">
+    <DESCRIPTION>VLASS Radio Detection Identification, If Any</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id.cross;em.radio" name="first_or_sumss_name">
+    <DESCRIPTION>First/SUMSS Radio Detection Identification, If Any</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id.cross;em.radio" name="lotss_name">
+    <DESCRIPTION>LoTSS Radio Detection Identification, If Any</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id.cross;em.radio" name="racs_name">
+    <DESCRIPTION>RACS Radio Detection Identification, If Any</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id.cross;em.radio" name="nvss_name">
+    <DESCRIPTION>NVSS Radio Detection Identification, If Any</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id" name="alt_name_1">
+    <DESCRIPTION>1st Radio Lobe Identification, If Any</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id" name="alt_name_2">
+    <DESCRIPTION>2nd Radio Lobe Identification, If Any</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcsec" datatype="short" ucd="phys.angSize" name="lobe_extent" width="3">
+    <DESCRIPTION>Sky Extent of Longer Lobe</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD datatype="short" ucd="src.class" name="class">
+    <DESCRIPTION>Browse Object Classification</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD datatype="double" name="__x_ra_dec"/>
+   <FIELD datatype="double" name="__y_ra_dec"/>
+   <FIELD datatype="double" name="__z_ra_dec"/>
+   <DATA>
+    <BINARY>
+     <STREAM encoding="base64">
+
+     </STREAM>
+    </BINARY>
+   </DATA>
+  </TABLE>
+ </RESOURCE>
+</VOTABLE>

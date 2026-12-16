@@ -1,0 +1,45 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-16T01:40:41 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-16T01:40:41	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=196.2738832+-6.4404431&-c.rs=6&-out.max=25&-out.add=_r&-sort=_r&-source=VII%2F290	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=196.273883-06.440443,rs=6.	
+#Constraint -source=VII/290
+
+#RESOURCE=yCat_7290
+#Name: VII/290
+#Title: The Million Quasars (Milliquas) catalogue, version 7.2 (Flesch, 2021)
+#INFO	ivoid=ivo://cds.vizier/vii/290	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/vii/290	    IVOID of underlying data collection
+#INFO	creator=Flesch E.W.	    First author or institution
+#INFO	cites=bibcode:2015PASA...32...10F	    Article or Data origin sources
+#INFO	journal=PASA	    Journal name
+#INFO	original_date=2015	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/VII/290	    Dataset landing page
+#INFO	publication_date=2024-02-13	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	VII_290_catalog:
+#Name: VII/290/catalog
+#Title: The catalogue (v7.2), 30-April-2021
+#Column	_r	(F5.3)	Distance from center (196.2738832-06.4404431)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	RAJ2000	(F11.7)	Right ascension J2000 (degrees) (1)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F11.7)	Declination J2000 (degrees) (1)	[ucd=pos.eq.dec;meta.main]
+#Column	Name	(A25)	ID from the literature, or J2000 (2)	[ucd=meta.id;meta.main]
+#Column	Type	(A4)	Classification of object, and associations (3)	[ucd=meta.code.class;src.class]
+#Column	Rmag	(F5.2)	? Red optical magnitude (4)	[ucd=phot.mag;em.opt.R]
+#Column	Bmag	(F5.2)	? Blue optical magnitude (4)	[ucd=phot.mag;em.opt.B]
+#Column	Comment	(A3)	Comment on optical object (5)	[ucd=meta.note;spect.dopplerVeloc.opt]
+#Column	R	(A1)	Red Optical PSF class (6)	[ucd=src.class.starGalaxy]
+#Column	B	(A1)	Blue Optical PSF class (6)	[ucd=src.class.starGalaxy]
+#Column	z	(F6.3)	? Redshift from the literature or estimated (7)	[ucd=src.redshift]
+#Column	Qpct	(I3)	? Probability that this object is a QSO (9)	[ucd=stat.fit.goodness]
+#Column	XName	(A22)	X-ray ID, if any (10)	[ucd=meta.id.assoc]
+#Column	RName	(A22)	Radio ID, if any (10)	[ucd=meta.id.assoc]

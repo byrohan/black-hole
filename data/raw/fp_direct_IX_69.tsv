@@ -1,0 +1,60 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-16T01:40:43 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-16T01:40:43	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=196.2738832+-6.4404431&-c.rs=6&-out.max=25&-out.add=_r&-sort=_r&-source=IX%2F69	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=196.273883-06.440443,rs=6.	
+#Constraint -source=IX/69
+
+#RESOURCE=yCat_9069
+#Name: IX/69
+#Title: XMM-Newton Serendipitous Source Catalogue 4XMM-DR13 (Webb+, 2023)
+#INFO	ivoid=ivo://cds.vizier/ix/69	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ix/69	    IVOID of underlying data collection
+#INFO	creator=Webb N.A.	    First author or institution
+#INFO	cites=bibcode:2020A&A...641A.136W	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2020	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/IX/69	    Dataset landing page
+#INFO	publication_date=2024-06-20	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H:	ICRS
+#Table	IX_69_xmm4d13s:
+#Name: IX/69/xmm4d13s
+#Title: The 4XMM-DR13 Catalog, "slim" version
+#Column	_r	(F5.3)	Distance from center (196.273883-06.440443)[ICRS]	[ucd=pos.angDistance]
+#Column	4XMM	(A16)	Unique source name (JHHMMSS.s+DDMMSS) (IAUNAME)	[ucd=meta.id;meta.main]
+#Column	RA_ICRS	(F10.6)	Mean source right ascension (ICRS) (SC_RA)	[ucd=pos.eq.ra;meta.main]
+#Column	DE_ICRS	(F10.6)	Mean source declination (ICRS) (SC_DEC)	[ucd=pos.eq.dec;meta.main]
+#Column	srcML	(D12.5)	Source detection likelihood (SC_DET_ML) (2)	[ucd=stat.likelihood;instr.saturation]
+#Column	Flux8	(D12.5)	Mean flux in 0.2-12keV band (SC_EP_8_FLUX)	[ucd=phot.flux;em.X-ray]
+#Column	e_Flux8	(D12.5)	Mean error on Flux8 (SC_EP_8_FLUX_ERR)	[ucd=stat.error]
+#Column	HR1	(F9.6)	[-1/1]? Hardness ratio, bands 1,2 (SC_HR1) (1)	[ucd=phot.flux;arith.ratio]
+#Column	HR2	(F9.6)	[-1/1]? Hardness ratio, bands 2,3 (SC_HR2) (1)	[ucd=phot.flux;arith.ratio]
+#Column	HR3	(F9.6)	[-1/1]? Hardness ratio, bands 3,4 (SC_HR3) (1)	[ucd=phot.flux;arith.ratio]
+#Column	HR4	(F9.6)	[-1/1]? Hardness ratio, bands 4,5 (SC_HR4) (1)	[ucd=phot.flux;arith.ratio]
+#Column	ext	(F9.6)	Total band extent (SC_EXTENT)	[ucd=phys.angSize]
+#Column	V	(I1)	[0/1] Variability flag (V=1) (SC_VAR_FLAG)	[ucd=meta.code;src.var]
+#Column	S	(I1)	[0/4] summary flag, 0=best (SC_SUM_FLAG) (5)	[ucd=meta.code.qual]
+#Column	Nd	(I2)	[1/90]? Number of detections (N_DETECTIONS)	[ucd=meta.number]
+#Column	uIRAP	(A54)	URL for details at IRAP (WEBPAGE_URL)	[ucd=meta.ref.url]
+#Column	xcatDB	(a6)	Show details from the Xcat-DB about that source	[ucd=meta.ref.url]
+#Table	IX_69_summary:
+#Name: IX/69/summary
+#Title: List of observations
+#Column	_r	(F5.3)	Distance from center (196.273883-06.440443)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	Rev	(A4)	[27/4207] Satellite revolution number (REVOLUT)	[ucd=meta.id]
+#Column	ObsID	(A10)	XMM Observation number (Cat. B/xmm) (OBS_ID)	[ucd=meta.id;meta.main]
+#Column	iODF	(A3)	[1/10] Data File (ODF) number (ODF_VERS)	[ucd=meta.software]
+#Column	RAJ2000	(F10.6)	field Right Ascension (J2000) (RA)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	field Declination (J2000) (DEC)	[ucd=pos.eq.dec;meta.main]
+#Column	PApnt	(F10.6)	Actual pointed position of the optical axis (PA_PNT)	[ucd=instr.offset]
+#Column	Target	(a19)	Target name (TARGET)	[ucd=meta.id]

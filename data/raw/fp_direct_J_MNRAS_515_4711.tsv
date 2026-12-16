@@ -1,0 +1,61 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-16T01:40:40 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-16T01:40:40	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=196.2738832+-6.4404431&-c.rs=6&-out.max=25&-out.add=_r&-sort=_r&-source=J%2FMNRAS%2F515%2F4711	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=196.273883-06.440443,rs=6.	
+#Constraint -source=J/MNRAS/515/4711
+
+#RESOURCE=yCat_75154711
+#Name: J/MNRAS/515/4711
+#Title: Source classifier with WISE * PS1 3{pi} DR2 (Beck+, 2022)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/515/4711	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/515/4711	    IVOID of underlying data collection
+#INFO	creator=Beck R.	    First author or institution
+#INFO	cites=bibcode:2022MNRAS.515.4711B	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2022	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/515/4711	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier/bg-g3-4k7	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-09-30	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_MNRAS_515_4711_wiseps1:
+#Name: J/MNRAS/515/4711/wiseps1
+#Title: Neural network source class and photometric z catalog from WISE All-Sky and PS1 3{pi} DR2
+#Column	_r	(F5.3)	Distance from center (196.27388320000-06.44044310000)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	PSI	(I18)	The main PS1 not unique source identifier should be used to match with other PS1 tables (objID)	[ucd=meta.id;meta.main]
+#Column	MeanRAdeg	(F14.11)	Right ascension from PS1 single-epoch detections weighted mean at the mean epoch given by epochMean (J2000) (raMean)	[ucd=pos.eq.ra]
+#Column	MeanDEdeg	(F14.11)	Declination from PS1 single-epoch detections weighted mean at the mean epoch given by epochMean (J2000) (decMean)	[ucd=pos.eq.dec]
+#Column	e_MeanRAdeg	(F11.6)	? Right ascension standard deviation from single-epoch detections (raMeanErr)	[ucd=stat.error]
+#Column	e_MeanDEdeg	(F11.6)	? Declination standard deviation from single-epoch detections (decMeanErr)	[ucd=stat.error]
+#Column	Sep	(D16.9)	The angular distance between the PS1 and WISE detections (distance_Deg)	[ucd=pos.angDistance]
+#Column	sigma	(D16.9)	The combined PS1-WISE astrometric uncertainty squared as used in section 3.1 (sqrErr_Arcsec)	[ucd=stat.error]
+#Column	B	(D16.9)	The Bayes factor likelihood ratio of the PS1-WISE cross-match as shown in equation 1 of the section 3.1 (BayesFactor)	[ucd=stat.likelihood]
+#Column	WISE	(I18)	Unique WISE identification number for the Catalog source (cntr) (1)	[ucd=meta.id.assoc]
+#Column	RAJ2000	(F15.11)	Right ascension of WISE with respect to the 2MASS PSC reference frame (J2000) (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F15.11)	Declination of WISE with respect to the 2MASS PSC reference frame (J2000) (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	e_RAJ2000	(F12.9)	1{sigma} uncertainty in right ascension coordinate (sigra)	[ucd=stat.error;pos.eq.ra]
+#Column	e_DEJ2000	(F12.9)	1{sigma} uncertainty in declination coordinate (sigdec)	[ucd=stat.error;pos.eq.dec]
+#Column	sigRADE	(F12.9)	The co-sigma of the equatorial position uncertainties e_RAdeg and e_DEdeg (sigradec) (2)	[ucd=stat.error]
+#Column	Class	(a6)	The class assigned to the source (class) (3)	[ucd=src.class]
+#Column	Galaxy	(F12.9)	The probability-like neural network output for the galaxy class (prob_Galaxy)	[ucd=stat.fit.goodness]
+#Column	Star	(F12.9)	The probability-like neural network output for the star class (prob_Star)	[ucd=stat.fit.goodness]
+#Column	QSO	(F12.9)	The probability-like neural network output for the quasar class (prob_QSO)	[ucd=stat.fit.goodness]
+#Column	f_Class	(I1)	The extrapolation flag for the classification (extrapolation_Class) (4)	[ucd=meta.code]
+#Column	cellID	(I5)	The identifier of the nearest SOM cell in the classification self organizing map SOM as in section 3.4 (cellID_Class)	[ucd=meta.id]
+#Column	zphot	(F11.6)	? The Monte-Carlo photometric redshift estimate z_{phot}_ (z_phot) (5)	[ucd=src.redshift]
+#Column	e_zphot	(F14.9)	? The calibrated redshift error estimate calibrated with A=1.986 as refered in section 3.5 and 4.2 (z_photErr)	[ucd=stat.error]
+#Column	zphot0	(F14.9)	The base photometric redshift estimate z_{phot,0}_ as refered in section 3.5 and 4.2 (z_phot0)	[ucd=src.redshift.phot]
+#Column	f_zphot0	(I4)	? The extrapolation flag for the photo-z estimation (extrapolation_Photoz) (6)	[ucd=meta.code]
+#Column	cellD	(F14.9)	? The distance to the nearest SOM cell centre in the photo-z self organizing map denoted d_{SOM}_ as in section 3.4 (cellDistance_Photoz)	[ucd=pos;arith.diff]
+#Column	cellIDz	(I5)	? The identifier of the nearest SOM cell in the photo-z self organizing map denoted as in section 3.4 (cellID_Photoz)	[ucd=meta.id;phys.atmol.crossSection;obs.field]
+#Column	Chambers+16	(a11)	Display the The Pan-STARRS release 1 (PS1) Survey - DR1 of Chambers et al. 2016arXiv161205560C, Cat. II/349	[ucd=meta.ref.url]
+#Column	Cutri+12	(a8)	Display the WISE All-Sky Data Release of Cutri et al. 2012wise.rept....1C, Cat. II/311	[ucd=meta.ref.url]

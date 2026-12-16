@@ -1,0 +1,123 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-16T01:40:43 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-16T01:40:43	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=196.2738832+-6.4404431&-c.rs=6&-out.max=25&-out.add=_r&-sort=_r&-source=IX%2F70	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=196.273883-06.440443,rs=6.	
+#Constraint -source=IX/70
+
+#RESOURCE=yCat_9070
+#Name: IX/70
+#Title: Chandra Source Catalog Release 2 (CSC 2.1) (Evans+, 2024)
+#INFO	ivoid=ivo://cds.vizier/ix/70	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/ix/70	    IVOID of underlying data collection
+#INFO	creator=Evans I.N.	    First author or institution
+#INFO	cites=bibcode:2024ApJS..274...22E	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2024	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/IX/70	    Dataset landing page
+#INFO	publication_date=2025-03-03	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Coosys	H:	ICRS
+#Table	IX_70_csc21mas:
+#Name: IX/70/csc21mas
+#Title: Chandra Source Catalog version 2.1
+#Column	_r	(F5.3)	Distance from center (196.27388320000 -6.44044310000)[ICRS]	[ucd=pos.angDistance]
+#Column	2CXO	(A22)	Source name, 2CXO JHHMMSS.s+DDMMSSAX (name)	[ucd=meta.id;meta.main]
+#Column	RAICRS	(F15.11)	? Source position, ICRS right ascension (ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DEICRS	(F15.11)	? Source position, ICRS declination (dec)	[ucd=pos.eq.dec;meta.main]
+#Column	r0	(F5.2)	? Major radius of the 95% confidence level position error ellipse (err_ellipse_r0)	[ucd=phys.angSize;pos.errorEllipse]
+#Column	r1	(F5.2)	? Minor radius of the 95% confidence level position error ellipse (err_ellipse_r1)	[ucd=phys.angSize;src]
+#Column	PA	(F5.1)	? Position angle (ref. local true north) of the major axis of the 95% confidence level error ellipse (err_ellipse_ang)	[ucd=pos.posAng]
+#Column	signi	(F8.2)	? Highest flux significance (S/N) across all stacked observations and energy bands (significance)	[ucd=stat.fit.goodness]
+#Column	like	(D24.17)	? Highest detection log likelihood across all stacked observations and energy bands (likelihood)	[ucd=stat.likelihood;phys.energy;obs]
+#Column	likeClass	(a8)	Highest detection likelihood classification across all stacked observations and energy bands (likelihood_class)	[ucd=meta.code]
+#Column	fc	(A5)	Source may be confused (source regions overlap in one or more contributing stacked observations) (conf_flag)	[ucd=meta.code]
+#Column	fd	(A5)	Highest statistically significant peak in the power spectrum of the source region count rate occurs at the dither frequency or at a beat frequency of the dither frequency in one or more observations (dither_warning_flag)	[ucd=meta.code]
+#Column	fe	(A5)	Source is extended, or deconvolved source extent is inconsistent with a point source at the 90% confidence level in one or more observations and energy bands (extent_flag)	[ucd=meta.code]
+#Column	fp	(A5)	ACIS pile-up fraction exceeds ~10% in all observations; source properties may be affected (pileup_flag)	[ucd=meta.code]
+#Column	fs	(A5)	Source is saturated in all observations; source properties are unreliable (sat_src_flag)	[ucd=meta.code]
+#Column	fst	(A5)	Source is located on an ACIS readout streak in all observations; source properties may be affected (streak_src_flag)	[ucd=meta.code]
+#Column	fv	(A5)	Source displays flux variability within one or more observations, or between observations, in one or more energy bands (var_flag)	[ucd=meta.code]
+#Column	fvi	(A5)	Source hardness ratios are statistically inconsistent between two or more observations (var_inter_hard_flag)	[ucd=meta.code]
+#Column	fa	(A5)	Source was manually added in the catalog via human review (man_add_flag)	[ucd=meta.code]
+#Column	fi	(A5)	Source was manually included in the catalog via human review (detection was rejected by automated criteria) (man_inc_flag)	[ucd=meta.code]
+#Column	fm	(A5)	Source detections were manually matched between overlapping stacked observations via human review (man_match_flag)	[ucd=meta.code]
+#Column	ff	(A5)	Best fit source position was manually modified via human review (man_pos_flag)	[ucd=meta.code]
+#Column	fr	(A5)	Source region parameters (dimensions, initial guess position input to the Maximum Likelihood Estimator fit) were manually modified via human review (man_reg_flag)	[ucd=meta.code]
+#Column	PFluxb	(D12.5)	? Aperture-corrected net photon flux inferred from the source region aperture, ACIS broad (0.5-7.0keV) energy band (photflux_aper_b) (1)	[ucd=phot.flux;em.X-ray]
+#Column	PFluxh	(D12.5)	? Aperture-corrected net photon flux inferred from the source region aperture, ACIS hard (2.0-7.0keV) energy band (photflux_aper_h) (1)	[ucd=phot.flux;em.X-ray]
+#Column	PFluxm	(D12.5)	? Aperture-corrected net photon flux inferred from the source region aperture, ACIS medium (1.2-2.0keV) energy band (photflux_aper_m) (1)	[ucd=phot.flux;em.X-ray]
+#Column	PFluxs	(D12.5)	? Aperture-corrected net photon flux inferred from the source region aperture, ACIS soft (0.5-1.2keV) energy band (photflux_aper_s) (1)	[ucd=phot.flux;em.X-ray]
+#Column	PFluxu	(D12.5)	? Aperture-corrected net photon flux inferred from the source region aperture, ACIS ultrasoft (0.2-0.5keV) energy band (photflux_aper_u) (1)	[ucd=phot.flux;em.X-ray]
+#Column	PFluxw	(D12.5)	? Aperture-corrected net photon flux inferred from the source region aperture, HRC wide (~0.1-10.0keV) energy band (photflux_aper_w) (1)	[ucd=phot.flux;em.X-ray]
+#Column	PFavgb	(D12.5)	? Aperture-corrected net photon flux inferred from the source region aperture, ACIS broad (0.5-7.0keV) energy band (photflux_aper_avg_b) (2)	[ucd=phot.flux;em.X-ray]
+#Column	PFavgh	(D12.5)	? Aperture-corrected net photon flux inferred from the source region aperture, ACIS hard (2.0-7.0keV) energy band (photflux_aper_avg_h) (2)	[ucd=phot.flux;em.X-ray]
+#Column	PFavgm	(D12.5)	? Aperture-corrected net photon flux inferred from the source region aperture, ACIS medium (1.2-2.0keV) energy band (photflux_aper_avg_m) (2)	[ucd=phot.flux;em.X-ray]
+#Column	PFavgs	(D12.5)	? Aperture-corrected net photon flux inferred from the source region aperture, ACIS soft (0.5-1.2keV) energy band (photflux_aper_avg_s) (2)	[ucd=phot.flux;em.X-ray]
+#Column	PFavgu	(D12.5)	? Aperture-corrected net photon flux inferred from the source region aperture; ACIS ultrasoft (0.2-0.5keV) energy band (photflux_aper_avg_u) (2)	[ucd=phot.flux;em.X-ray]
+#Column	PFavgw	(D12.5)	? Aperture-corrected net photon flux inferred from the source region aperture, HRC wide (~0.1-10.0keV) energy band (photflux_aper_avg_w) (2)	[ucd=phot.flux;em.X-ray]
+#Column	Fluxb	(E9.2)	? Aperture-corrected net energy flux inferred from the source region aperture, ACIS broad (0.5-7.0keV) energy band (flux_aper_b) (1)	[ucd=phot.flux;em.X-ray]
+#Column	Fluxh	(E9.2)	? Aperture-corrected net energy flux inferred from the source region aperture, ACIS hard (2.0-7.0keV) energy band (flux_aper_h) (1)	[ucd=phot.flux;em.X-ray]
+#Column	Fluxm	(E9.2)	? Aperture-corrected net energy flux inferred from the source region aperture, ACIS medium (1.2-2.0keV) energy band (flux_aper_m) (1)	[ucd=phot.flux;em.X-ray]
+#Column	Fluxs	(E9.2)	? Aperture-corrected net energy flux inferred from the source region aperture, ACIS soft (0.5-1.2keV) energy band (flux_aper_s) (1)	[ucd=phot.flux;em.X-ray]
+#Column	Fluxu	(D12.5)	? Aperture-corrected net energy flux inferred from the source region aperture, ACIS ultrasoft (0.2-0.5keV) energy band (flux_aper_u) (1)	[ucd=phot.flux;em.X-ray]
+#Column	Fluxw	(E9.2)	? Aperture-corrected net energy flux inferred from the source region aperture, HRC wide (~0.1-10.0keV) energy band (flux_aper_w) (1)	[ucd=phot.flux;em.X-ray]
+#Column	Favgb	(E9.2)	? Aperture-corrected net energy flux inferred from the source region aperture, ACIS broad (0.5-7.0keV) energy band (flux_aper_avg_b) (2)	[ucd=phot.flux;em.X-ray]
+#Column	Favgh	(E9.2)	? Aperture-corrected net energy flux inferred from the source region aperture ; ACIS hard (2.0-7.0keV) energy band (flux_aper_avg_h) (2)	[ucd=phot.flux;em.X-ray]
+#Column	Favgm	(E9.2)	? Aperture-corrected net energy flux inferred from the source region aperture, ACIS medium (1.2-2.0keV) energy band (flux_aper_avg_m) (2)	[ucd=phot.flux;em.X-ray]
+#Column	Favgs	(E9.2)	? Aperture-corrected net energy flux inferred from the source region aperture ACIS soft (0.5-1.2keV) energy band (flux_aper_avg_s) (2)	[ucd=phot.flux;em.X-ray]
+#Column	Favgu	(D12.5)	? Aperture-corrected net energy flux inferred from the source region aperture ; ACIS ultrasoft (0.2-0.5keV) energy band (flux_aper_avg_u) (2)	[ucd=phot.flux;em.X-ray]
+#Column	Favgw	(E9.2)	? Aperture-corrected net energy flux inferred from the source region aperture; HRC wide (~0.1-10.0keV) energy band (flux_aper_avg_w) (2)	[ucd=phot.flux;em.X-ray]
+#Column	PF90b	(D12.5)	? Aperture-corrected net photon flux inferred from the PSF 90% ECF aperture, ACIS broad (0.5-7.0keV) energy band (photflux_aper90_b) (1)	[ucd=phot.flux;em.X-ray]
+#Column	PF90h	(D12.5)	? Aperture-corrected net photon flux inferred from the PSF 90% ECF aperture, ACIS hard (2.0-7.0keV) energy band (photflux_aper90_h) (1)	[ucd=phot.flux;em.X-ray]
+#Column	PF90m	(D12.5)	? Aperture-corrected net photon flux inferred from the PSF 90% ECF aperture, ACIS medium (1.2-2.0keV) energy band (photflux_aper90_m) (1)	[ucd=phot.flux;em.X-ray]
+#Column	PF90s	(D12.5)	? Aperture-corrected net photon flux inferred from the PSF 90% ECF aperture, ACIS soft (0.5-1.2keV) energy band (photflux_aper90_s) (1)	[ucd=phot.flux;em.X-ray]
+#Column	PF90u	(D12.5)	? Aperture-corrected net photon flux inferred from the PSF 90% ECF aperture, ACIS ultrasoft (0.2-0.5keV) energy band (photflux_aper90_u) (1)	[ucd=phot.flux;em.X-ray]
+#Column	PF90w	(D12.5)	? Aperture-corrected net photon flux inferred from the PSF 90% ECF aperture, HRC wide (~0.1-10.0keV) energy band (photflux_aper90_w) (1)	[ucd=phot.flux;em.X-ray]
+#Column	PF90avgb	(D12.5)	? Aperture-corrected net photon flux inferred from the PSF 90% ECF aperture, ACIS broad (0.5-7.0keV) energy band (photflux_aper90_avg_b) (2)	[ucd=phot.flux;em.X-ray]
+#Column	PF90avgh	(D12.5)	? Aperture-corrected net photon flux inferred from the PSF 90% ECF aperture, ACIS hard (2.0-7.0keV) energy band (photflux_aper90_avg_h) (2)	[ucd=phot.flux;em.X-ray]
+#Column	PF90avgm	(D12.5)	? Aperture-corrected net photon flux inferred from the PSF 90% ECF aperture, ACIS medium (1.2-2.0keV) energy band (photflux_aper90_avg_m) (2)	[ucd=phot.flux;em.X-ray]
+#Column	PF90avgs	(D12.5)	? Aperture-corrected net photon flux inferred from the PSF 90% ECF aperture, ACIS soft (0.5-1.2keV) energy band (photflux_aper90_avg_s) (2)	[ucd=phot.flux;em.X-ray]
+#Column	PF90avgu	(D12.5)	? Aperture-corrected net photon flux inferred from the PSF 90% ECF aperture, ACIS ultrasoft (0.2-0.5keV) energy band (photflux_aper90_avg_u) (2)	[ucd=phot.flux;em.X-ray]
+#Column	PF90avgw	(D12.5)	? Aperture-corrected net photon flux inferred from the PSF 90% ECF aperture, HRC wide (~0.1-10.0keV) energy band (photflux_aper90_avg_w) (2)	[ucd=phot.flux;em.X-ray]
+#Column	F90b	(E9.2)	? Aperture-corrected net energy flux inferred from the PSF 90% ECF aperture, ACIS broad (0.5-7.0keV) energy band (flux_aper90_b) (1)	[ucd=phot.flux;em.X-ray]
+#Column	F90h	(E9.2)	? Aperture-corrected net energy flux inferred from the PSF 90% ECF aperture, ACIS hard (2.0-7.0keV) energy band (flux_aper90_h) (1)	[ucd=phot.flux;em.X-ray]
+#Column	F90m	(E9.2)	? Aperture-corrected net energy flux inferred from the PSF 90% ECF aperture, ACIS medium (1.2-2.0keV) energy band (flux_aper90_m) (1)	[ucd=phot.flux;em.X-ray]
+#Column	F90s	(E9.2)	? Aperture-corrected net energy flux inferred from the PSF 90% ECF aperture, ACIS soft (0.5-1.2keV) energy band (flux_aper90_s) (1)	[ucd=phot.flux;em.X-ray]
+#Column	F90u	(D12.5)	? Aperture-corrected net energy flux inferred from the PSF 90% ECF aperture, ACIS ultrasoft (0.2-0.5keV) energy band (flux_aper90_u) (1)	[ucd=phot.flux;em.X-ray]
+#Column	F90w	(E9.2)	? Aperture-corrected net energy flux inferred from the PSF 90% ECF aperture, HRC wide (~0.1-10.0keV) energy band (flux_aper90_w) (1)	[ucd=phot.flux;em.X-ray]
+#Column	EF90avgb	(E9.2)	? Aperture-corrected net energy flux inferred from the PSF 90% ECF aperture, ACIS broad (0.5-7.0keV) energy band (flux_aper90_avg_b) (2)	[ucd=phot.flux;em.X-ray]
+#Column	EF90avgh	(E9.2)	? Aperture-corrected net energy flux inferred from the PSF 90% ECF aperture, ACIS hard (2.0-7.0keV) energy band (flux_aper90_avg_h) (2)	[ucd=phot.flux;em.X-ray]
+#Column	EF90avgm	(E9.2)	? Aperture-corrected net energy flux inferred from the PSF 90% ECF aperture, ACIS medium (1.2-2.0keV) energy band (flux_aper90_avg_m) (2)	[ucd=phot.flux;em.X-ray]
+#Column	EF90avgs	(E9.2)	? Aperture-corrected net energy flux inferred from the PSF 90% ECF aperture, ACIS soft (0.5-1.2keV) energy band (flux_aper90_avg_s) (2)	[ucd=phot.flux;em.X-ray]
+#Column	EF90avgu	(D12.5)	? Aperture-corrected net energy flux inferred from the PSF 90% ECF aperture, ACIS ultrasoft (0.2-0.5keV) energy band (flux_aper90_avg_u) (2)	[ucd=phot.flux;em.X-ray]
+#Column	EF90avgw	(E9.2)	? Aperture-corrected net energy flux inferred from the PSF 90% ECF aperture, HRC wide (~0.1-10.0keV) energy band (flux_aper90_avg_w) (2)	[ucd=phot.flux;em.X-ray]
+#Column	Ns	(I2)	? Number of sources fit simultaneously to compute aperture photometry quantities (phot_nsrcs)	[ucd=meta.number]
+#Column	NHGal	(F6.2)	? Galactic N_H column density in direction of source (nh_gal)	[ucd=phys.columnDensity]
+#Column	HRhm	(F7.4)	? ACIS hard (2.0-7.0keV) - medium (1.2-2.0keV) energy band photon flux hardness ratio (hard_hm)	[ucd=phot.flux;arith.ratio]
+#Column	HRhs	(F7.4)	? ACIS hard (2.0-7.0keV) - soft (0.5-1.2keV) energy band photon flux hardness ratio (hard_hs)	[ucd=phot.flux;arith.ratio]
+#Column	HRms	(F7.4)	? ACIS medium (1.2-2.0keV) - soft (0.5-1.2keV) energy band photon flux hardness ratio (hard_ms)	[ucd=phot.flux;arith.ratio]
+#Column	FA0.5-7.0	(E9.2)	? Net integrated 0.5-7.0 keV energy flux of the best fitting absorbed APEC model spectrum to the source region aperture PI spectrum (flux_apec)	[ucd=phot.flux;em.X-ray]
+#Column	kTA	(F8.5)	? Temperature (kT) of the best fitting absorbed APEC model spectrum to the source region aperture PI spectrum (apec_kt)	[ucd=phys.temperature]
+#Column	Abund	(D13.6)	? Abundance of the best fitting absorbed APEC model spectrum to the source region aperture PI spectrum (apec_abund)	[ucd=phys.abund]
+#Column	z	(D13.6)	? Redshift of the best fitting absorbed APEC model spectrum to the source region aperture PI spectrum (apec_z)	[ucd=src.redshift;pos.heliocentric]
+#Column	NH	(D13.6)	? N_H column density of the best fitting absorbed APEC model spectrum to the source region aperture PI spectrum (apec_nh)	[ucd=phys.columnDensity]
+#Column	Amp	(D13.6)	? Amplitude of the best fitting absorbed APEC model spectrum to the source region aperture PI spectrum (apec_norm)	[ucd=stat.fit.param]
+#Column	Chi2	(F6.3)	? chi-square statistic per degree of freedom of the best fitting absorbed APEC model spectrum to the source region aperture PI spectrum (apec_stat)	[ucd=stat.fit.chi2]
+#Column	Nac	(I3)	? Total number of ACIS imaging observations contributing to the Master Sources Table record of the source (acis_num)	[ucd=meta.number]
+#Column	Nac/hetg	(I1)	? Total number of ACIS/HETG observations contributing to the Master Sources Table record of the source (acis_hetg_num)	[ucd=meta.number]
+#Column	Nac/letg	(I1)	? Total number of ACIS/LETG observations contributing to the Master Sources Table record of the source (acis_letg_num)	[ucd=meta.number]
+#Column	Nhrc	(I3)	? Total number of HRC imaging observations contributing to the Master Sources Table record of the source (hrc_num)	[ucd=meta.number]
+#Column	Nhrc/h	(I1)	? Total number of HRC/HETG observations contributing to the Master Sources Table record of the source (hrc_hetg_num)	[ucd=meta.number]
+#Column	Nhrc/l	(I1)	? Total number of HRC/LETG observations contributing to the Master Sources Table record of the source (hrc_letg_num)	[ucd=meta.number]
+#Column	TimeA	(F9.1)	? Total livetime for all ACIS imaging observations contributing to the Master Sources Table record of the source (Tacis_time)	[ucd=time.epoch]
+#Column	TimeH	(F9.1)	? Total livetime for all HRC imaging observations contributing to the Master Sources Table record of the source (Thrc_time)	[ucd=time.epoch]

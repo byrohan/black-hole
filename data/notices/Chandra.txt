@@ -1,0 +1,1 @@
+This research has made use of data obtained from the Chandra Data Archive and the Chandra Source Catalog, both provided by the Chandra X-ray Center (CXC).

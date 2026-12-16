@@ -1,0 +1,147 @@
+<?xml version="1.0"?>
+<VOTABLE xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.4">
+ <RESOURCE type="results">
+  <INFO name="QUERY_STATUS" value="OK">No errors detected in query preprocessing</INFO>
+  <TABLE>
+   <DESCRIPTION>Query result for:&#xA;SELECT TOP 2200 * FROM nustarssc2 WHERE ra BETWEEN 196.25788324282811 AND 196.2898832428281 AND dec BETWEEN -6.456443144044794 AND -6.424443144044794</DESCRIPTION>
+   <FIELD datatype="char" arraysize="*" name="__row"/>
+   <FIELD datatype="short" ucd="meta.id;src" name="source_number" width="2">
+    <DESCRIPTION>Sequential Identification Number for Each Source in the Catalog</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id;meta.main" name="name">
+    <DESCRIPTION>Unique NuSTAR Source Designation</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.ra;meta.main" precision="F6" name="ra">
+    <DESCRIPTION>Right Ascension</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.dec;meta.main" precision="F6" name="dec">
+    <DESCRIPTION>Declination</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.galactic.lon" precision="F6" name="lii">
+    <DESCRIPTION>Galactic Longitude</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.galactic.lat" precision="F6" name="bii">
+    <DESCRIPTION>Galactic Latitude</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot;em.X-ray.medium" precision="F3" name="sb_counts" width="8">
+    <DESCRIPTION>Total Soft Band (3-8 keV) Counts</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot;instr.background;em.X-ray.medium" precision="F3" name="sb_bck_counts" width="8">
+    <DESCRIPTION>Soft Background Counts</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot;em.X-ray.medium" precision="F3" name="sb_net_counts" width="8">
+    <DESCRIPTION>Net Soft Band Counts</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot;em.X-ray.medium" precision="F3" name="sb_net_counts_error" width="7">
+    <DESCRIPTION>The Error in Net Soft Band Counts</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot;em.X-ray" precision="F3" name="hb_counts" width="8">
+    <DESCRIPTION>Total Hard Band (8-24 keV) Counts</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot;instr.background;em.X-ray" precision="F3" name="hb_bck_counts" width="8">
+    <DESCRIPTION>Hard Background Counts</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot;em.X-ray" precision="F3" name="hb_net_counts" width="8">
+    <DESCRIPTION>Net Hard Band Counts</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot;em.X-ray" precision="F3" name="hb_net_counts_error" width="7">
+    <DESCRIPTION>The Error in Net Hard Band Counts</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot;em.X-ray" precision="F3" name="fb_counts" width="9">
+    <DESCRIPTION>Total Full Band (3-24 keV) Counts</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot;instr.background;em.X-ray" precision="F3" name="fb_bck_counts" width="8">
+    <DESCRIPTION>Full Background Counts</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot;em.X-ray" precision="F3" name="fb_net_counts" width="9">
+    <DESCRIPTION>Net Full Band Counts</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot;em.X-ray" precision="F3" name="fb_net_counts_error" width="7">
+    <DESCRIPTION>The Error in Net Full Band Counts</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure;em.X-ray.medium" precision="F1" name="sb_exposure" width="8">
+    <DESCRIPTION>Soft Band Exposure Time</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure;em.X-ray" precision="F1" name="hb_exposure" width="8">
+    <DESCRIPTION>Hard Band Exposure Time</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure;em.X-ray" precision="F1" name="fb_exposure" width="8">
+    <DESCRIPTION>Full Band Exposure Time</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray.medium" precision="E3" name="sb_net_rate">
+    <DESCRIPTION>Net Soft Count Rate, Aperture-Corrected</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="E3" name="sb_net_rate_error">
+    <DESCRIPTION>The Error in Net Soft Count Rate</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray" precision="E3" name="hb_net_rate">
+    <DESCRIPTION>Net Hard Count Rate, Aperture-Corrected</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray" precision="E3" name="hb_net_rate_error">
+    <DESCRIPTION>The Error in Net Hard Count Rate</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray" precision="E3" name="fb_net_rate">
+    <DESCRIPTION>Net Full Count Rate, Aperture-Corrected</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray" precision="E3" name="fb_net_rate_error">
+    <DESCRIPTION>The Error in Net Full Count Rate</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray.medium" precision="E3" name="sb_flux">
+    <DESCRIPTION>Observed-Frame Soft Flux</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.medium" precision="E3" name="sb_flux_error">
+    <DESCRIPTION>The 84% Confidence Level in Soft Flux</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray" precision="E3" name="hb_flux">
+    <DESCRIPTION>Observed-Frame Hard Flux</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray" precision="E3" name="hb_flux_error">
+    <DESCRIPTION>The 84% Confidence Level in Hard Flux</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray" precision="E3" name="fb_flux">
+    <DESCRIPTION>Observed-Frame Full Flux</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray" precision="E3" name="fb_flux_error">
+    <DESCRIPTION>The 84% Confidence Level in Full Flux</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.ref;obs" name="softxray_ctrpart_orig">
+    <DESCRIPTION>Lower Energy X-Ray Counterpart Observatory Code</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.ra" precision="F6" name="softxray_ctrpart_ra" width="10">
+    <DESCRIPTION>Lower Energy X-Ray Counterpart Right Ascension</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.dec" precision="F6" name="softxray_ctrpart_dec" width="10">
+    <DESCRIPTION>Lower Energy X-Ray Counterpart Declination</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.ref;obs" name="opt_ctrpart_orig">
+    <DESCRIPTION>Other, Optical or WISE, Counterpart Observatory Code</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.ra" precision="F6" name="opt_ra" width="10">
+    <DESCRIPTION>Other Counterpart Right Ascension</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.dec" precision="F6" name="opt_dec" width="10">
+    <DESCRIPTION>Other Counterpart Declination</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="src.redshift" precision="F3" name="redshift" width="5">
+    <DESCRIPTION>Spectroscopic Redshift</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s" datatype="double" ucd="phys.luminosity;em.X-ray.hard" precision="E3" name="rf_hardxray_luminosity">
+    <DESCRIPTION>Non-Absorption-Corrected, Rest-Frame 10-40 keV Luminosity</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.code;src" name="primary_exclude_code">
+    <DESCRIPTION>Primary Catalog Code</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" name="__x_ra_dec"/>
+   <FIELD datatype="double" name="__y_ra_dec"/>
+   <FIELD datatype="double" name="__z_ra_dec"/>
+   <DATA>
+    <BINARY>
+     <STREAM encoding="base64">
+
+     </STREAM>
+    </BINARY>
+   </DATA>
+  </TABLE>
+ </RESOURCE>
+</VOTABLE>
