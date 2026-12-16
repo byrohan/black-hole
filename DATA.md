@@ -1,8 +1,20 @@
 # Data sources and reuse
 
-[Main finding](README.md) · [Methods](METHODS.md) · [Archive queries](data/queries.tsv) · [Input checksums](data/sha256.txt)
+[Both findings](README.md) · [Evidence](EVIDENCE.md) · [Input checksums](data/sha256.txt)
 
-## Observations and images
+## 1. J094807
+
+[Main archive queries](data/j094807/queries.tsv) · [Earlier identifications and coverage queries](data/j094807/prior-queries.tsv) · [Analysis plans](data/j094807/plans/) · [Reference tables](results/J094807/)
+
+- **Chandra.** [Proposal 24800296](results/J094807/prior/coverage.csv) observed ACT-CL J0947.9−0120. The seven [observation links](EVIDENCE.md#seven-observations-at-one-fixed-sky-position) lead to the archival records. The [event lists and center images](data/j094807/raw/) come from the Chandra Data Archive through NASA HEASARC. The event maps here plot positions derived from the original files. [Chandra acknowledgment](data/notices/Chandra.txt)
+- **Optical position and spectrum.** [Legacy Surveys DR10](https://www.legacysurvey.org/acknowledgment/) supplies the aperture center. The [SDSS DR17](https://www.sdss4.org/dr17/) spectrum is plate 3782, MJD 55244, fiber 923. The measurements include original fits to those pixels. The catalog comparison uses the [Portsmouth galaxy products](https://www.sdss4.org/dr17/spectro/galaxy_portsmouth/) and the [ZTF reference sample](https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/675/A195). [SDSS credits](https://sdss.org/collaboration/citing-sdss/) · [Legacy Surveys acknowledgment](data/notices/Legacy-Surveys.txt)
+- **Cluster and radio.** The [Wen and Han catalog](https://arxiv.org/abs/2404.02002) provides the galaxy mass and cluster properties. We used [MeerKAT Massive Distant Clusters Survey](https://doi.org/10.1093/mnras/stag879) catalog source 2111 via CDS VizieR. The [original entry](data/j094807/raw/d94_meta_found_radio.tsv) retains the published units. The [evidence page](EVIDENCE.md#could-stars-supply-the-power) explains the numerical interpretation. Four [VLASS Quick Look](https://science.nrao.edu/vlass/vlass-data/basic-data-products) cutouts come from NRAO via the Canadian Astronomy Data Centre.
+- **Search and catalog coverage.** [LEMUR DR1](https://doi.org/10.5281/zenodo.24351915) gives the field and observation list. The [parent sample](data/j094807/match/) contains the list of visits, selected peaks and DESI comparisons. The replay starts with these inputs, recovers the peak in field 57 from the seven center images and repeats the catalog screens. The original 598-field image search is outside the replay. We use [NASA/IPAC NED](https://ned.ipac.caltech.edu/), [HEASARC](https://heasarc.gsfc.nasa.gov/), [CSC 2.2](https://cxc.cfa.harvard.edu/csc2.2/index.html), CDS SIMBAD and VizieR, NSF NOIRLab Astro Data Lab and the eROSITA archive. Query outputs include empty tables. An unsuccessful supplementary HEASARC eFEDS query is retained for provenance and excluded from the evidence.
+- **Dates and scope.** The records reflect searches on 15–16 December 2026. The query logs map filenames to public URLs and byte counts. The program reads all inputs locally. It shares the Cycle 26 2′ ARF and RMF and on-axis ARF in [data/raw](data/raw/) with the second analysis. Legacy filenames beginning with `prior` or `pri94` refer to searches for earlier identifications.
+
+## 2. J130505
+
+[Archive queries](data/queries.tsv) · [Methods](METHODS.md) · [Event measurements](results/fp_events.csv)
 
 - **Chandra.** [ObsID 29667](https://doi.org/10.25574/29667) and [ObsID 30975](https://doi.org/10.25574/30975) were taken for the [Chandra Legacy Program](https://cxc.cfa.harvard.edu/CLP/) led by Smita Mathur. The event files come from NASA HEASARC. The effective area and response files come from [CXC proposal planning](https://cxc.harvard.edu/caldb4/prop_plan/). [Chandra acknowledgment](data/notices/Chandra.txt)
 - **Optical images.** [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The figure plots the DR10 r-band field and z-band close-up from FITS cutouts with a nonlinear brightness scale, smoothing and annotations. [Survey acknowledgment](data/notices/Legacy-Surveys.txt)
@@ -11,12 +23,12 @@
 - **Independent image reduction.** [Rhea et al., LEMUR](https://arxiv.org/abs/2611.24937), [DR1 tables](https://doi.org/10.5281/zenodo.24351915) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The object table is supplied unchanged. The three count maps are unchanged members of the [NGC 4951 image download](https://lemur-archive.lemur-xray.workers.dev/cluster?name=NGC4951).
 - **X-ray survey comparison.** [eROSITA-DE DR2](https://erosita.mpe.mpg.de/dr2/index.html), [eRODat services](https://erosita.mpe.mpg.de/erodat/apis/) and [upper-limit assumptions](https://erosita.mpe.mpg.de/dr2/AllSkySurveyData_dr2/UpperLimitServer_dr2/). The comparison uses the published UL_B values. [eROSITA acknowledgment](data/notices/eROSITA.txt)
 
-The analysis also uses NSF NOIRLab Astro Data Lab, NASA/IPAC NED, CDS SIMBAD and VizieR, ESA Gaia and Astropy. The stellar comparison follows [Lehmer et al. 2016, Table 3](https://arxiv.org/abs/1604.06461). The absorption approximation follows [Morrison & McCammon 1983](https://ui.adsabs.harvard.edu/abs/1983ApJ...270..119M/abstract).
+The analysis also uses NSF NOIRLab Astro Data Lab, NASA/IPAC NED, CDS SIMBAD and VizieR, ESA Gaia and Astropy. The stellar comparisons follow [Lehmer et al. 2016](https://arxiv.org/abs/1604.06461). The absorption approximation follows [Morrison & McCammon 1983](https://ui.adsabs.harvard.edu/abs/1983ApJ...270..119M/abstract).
 
 ## Files and integrity
 
-The original archive queries are recorded in [queries.tsv](data/queries.tsv). The first byte is zero-based. For partial FITS responses the last byte is the first byte plus the byte count minus one. Fetching an entire parent file can be much larger than the included slice. No fresh downloads are needed for the analysis.
+For J130505 the original archive queries are recorded in [queries.tsv](data/queries.tsv). The first byte is zero-based. For partial FITS responses the last byte is the first byte plus the byte count minus one. Fetching an entire parent file can be much larger than the included slice. No fresh downloads are needed for the analysis.
 
 The LEMUR archive is listed as `fp_lemur_image.fits` in the retrieval log. Its actual format is ZIP, with SHA-256 `856d6f64341966d2210c9e7c0926ed978d1258ca0c3e003767ffb4f37bfd5450`. Only its three count maps are included. The DESI coadd byte ranges are checked against the arrays in [data/spectrum](data/spectrum/). The 64-bit target ID should be read as an integer or string.
 
-The [analysis](analysis/) regenerates the [result tables](results/) and figure locally. All data products retain their respective providers’ terms. The contributing observatories and survey teams supplied data and do not endorse this interpretation.
+The [analysis](analysis/) regenerates the [result tables](results/) and both figures locally. All data products retain their respective providers’ terms. The contributing observatories and survey teams supplied data and do not endorse this interpretation.

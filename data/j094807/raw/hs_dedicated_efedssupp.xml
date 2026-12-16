@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<VOTABLE xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.4">
+ <RESOURCE type="results">
+  <INFO name="QUERY_STATUS" value="ERROR">Error[s] detected in query preprocessing: relation &quot;efedssupp&quot; does not exist. Query: SELECT TOP 100 * FROM efedssupp WHERE ((ra BETWEEN 155.0198431 AND 155.0452828 AND dec BETWEEN 10.6549947 AND 10.6799947) OR (ra BETWEEN 147.0205253 AND 147.0455315 AND dec BETWEEN -1.2943208 AND -1.2693208))</INFO>
+ </RESOURCE>
+</VOTABLE>

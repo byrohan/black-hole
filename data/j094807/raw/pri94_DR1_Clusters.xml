@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<!DOCTYPE VOTABLE SYSTEM "http://us-vo.org/xml/VOTable.dtd">
+<VOTABLE version="1.0">
+  <DEFINITIONS>
+    <COOSYS system="ICRS" />
+  </DEFINITIONS>
+  <RESOURCE ID="TODO-12345">
+    <DESCRIPTION>
+      eROSITA catalogue search.
+      For problems visit https://erosita-forum.mpe.mpg.de/
+    </DESCRIPTION>
+
+    <TABLE ID="DR1_Clusters">
+      <DESCRIPTION>eROSITA DR1 eRASS1 Cluster Catalogue (Bulbul et al. 2024)</DESCRIPTION>
+      <FIELD name="detuid" datatype="char" arraysize="*"><DESCRIPTION>Unique detection ID</DESCRIPTION></FIELD>
+<FIELD name="name" datatype="char" arraysize="*" ucd="ID_MAIN"><DESCRIPTION>Object name in IAU format</DESCRIPTION></FIELD>
+<FIELD name="ra" datatype="double" unit="deg" ucd="POS_EQ_RA_MAIN"><DESCRIPTION>Right ascension (ICRS), corrected</DESCRIPTION></FIELD>
+<FIELD name="dec" datatype="double" unit="deg" ucd="POS_EQ_DEC_MAIN"><DESCRIPTION>Declination (ICRS), corrected</DESCRIPTION></FIELD>
+<FIELD name="ext_like" datatype="float"><DESCRIPTION>Extent likelihood</DESCRIPTION></FIELD>
+<FIELD name="det_like_0" datatype="float"><DESCRIPTION>Detection likelihood (band 0)</DESCRIPTION></FIELD>
+<FIELD name="best_z" datatype="double"><DESCRIPTION>Best available cluster redshift</DESCRIPTION></FIELD>
+<FIELD name="cr500" datatype="double" unit="s**-1"><DESCRIPTION>Count rate in 0.2-2.3 keV within R500</DESCRIPTION></FIELD>
+<FIELD name="l500" datatype="double" unit="1e+42erg.s**-1"><DESCRIPTION>Integrated X-ray luminosity in 0.2-2.3 keV within R500</DESCRIPTION></FIELD>
+<FIELD name="kt" datatype="double" unit="keV"><DESCRIPTION>ICM temperature</DESCRIPTION></FIELD>
+<FIELD name="m500" datatype="double" unit="1e+13solMass"><DESCRIPTION>Cluster total mass within R500</DESCRIPTION></FIELD>
+      <DATA>
+        <TABLEDATA>
+        
+        </TABLEDATA>
+      </DATA>
+    </TABLE>
+
+  </RESOURCE>
+</VOTABLE>

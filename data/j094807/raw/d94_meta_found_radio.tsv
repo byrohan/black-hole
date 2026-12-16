@@ -1,0 +1,84 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-16T07:13:06 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-16T07:13:06	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FMNRAS%2F549%2FG879%2Fcatalog&-c=147.03314119+-1.28184115&-c.rs=3&-out.max=5&-out.add=_r&-out.all=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=147.033141-01.281841,rs=3.	
+#Constraint -out.all=1
+
+#RESOURCE=yCat_75499879
+#Name: J/MNRAS/549/G879
+#Title: MeerKAT Massive Distant Clusters Survey (Phuravhathu+, 2026)
+#INFO	ivoid=ivo://cds.vizier/j/mnras/549/g879	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/mnras/549/g879	    IVOID of underlying data collection
+#INFO	creator=Phuravhathu D.G.	    First author or institution
+#INFO	cites=bibcode:2026MNRAS.549g.879P	    Article or Data origin sources
+#INFO	journal=MNRA	    Journal name
+#INFO	original_date=2026	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/MNRAS/549/G879	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier/bg-h5/rihj	    Dataset identifier that can be used for citation
+#INFO	publication_date=2026-09-14	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_MNRAS_549_G879_catalog:
+#Name: J/MNRAS/549/G879/catalog
+#Title: MeerKAT L-band catalog
+#Column	_r	(F5.3)	Distance from center (147.03314119000-01.28184115000)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	SourceId	(I4)	PyBDSF source ID (Source_id)	[ucd=meta.id;meta.main]
+#Column	IslId	(I4)	PyBDSF island ID (Isl_id)	[ucd=obs.field]
+#Column	RAJ2000	(F15.11)	[] Right Ascension (J2000) (RA)	[ucd=pos.eq.ra;meta.main]
+#Column	e_RAJ2000	(D12.5)	Error in Right Ascension (E_RA)	[ucd=stat.error;pos.eq.ra]
+#Column	DEJ2000	(F15.11)	Declination (J2000) (DEC)	[ucd=pos.eq.dec;meta.main]
+#Column	e_DEJ2000	(D12.5)	Error in Declination (E_DEC)	[ucd=stat.error;pos.eq.dec]
+#Column	Ftot	(D12.5)	Total flux density at 1.284GHz (Total_flux)	[ucd=phot.flux.density;em.radio.750-1500MHz]
+#Column	e_Ftot	(D12.5)	Error on total flux density (E_Total_flux)	[ucd=stat.error]
+#Column	Fpeak	(D12.5)	Peak flux density at 1.284GHz (Peak_flux)	[ucd=phot.flux.density;em.radio.750-1500MHz]
+#Column	e_Fpeak	(D12.5)	Error on peak flux density (E_Peak_flux)	[ucd=stat.error]
+#Column	RAmdeg	(F16.11)	Right Ascension of maximum (J2000) (RA_max)	[ucd=pos.eq.ra]
+#Column	e_RAmdeg	(D12.5)	Error on right ascension of maximum (E_RA_max)	[ucd=stat.error;pos.eq.ra]
+#Column	DEmdeg	(F15.11)	Declination of maximum (J2000) (DEC_max)	[ucd=pos.eq.dec]
+#Column	e_DEmdeg	(D12.5)	Error on declination of maximum (E_DEC_max)	[ucd=stat.error]
+#Column	Maj	(F12.9)	Major axis (Maj)	[ucd=phys.angSize]
+#Column	e_Maj	(F12.9)	Error on major axis (E_Maj)	[ucd=stat.error]
+#Column	Min	(F12.9)	Minor axis (Min)	[ucd=phys.angSize;src]
+#Column	e_Min	(F12.9)	Error on minor axis (E_Min)	[ucd=stat.error;stat.min]
+#Column	PA	(F12.8)	Position angle (PA)	[ucd=pos.posAng]
+#Column	e_PA	(F12.8)	Error on position angle (E_PA)	[ucd=stat.error]
+#Column	MajIP	(F12.9)	Image plane major axis (Maj_img_plane)	[ucd=phys.angSize]
+#Column	e_MajIP	(F12.9)	Error on image plane major axis (E_Maj_img_plane)	[ucd=stat.error]
+#Column	MinIP	(F12.9)	Image plane minor axis (Min_img_plane)	[ucd=phys.angSize;src]
+#Column	e_MinIP	(F12.9)	Error on image plane minor axis (E_Min_img_plane)	[ucd=stat.error]
+#Column	PAIP	(F12.8)	Image plane Image plane position angle (PA_img_plane)	[ucd=pos.posAng;obs.image]
+#Column	e_PAIP	(F12.8)	Error on image plane Image plane position angle (E_PA_img_plane)	[ucd=stat.error]
+#Column	DCMaj	(F12.9)	Deconvolved major axis (DC_Maj)	[ucd=phys.angSize]
+#Column	e_DCMaj	(F12.9)	Error on deconvolved major axis (E_DC_Maj)	[ucd=stat.error]
+#Column	DCMin	(F12.9)	Deconvolved minor axis (DC_Min)	[ucd=phys.angSize;src]
+#Column	e_DCMin	(F12.9)	Error on deconvolved minor axis (E_DC_Min)	[ucd=stat.error]
+#Column	DCPA	(F12.8)	Deconvolved position angle (DC_PA)	[ucd=pos.posAng]
+#Column	e_DCPA	(F12.8)	Error on deconvolved position angle (E_DC_PA)	[ucd=stat.error]
+#Column	DCMajIP	(F12.9)	Image plane deconvolved major axis (DC_Maj_img_plane)	[ucd=phys.angSize]
+#Column	e_DCMajIP	(F12.9)	Error on image plane deconvolved major axis (E_DC_Maj_img_plane)	[ucd=stat.error]
+#Column	DCMinIp	(F12.9)	Image plane deconvolved minor axis (DC_Min_img_plane)	[ucd=phys.angSize;src]
+#Column	e_DCMinIp	(F12.9)	Error on image plane deconvolved minor axis (E_DC_Min_img_plane)	[ucd=stat.error]
+#Column	DCPAIP	(F12.8)	Image plane deconvolved position angle (DC_PA_img_plane)	[ucd=pos.posAng;obs.image]
+#Column	e_DCPAIP	(F12.8)	Error on image plane deconvolved position angle (E_DC_PA_img_plane)	[ucd=stat.error]
+#Column	FtotIsl	(D12.5)	Total flux of island at 1.27GHz (Isl_Total_flux)	[ucd=phot.flux.density;em.radio.750-1500MHz]
+#Column	e_FtotIsl	(D12.5)	Error on total flux of island (E_Isl_Total_flux)	[ucd=stat.error]
+#Column	Islrms	(D12.5)	Average background RMS noise of island (Isl_rms)	[ucd=instr.background]
+#Column	Islmean	(D12.5)	Average background mean of island (Isl_mean)	[ucd=instr.background]
+#Column	ResIslrms	(D12.5)	Average residual background RMS noise of island (Resid_Isl_rms)	[ucd=instr.background]
+#Column	ResIslmean	(D12.5)	Average residual background mean of island (Resid_Isl_mean)	[ucd=instr.background]
+#Column	SCode	(A1)	[SMC] PyBDSF source flag (S_Code) (1)	[ucd=meta.code]
+_r	recno	SourceId	IslId	RAJ2000	e_RAJ2000	DEJ2000	e_DEJ2000	Ftot	e_Ftot	Fpeak	e_Fpeak	RAmdeg	e_RAmdeg	DEmdeg	e_DEmdeg	Maj	e_Maj	Min	e_Min	PA	e_PA	MajIP	e_MajIP	MinIP	e_MinIP	PAIP	e_PAIP	DCMaj	e_DCMaj	DCMin	e_DCMin	DCPA	e_DCPA	DCMajIP	e_DCMajIP	DCMinIp	e_DCMinIp	DCPAIP	e_DCPAIP	FtotIsl	e_FtotIsl	Islrms	Islmean	ResIslrms	ResIslmean	SCode
+arcsec	 	 	 	deg	deg	deg	deg	mJy	mJy	mJy/beam	mJy/beam	deg	deg	deg	deg	arcsec	arcsec	arcsec	arcsec	deg	deg	arcsec	arcsec	arcsec	arcsec	deg	deg	arcsec	arcsec	arcsec	arcsec	deg	deg	arcsec	arcsec	arcsec	arcsec	deg	deg	mJy	mJy	mJy/beam	mJy/beam	mJy/beam	mJy/beam	
+-----	--------	----	----	---------------	------------	---------------	------------	------------	------------	------------	------------	----------------	------------	---------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	------------	-
+0.331	   69942	2111	2058	147.03305738373	 7.93921e-05	-01.28180296360	 6.33054e-05	 1.08893e-04	 1.63555e-05	 9.06906e-05	 8.31141e-06	 147.03305738373	 7.93921e-05	 -1.28180296360	 6.33054e-05	 0.001957911	 0.000193994	 0.001649086	 0.000139789	 67.35518268	 23.63613376	 0.001957910	 0.000193994	 0.001649085	 0.000139789	 67.35608051	 23.63613376	 0.001069748	 0.000193994	 0.000174435	 0.000139789	 67.35518268	 23.63613376	 0.001069747	 0.000193994	 0.000174435	 0.000139789	 67.35608051	 23.63613376	 9.73143e-05	 9.84389e-06	 8.03364e-06	-9.79705e-08	 2.74108e-06	 2.41145e-08	S
+

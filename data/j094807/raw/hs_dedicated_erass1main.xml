@@ -1,0 +1,800 @@
+<?xml version="1.0"?>
+<VOTABLE xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.4">
+ <RESOURCE type="results">
+  <INFO name="QUERY_STATUS" value="OK">No errors detected in query preprocessing</INFO>
+  <TABLE>
+   <DESCRIPTION>Query result for:&#xA;SELECT TOP 100 * FROM erass1main WHERE ((ra BETWEEN 155.0198431 AND 155.0452828 AND dec BETWEEN 10.6549947 AND 10.6799947) OR (ra BETWEEN 147.0205253 AND 147.0455315 AND dec BETWEEN -1.2943208 AND -1.2693208))</DESCRIPTION>
+   <FIELD datatype="char" arraysize="*" name="__row" ID="DataLinkID"/>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id;meta.main" name="name">
+    <DESCRIPTION>Official IAU Source Designation (1eRASS JHHMMSS.s+DDMMSS)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id" name="detuid">
+    <DESCRIPTION>Unique Detection Identification (DETUID)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="int" ucd="meta.id;obs.field" name="skyfield_number" width="6">
+    <DESCRIPTION>Sky Tile Identification (SKYTILE)</DESCRIPTION>
+    <VALUES null="-2147483648"/>
+   </FIELD>
+   <FIELD datatype="short" ucd="meta.id" name="skyfield_source_number" width="4">
+    <DESCRIPTION>Source Identification in Each Sky Tile (ID_SRC)</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id;src" name="source_number">
+    <DESCRIPTION>Sequential Identification Number for Each Source in the Catalog</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id" name="hard_source_number">
+    <DESCRIPTION>Hard Catalog UID of Source with Strong Association or -UID If Weak Association</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="short" ucd="meta.id.parent" name="cluster_id" width="4">
+    <DESCRIPTION>Group Identification of Simultaneously Fitted Sources (ID_CLUSTER)</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.ra;meta.main" precision="F6" name="ra">
+    <DESCRIPTION>Right Ascension</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.dec;meta.main" precision="F6" name="dec">
+    <DESCRIPTION>Declination</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.galactic.lon" precision="F6" name="lii">
+    <DESCRIPTION>Galactic Longitude</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.galactic.lat" precision="F6" name="bii">
+    <DESCRIPTION>Galactic Latitude</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.ra" precision="F19" name="ra_raw">
+    <DESCRIPTION>Uncorrected Right Ascension (RA_RAW)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.dec" precision="E16" name="dec_raw">
+    <DESCRIPTION>Uncorrected Declination (DEC_RAW)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcsec" datatype="double" ucd="stat.error;pos.eq.ra;meta.main" precision="E8" name="ra_neg_err">
+    <DESCRIPTION>1-Sigma Lower Uncertainty for RA (RA_LOWERR)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcsec" datatype="double" ucd="stat.error;pos.eq.ra;meta.main" precision="F9" name="ra_pos_err">
+    <DESCRIPTION>1-Sigma Upper Uncertainty for RA (RA_UPERR)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcsec" datatype="double" ucd="stat.error;pos.eq.dec;meta.main" precision="F9" name="dec_neg_err">
+    <DESCRIPTION>1-Sigma Lower Uncertainty for Declination (DEC_LOWERR)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcsec" datatype="double" ucd="stat.error;pos.eq.dec;meta.main" precision="E8" name="dec_pos_err">
+    <DESCRIPTION>1-Sigma Upper Uncertainty for Declination (DEC_UPERR)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcsec" datatype="double" ucd="stat.error;pos" precision="F8" name="error_radius">
+    <DESCRIPTION>1-Sigma Positional Uncertainty (POS_ERR)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcsec" datatype="double" ucd="stat.error;pos" precision="F9" name="error_radius_raw">
+    <DESCRIPTION>Combined Positional Error, Raw Output from PSF Fitting (RADEC_ERR)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="d" datatype="double" ucd="time.epoch" precision="F3" name="time_onaxis">
+    <DESCRIPTION>Date/Time of the Observation of the Source Nearest to Optical Axis of Telescope</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="d" datatype="double" ucd="time.start;obs" precision="F3" name="time">
+    <DESCRIPTION>Date/Time of the First Observation of the Source (MJD_MIN)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="d" datatype="double" ucd="time.end;obs" precision="F3" name="end_time">
+    <DESCRIPTION>Date/Time of the Last Observation of the Source (MJD_MAX)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcsec" datatype="double" ucd="phys.angSize" precision="F7" name="source_extent" width="10">
+    <DESCRIPTION>Source Extent Parameter (EXT)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcsec" datatype="double" ucd="stat.error;phys.angSize" precision="F9" name="source_extent_error" width="13">
+    <DESCRIPTION>1-Sigma Error in Source Extent (EXT_ERR)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcsec" datatype="double" ucd="stat.error;phys.angSize" precision="F11" name="source_extent_neg_err" width="15">
+    <DESCRIPTION>1-Sigma Lower Uncertainty for Source Extent (EXT_LOWERR)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcsec" datatype="double" ucd="stat.error;phys.angSize" precision="F8" name="source_extent_pos_err" width="12">
+    <DESCRIPTION>1-Sigma Upper Uncertainty for Source Extent (EXT_UPERR)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.likelihood" precision="F7" name="extent_likelihood" width="13">
+    <DESCRIPTION>Extent Likelihood (EXT_LIKE)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.likelihood" precision="F7" name="b0_detect_likelihood" width="15">
+    <DESCRIPTION>Detection Likelihood in 0.2-2.3keV Band (DET_LIKE_0)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray" precision="F7" name="b1_counts" width="14">
+    <DESCRIPTION>Source Net Counts in 0.2-2.3keV Band (ML_CTS_1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="F8" name="b1_counts_error" width="15">
+    <DESCRIPTION>1-Sigma Combined Counts Error in 0.2-2.3keV Band (ML_CTS_ERR_1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="F9" name="b1_counts_neg_err" width="16">
+    <DESCRIPTION>1-Sigma Lower Counts Error in 0.2-2.3keV Band (ML_CTS_LOWERR_1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="F9" name="b1_counts_pos_err" width="16">
+    <DESCRIPTION>1-Sigma Upper Counts Error in 0.2-2.3keV Band (ML_CTS_UPERR_1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray.soft" precision="F10" name="b1_count_rate" width="15">
+    <DESCRIPTION>Source Count Rate in 0.2-2.3keV Band (ML_RATE_1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="F11" name="b1_count_rate_error" width="16">
+    <DESCRIPTION>1-Sigma Combined Count Rate Error in 0.2-2.3keV Band (ML_RATE_ERR_1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="E8" name="b1_count_rate_neg_err">
+    <DESCRIPTION>1-Sigma Lower Count Rate Error in 0.2-2.3keV Band (ML_RATE_LOWERR_1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="E7" name="b1_count_rate_pos_err">
+    <DESCRIPTION>1-Sigma Upper Count Rate Error in 0.2-2.3keV Band (ML_RATE_UPERR_1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray.soft" precision="E9" name="b1_flux">
+    <DESCRIPTION>Source Flux in 0.2-2.3keV Band (ML_FLUX_1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.soft" precision="E9" name="b1_flux_error">
+    <DESCRIPTION>1-Sigma Combined Error on Flux in 0.2-2.3keV Band (ML_FLUX_ERR_1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.soft" precision="E9" name="b1_flux_neg_err">
+    <DESCRIPTION>1-Sigma Lower Uncertainty for Flux in 0.2-2.3keV Band (ML_FLUX_LOWERR_1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.soft" precision="E9" name="b1_flux_pos_err">
+    <DESCRIPTION>1-Sigma Upper Uncertainty for Flux in 0.2-2.3keV Band (ML_FLUX_UPERR_1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcmin-2" datatype="double" ucd="instr.background" precision="F8" name="b1_bkg_counts" width="14">
+    <DESCRIPTION>Background at the Source Position in the 0.2-2.3keV Band (ML_BKG_1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure" precision="F7" name="b1_exposure" width="13">
+    <DESCRIPTION>Vignetted Exposure Time at the Source Position in 0.2-2.3keV Band (ML_EXP_1)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="instr.det.psf" precision="F7" name="b1_eef" width="9">
+    <DESCRIPTION>Enclosed Energy Fraction in 0.2-2.3keV Band (ML_EEF_1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="int" ucd="phot.count;em.X-ray.soft" name="b1_aperture_counts" width="6">
+    <DESCRIPTION>Total Counts Extracted within the Aperture in 0.2-2.3keV Band (APE_CTS_1)</DESCRIPTION>
+    <VALUES null="-2147483648"/>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="instr.background;em.X-ray.soft" precision="E8" name="b1_aperture_bkg_counts">
+    <DESCRIPTION>Background Counts Extracted within the Aperture in 0.2-2.3keV Band</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure" precision="F7" name="b1_aperture_exposure" width="13">
+    <DESCRIPTION>Exposure Map Value in 0.2-2.3keV Band at the Given Position (APE_EXP_1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="pixel" datatype="double" ucd="phys.angSize" precision="F7" name="b1_aperture_radius" width="10">
+    <DESCRIPTION>Extraction Radius in Pixels in the 0.2-2.3keV Band (APE_RADIUS_1)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.probability" precision="E9" name="b1_aperture_prob">
+    <DESCRIPTION>Poisson Probability That Extracted Counts Are Background Fluctuation</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.likelihood" precision="E9" name="p1_detect_likelihood">
+    <DESCRIPTION>Detection Likelihood in 0.2-0.5keV Band (DET_LIKE_P1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray.soft" precision="E8" name="p1_counts">
+    <DESCRIPTION>Source Net Counts in 0.2-0.5keV Band (ML_CTS_P1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="F8" name="p1_counts_error" width="13">
+    <DESCRIPTION>1-Sigma Combined Counts Error in 0.2-0.5keV Band (ML_CTS_ERR_P1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="E8" name="p1_counts_neg_err">
+    <DESCRIPTION>1-Sigma Lower Counts Error in 0.2-0.5keV Band (ML_CTS_LOWERR_P1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="F8" name="p1_counts_pos_err" width="14">
+    <DESCRIPTION>1-Sigma Upper Counts Error in 0.2-0.5keV Band (ML_CTS_UPERR_P1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray.soft" precision="E9" name="p1_count_rate">
+    <DESCRIPTION>Source Count Rate in 0.2-0.5keV Band (ML_RATE_P1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="E8" name="p1_count_rate_error">
+    <DESCRIPTION>1-Sigma Combined Count Rate Error in 0.2-0.5keV Band (ML_RATE_ERR_P1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="E9" name="p1_count_rate_neg_err">
+    <DESCRIPTION>1-Sigma Lower Count Rate Error in 0.2-0.5keV Band (ML_RATE_LOWERR_P1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="E8" name="p1_count_rate_pos_err">
+    <DESCRIPTION>1-Sigma Upper Count Rate Error in 0.2-0.5keV Band (ML_RATE_UPERR_P1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray" precision="E9" name="p1_flux">
+    <DESCRIPTION>Source Flux in 0.2-0.5keV Band (ML_FLUX_P1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.soft" precision="E9" name="p1_flux_error">
+    <DESCRIPTION>1-Sigma Combined Flux Error in 0.2-0.5keV Band (ML_FLUX_ERR_P1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.soft" precision="E9" name="p1_flux_neg_err">
+    <DESCRIPTION>1-Sigma Lower Flux Error in 0.2-0.5keV Band (ML_FLUX_LOWERR_P1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.soft" precision="E9" name="p1_flux_pos_err">
+    <DESCRIPTION>1-Sigma Upper Flux Error in 0.2-0.5keV Band (ML_FLUX_UPERR_P1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcmin-2" datatype="double" ucd="instr.background" precision="F9" name="p1_bkg_counts" width="14">
+    <DESCRIPTION>Background at the Source Position in 0.2-0.5keV Band (ML_BKG_P1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure" precision="F7" name="p1_exposure" width="13">
+    <DESCRIPTION>Vignetted Exposure Time at the Source Position in 0.2-0.5keV Band (ML_EXP_P1)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="instr.det.psf" precision="F7" name="p1_eef" width="9">
+    <DESCRIPTION>Enclosed Energy Fraction in 0.2-0.5keV Band (ML_EEF_P1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="int" ucd="phot.count;em.X-ray.soft" name="p1_aperture_counts" width="5">
+    <DESCRIPTION>Total Counts Extracted within the Aperture in 0.2-0.5keV Band (APE_CTS_P1)</DESCRIPTION>
+    <VALUES null="-2147483648"/>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="instr.background;em.X-ray.soft" precision="E8" name="p1_aperture_bkg_counts">
+    <DESCRIPTION>Background Counts Extracted within the Aperture in 0.2-0.5keV Band</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure" precision="F7" name="p1_aperture_exposure" width="13">
+    <DESCRIPTION>Exposure Map Value at the Given Position in the 0.2-0.5keV Band (APE_EXP_P1)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="pixel" datatype="double" ucd="phys.angSize" precision="F7" name="p1_aperture_radius" width="10">
+    <DESCRIPTION>Extraction Radius in Pixels in the 0.2-0.5keV Band (APE_RADIUS_P1)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.probability" precision="E9" name="p1_aperture_prob">
+    <DESCRIPTION>Poisson Probability That Extracted Counts Are Background Fluctuation</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.likelihood" precision="E9" name="p2_detect_likelihood">
+    <DESCRIPTION>Detection Likelihood in 0.5-1.0keV Band (DET_LIKE_P2)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray.soft" precision="F11" name="p2_counts" width="17">
+    <DESCRIPTION>Source Net Counts in 0.5-1.0keV Band (ML_CTS_P2)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="F9" name="p2_counts_error" width="14">
+    <DESCRIPTION>1-Sigma Combined Counts Error in 0.5-1.0keV Band (ML_CTS_ERR_P2)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="F11" name="p2_counts_neg_err" width="16">
+    <DESCRIPTION>1-Sigma Lower Counts Error in 0.5-1.0keV Band (ML_CTS_LOWERR_P2)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="F8" name="p2_counts_pos_err" width="15">
+    <DESCRIPTION>1-Sigma Upper Counts Error in 0.5-1.0keV Band (ML_CTS_UPERR_P2)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray.soft" precision="E9" name="p2_count_rate">
+    <DESCRIPTION>Source Count Rate in 0.5-1.0keV Band (ML_RATE_P2)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="E8" name="p2_count_rate_error">
+    <DESCRIPTION>1-Sigma Combined Count Rate Error in 0.5-1.0keV Band (ML_RATE_ERR_P2)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="E9" name="p2_count_rate_neg_err">
+    <DESCRIPTION>1-Sigma Lower Count Rate Error in 0.5-1.0keV Band (ML_RATE_LOWERR_P2)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="E8" name="p2_count_rate_pos_err">
+    <DESCRIPTION>1-Sigma Upper Count Rate Error in 0.5-1.0keV Band (ML_RATE_UPERR_P2)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray.soft" precision="E9" name="p2_flux">
+    <DESCRIPTION>Source Flux in 0.5-1.0keV Band (ML_FLUX_P2)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.soft" precision="E9" name="p2_flux_error">
+    <DESCRIPTION>1-Sigma Combined Flux Error in 0.5-1.0keV Band (ML_FLUX_ERR_P2)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.soft" precision="E9" name="p2_flux_neg_err">
+    <DESCRIPTION>1-Sigma Lower Flux Error in 0.5-1.0keV Band (ML_FLUX_LOWERR_P2)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.soft" precision="E9" name="p2_flux_pos_err">
+    <DESCRIPTION>1-Sigma Upper Flux Error in 0.5-1.0keV Band (ML_FLUX_UPERR_P2)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcmin-2" datatype="double" ucd="instr.background" precision="F9" name="p2_bkg_counts" width="14">
+    <DESCRIPTION>Background at the Source Position in 0.5-1.0keV Band (ML_BKG_P2)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure" precision="F7" name="p2_exposure" width="13">
+    <DESCRIPTION>Vignetted Exposure Time at the Source Position in 0.5-1.0keV Band (ML_EXP_P2)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="instr.det.psf" precision="F7" name="p2_eef" width="9">
+    <DESCRIPTION>Enclosed Energy Fraction in 0.5-1.0keV Band (ML_EEF_P2)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="int" ucd="phot.count;em.X-ray.soft" name="p2_aperture_counts" width="6">
+    <DESCRIPTION>Total Counts Extracted within the Aperture in 0.5-1.0keV Band (APE_CTS_P2)</DESCRIPTION>
+    <VALUES null="-2147483648"/>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="instr.background;em.X-ray.soft" precision="F11" name="p2_aperture_bkg_counts" width="17">
+    <DESCRIPTION>Background Counts Extracted within the Aperture in 0.5-1.0keV Band</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure" precision="F7" name="p2_aperture_exposure" width="13">
+    <DESCRIPTION>Exposure Map Value at the Given Position in the 0.5-1.0keV Band (APE_EXP_P2)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="pixel" datatype="double" ucd="phys.angSize" precision="F7" name="p2_aperture_radius" width="10">
+    <DESCRIPTION>Extraction Radius in Pixels in the 0.5-1.0keV Band (APE_RADIUS_P2)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.probability" precision="E9" name="p2_aperture_prob">
+    <DESCRIPTION>Poisson Probability That the Extracted Counts Are Background Fluctuation</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.likelihood" precision="E9" name="p3_detect_likelihood">
+    <DESCRIPTION>Detection Likelihood in 1.0-2.0keV Band (DET_LIKE_P3)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray.soft" precision="E7" name="p3_counts">
+    <DESCRIPTION>Source Net Counts in 1.0-2.0keV Band (ML_CTS_P3)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="F9" name="p3_counts_error" width="14">
+    <DESCRIPTION>1-Sigma Combined Counts Error in 1.0-2.0keV Band (ML_CTS_ERR_P3)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="E7" name="p3_counts_neg_err">
+    <DESCRIPTION>1-Sigma Lower Counts Error in 1.0-2.0keV Band (ML_CTS_LOWERR_P3)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="F8" name="p3_counts_pos_err" width="15">
+    <DESCRIPTION>1-Sigma Upper Counts Error in 1.0-2.0keV Band (ML_CTS_UPERR_P3)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray.soft" precision="E8" name="p3_count_rate">
+    <DESCRIPTION>Source Count Rate in 1.0-2.0keV Band (ML_RATE_P3)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="E8" name="p3_count_rate_error">
+    <DESCRIPTION>1-Sigma Combined Count Rate Error in 1.0-2.0keV Band (ML_RATE_ERR_P3)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="E8" name="p3_count_rate_neg_err">
+    <DESCRIPTION>1-Sigma Lower Count Rate Error in 1.0-2.0keV Band (ML_RATE_LOWERR_P3)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.soft" precision="F11" name="p3_count_rate_pos_err" width="16">
+    <DESCRIPTION>1-Sigma Upper Count Rate Error in 1.0-2.0keV Band (ML_RATE_UPERR_P3)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray.soft" precision="E9" name="p3_flux">
+    <DESCRIPTION>Source Flux in 1.0-2.0keV Band (ML_FLUX_P3)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.soft" precision="E9" name="p3_flux_error">
+    <DESCRIPTION>1-Sigma Combined Flux Error in 1.0-2.0keV Band (ML_FLUX_ERR_P3)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.soft" precision="E9" name="p3_flux_neg_err">
+    <DESCRIPTION>1-Sigma Lower Flux Error in 1.0-2.0keV Band (ML_FLUX_LOWERR_P3)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.soft" precision="E9" name="p3_flux_pos_err">
+    <DESCRIPTION>1-Sigma Upper Flux Error in 1.0-2.0keV Band (ML_FLUX_UPERR_P3)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="instr.background" precision="F9" name="p3_bkg_counts" width="15">
+    <DESCRIPTION>Background at the Source Position in 1.0-2.0keV Band (ML_BKG_P3)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure" precision="F7" name="p3_exposure" width="13">
+    <DESCRIPTION>Vignetted Exposure Time at the Source Position in 1.0-2.0keV Band (ML_EXP_P3)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="instr.det.psf" precision="F7" name="p3_eef" width="9">
+    <DESCRIPTION>Enclosed Energy Fraction in 1.0-2.0keV Band (ML_EEF_P3)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="int" ucd="phot.count;em.X-ray.soft" name="p3_aperture_counts" width="6">
+    <DESCRIPTION>Total Counts Extracted within the Aperture in 1.0-2.0keV Band (APE_CTS_P3)</DESCRIPTION>
+    <VALUES null="-2147483648"/>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="instr.background;em.X-ray.soft" precision="F11" name="p3_aperture_bkg_counts" width="17">
+    <DESCRIPTION>Background Counts Extracted within the Aperture in 1.0-2.0keV Band</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure" precision="F7" name="p3_aperture_exposure" width="13">
+    <DESCRIPTION>Exposure Map Value at the Given Position in the 1.0-2.0keV Band (APE_EXP_P3)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="pixel" datatype="double" ucd="phys.angSize" precision="F7" name="p3_aperture_radius" width="10">
+    <DESCRIPTION>Extraction Radius in Pixels in the 1.0-2.0keV Band (APE_RADIUS_P3)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.probability" precision="E9" name="p3_aperture_prob">
+    <DESCRIPTION>Poisson Probability That Extracted Counts Are Background Fluctuation</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.likelihood" precision="E9" name="p4_detect_likelihood">
+    <DESCRIPTION>Detection Likelihood in 2.0-5.0keV Band (DET_LIKE_P4)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray.medium" precision="E8" name="p4_counts">
+    <DESCRIPTION>Source Net Counts in 2.0-5.0keV Band (ML_CTS_P4)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="F9" name="p4_counts_error" width="14">
+    <DESCRIPTION>1-Sigma Combined Counts Error in 2.0-5.0keV Band (ML_CTS_ERR_P4)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="E8" name="p4_counts_neg_err">
+    <DESCRIPTION>1-Sigma Lower Counts Error in 2.0-5.0keV Band (ML_CTS_LOWERR_P4)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="F8" name="p4_counts_pos_err" width="15">
+    <DESCRIPTION>1-Sigma Upper Counts Error in 2.0-5.0keV Band (ML_CTS_UPERR_P4)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray.medium" precision="E9" name="p4_count_rate">
+    <DESCRIPTION>Source Count Rate in 2.0-5.0keV Band (ML_RATE_P4)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="E8" name="p4_count_rate_error">
+    <DESCRIPTION>1-Sigma Combined Count Rate Error in 2.0-5.0keV Band (ML_RATE_ERR_P4)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="E9" name="p4_count_rate_neg_err">
+    <DESCRIPTION>1-Sigma Lower Count Rate Error in 2.0-5.0keV Band (ML_RATE_LOWERR_P4)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="E8" name="p4_count_rate_pos_err">
+    <DESCRIPTION>1-Sigma Upper Count Rate Error in 2.0-5.0keV Band (ML_RATE_UPERR_P4)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray.medium" precision="E9" name="p4_flux">
+    <DESCRIPTION>Source Flux in 2.0-5.0keV Band (ML_FLUX_P4)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.medium" precision="E9" name="p4_flux_error">
+    <DESCRIPTION>1-Sigma Combined Flux Error in 2.0-5.0keV Band (ML_FLUX_ERR_P4)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.medium" precision="E9" name="p4_flux_neg_err">
+    <DESCRIPTION>1-Sigma Lower Flux Error in 2.0-5.0keV Band (ML_FLUX_LOWERR_P4)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.medium" precision="E9" name="p4_flux_pos_err">
+    <DESCRIPTION>1-Sigma Upper Flux Error in 2.0-5.0keV Band (ML_FLUX_UPERR_P4)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcmin-2" datatype="double" ucd="instr.background;em.X-ray.medium" precision="F8" name="p4_bkg_counts" width="13">
+    <DESCRIPTION>Background at the Source Position in 2.0-5.0keV Band (ML_BKG_P4)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure" precision="F7" name="p4_exposure" width="13">
+    <DESCRIPTION>Vignetted Exposure Time at the Source Position in 2.0-5.0keV Band (ML_EXP_P4)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="instr.det.psf" precision="F8" name="p4_eef" width="10">
+    <DESCRIPTION>Enclosed Energy Fraction in 2.0-5.0keV Band (ML_EEF_P4)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="int" ucd="phot.count;em.X-ray.medium" name="p4_aperture_counts" width="5">
+    <DESCRIPTION>Total Counts Extracted within the Aperture in 2.0-5.0keV Band (APE_CTS_P4)</DESCRIPTION>
+    <VALUES null="-2147483648"/>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="instr.background;em.X-ray.medium" precision="F11" name="p4_aperture_bkg_counts" width="17">
+    <DESCRIPTION>Background Counts Extracted within the Aperture in 2.0-5.0keV Band</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure" precision="F7" name="p4_aperture_exposure" width="13">
+    <DESCRIPTION>Exposure Map Value at the Given Position in the 2.0-5.0keV Band (APE_EXP_P4)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="pixel" datatype="double" ucd="phys.angSize" precision="F7" name="p4_aperture_radius" width="10">
+    <DESCRIPTION>Extraction Radius in Pixels in the 2.0-5.0keV Band (APE_RADIUS_P4)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.probability" precision="E9" name="p4_aperture_prob">
+    <DESCRIPTION>Poisson Probability That Extracted Counts Are Background Fluctuation</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.likelihood" precision="E9" name="p5_detect_likelihood">
+    <DESCRIPTION>Detection Likelihood in 5.0-8.0keV Band (DET_LIKE_P5)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray.medium" precision="E8" name="p5_counts">
+    <DESCRIPTION>Source Net Counts in 5.0-8.0keV Band (ML_CTS_P5)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="F8" name="p5_counts_error" width="13">
+    <DESCRIPTION>1-Sigma Combined Counts Error in 5.0-8.0keV Band (ML_CTS_ERR_P5)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="E8" name="p5_counts_neg_err">
+    <DESCRIPTION>1-Sigma Lower Counts Error in 5.0-8.0keV Band (ML_CTS_LOWERR_P5)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="F8" name="p5_counts_pos_err" width="13">
+    <DESCRIPTION>1-Sigma Upper Counts Error in 5.0-8.0keV Band (ML_CTS_UPERR_P5)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray.medium" precision="E9" name="p5_count_rate">
+    <DESCRIPTION>Source Count Rate in 5.0-8.0keV Band (ML_RATE_P5)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="F11" name="p5_count_rate_error" width="14">
+    <DESCRIPTION>1-Sigma Combined Count Rate Error in 5.0-8.0keV Band (ML_RATE_ERR_P5)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="E9" name="p5_count_rate_neg_err">
+    <DESCRIPTION>1-Sigma Lower Count Rate Error in 5.0-8.0keV Band (ML_RATE_LOWERR_P5)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="F11" name="p5_count_rate_pos_err" width="14">
+    <DESCRIPTION>1-Sigma Upper Count Rate Error in 5.0-8.0keV Band (ML_RATE_UPERR_P5)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray.medium" precision="E9" name="p5_flux">
+    <DESCRIPTION>Source Flux in 5.0-8.0keV Band (ML_FLUX_P5)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.medium" precision="E9" name="p5_flux_error">
+    <DESCRIPTION>1-Sigma Combined Flux Error in 5.0-8.0keV Band (ML_FLUX_ERR_P5)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.medium" precision="E9" name="p5_flux_neg_err">
+    <DESCRIPTION>1-Sigma Lower Flux Error in 5.0-8.0keV Band (ML_FLUX_LOWERR_P5)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.medium" precision="E9" name="p5_flux_pos_err">
+    <DESCRIPTION>1-Sigma Upper Flux Error in 5.0-8.0keV Band (ML_FLUX_UPERR_P5)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcmin-2" datatype="double" ucd="instr.background" precision="F9" name="p5_bkg_counts" width="13">
+    <DESCRIPTION>Background at the Source Position in 5.0-8.0keV Band (ML_BKG_P5)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure" precision="F7" name="p5_exposure" width="13">
+    <DESCRIPTION>Vignetted Exposure Time at the Source Position in 5.0-8.0keV Band (ML_EXP_P5)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="instr.det.psf" precision="F8" name="p5_eef" width="10">
+    <DESCRIPTION>Enclosed Energy Fraction in 5.0-8.0keV Band (ML_EEF_P5)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="short" ucd="phot.count;em.X-ray.medium" name="p5_aperture_counts" width="4">
+    <DESCRIPTION>Total Counts Extracted within the Aperture in 5.0-8.0keV Band (APE_CTS_P5)</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="instr.background" precision="F11" name="p5_aperture_bkg_counts" width="17">
+    <DESCRIPTION>Background Counts Extracted within the Aperture in 5.0-8.0keV Band</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure" precision="F7" name="p5_aperture_exposure" width="13">
+    <DESCRIPTION>Exposure Map Value at the Given Position in the 5.0-8.0keV Band (APE_EXP_P5)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="pixel" datatype="double" ucd="phys.angSize" precision="F7" name="p5_aperture_radius" width="10">
+    <DESCRIPTION>Extraction Radius in Pixels in the 5.0-8.0keV Band (APE_RADIUS_P5)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.probability" precision="E9" name="p5_aperture_prob">
+    <DESCRIPTION>Poisson Probability That Extracted Counts Are Background Fluctuation</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.likelihood" precision="E9" name="p6_detect_likelihood">
+    <DESCRIPTION>Detection Likelihood in 4.0-10.0keV Band (DET_LIKE_P6)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray.medium" precision="E9" name="p6_counts">
+    <DESCRIPTION>Source Net Counts in 4.0-10.0keV Band (ML_CTS_P6)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="F8" name="p6_counts_error" width="13">
+    <DESCRIPTION>1-Sigma Combined Counts Error in 4.0-10.0keV Band (ML_CTS_ERR_P6)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="E9" name="p6_counts_neg_err">
+    <DESCRIPTION>1-Sigma Lower Counts Error in 4.0-10.0keV Band (ML_CTS_LOWERR_P6)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="F8" name="p6_counts_pos_err" width="14">
+    <DESCRIPTION>1-Sigma Upper Counts Error in 4.0-10.0keV Band (ML_CTS_UPERR_P6)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray.medium" precision="E9" name="p6_count_rate">
+    <DESCRIPTION>Source Count Rate in 4.0-10.0keV Band (ML_RATE_P6)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="E8" name="p6_count_rate_error">
+    <DESCRIPTION>1-Sigma Combined Count Rate Error in 4.0-10.0keV Band (ML_RATE_ERR_P6)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="E9" name="p6_count_rate_neg_err">
+    <DESCRIPTION>1-Sigma Lower Count Rate Error in 4.0-10.0keV Band (ML_RATE_LOWERR_P6)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="F11" name="p6_count_rate_pos_err" width="15">
+    <DESCRIPTION>1-Sigma Upper Count Rate Error in 4.0-10.0keV Band (ML_RATE_UPERR_P6)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray.medium" precision="E9" name="p6_flux">
+    <DESCRIPTION>Source Flux in 4.0-10.0keV Band (ML_FLUX_P6)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.medium" precision="E9" name="p6_flux_error">
+    <DESCRIPTION>1-Sigma Combined Flux Error in 4.0-10.0keV Band (ML_FLUX_ERR_P6)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.medium" precision="E9" name="p6_flux_neg_err">
+    <DESCRIPTION>1-Sigma Lower Flux Error in 4.0-10.0keV Band (ML_FLUX_LOWERR_P6)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.medium" precision="E9" name="p6_flux_pos_err">
+    <DESCRIPTION>1-Sigma Upper Flux Error in 4.0-10.0keV Band (ML_FLUX_UPERR_P6)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcmin-2" datatype="double" ucd="instr.background" precision="F8" name="p6_bkg_counts" width="12">
+    <DESCRIPTION>Background at the Source Position in 4.0-10.0keV Band (ML_BKG_P6)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure" precision="F7" name="p6_exposure" width="13">
+    <DESCRIPTION>Vignetted Exposure Time at the Source Position in 4.0-10.0keV Band (ML_EXP_P6)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="instr.det.psf" precision="F8" name="p6_eef" width="10">
+    <DESCRIPTION>Enclosed Energy Fraction in 4.0-10.0keV Band (ML_EEF_P6)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="short" ucd="phot.count;em.X-ray.medium" name="p6_aperture_counts" width="4">
+    <DESCRIPTION>Total Counts Extracted within the Aperture in 4.0-10.0keV Band (APE_CTS_P6)</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="instr.background" precision="F11" name="p6_aperture_bkg_counts" width="17">
+    <DESCRIPTION>Background Counts Extracted within the Aperture in 4.0-10.0keV Band</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure" precision="F7" name="p6_aperture_exposure" width="13">
+    <DESCRIPTION>Exposure Map Value at the Given Position in the 4.0-10.0keV Band (APE_EXP_P6)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="pixel" datatype="double" ucd="phys.angSize" precision="F7" name="p6_aperture_radius" width="10">
+    <DESCRIPTION>Extraction Radius in Pixels in the 4.0-10.0keV Band (APE_RADIUS_P6)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.probability" precision="E9" name="p6_aperture_prob">
+    <DESCRIPTION>Poisson Probability That Extracted Counts Are Background Fluctuation</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.likelihood" precision="E9" name="p7_detect_likelihood">
+    <DESCRIPTION>Detection Likelihood in 5.1-6.1keV Band (DET_LIKE_P7)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray.medium" precision="F11" name="p7_counts" width="16">
+    <DESCRIPTION>Source Net Counts in 5.1-6.1keV Band (ML_CTS_P7)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="F8" name="p7_counts_error" width="12">
+    <DESCRIPTION>1-Sigma Combined Counts Error in 5.1-6.1keV Band (ML_CTS_ERR_P7)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="F11" name="p7_counts_neg_err" width="14">
+    <DESCRIPTION>1-Sigma Lower Counts Error in 5.1-6.1keV Band (ML_CTS_LOWERR_P7)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="F8" name="p7_counts_pos_err" width="12">
+    <DESCRIPTION>1-Sigma Upper Counts Error in 5.1-6.1keV Band (ML_CTS_UPERR_P7)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray.medium" precision="E9" name="p7_count_rate">
+    <DESCRIPTION>Source Count Rate in 5.1-6.1keV Band (ML_RATE_P7)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="E8" name="p7_count_rate_error">
+    <DESCRIPTION>1-Sigma Combined Count Rate Error in 5.1-6.1keV Band (ML_RATE_ERR_P7)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="E9" name="p7_count_rate_neg_err">
+    <DESCRIPTION>1-Sigma Lower Count Rate Error in 5.1-6.1keV Band (ML_RATE_LOWERR_P7)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="E8" name="p7_count_rate_pos_err">
+    <DESCRIPTION>1-Sigma Upper Count Rate Error in 5.1-6.1keV Band (ML_RATE_UPERR_P7)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray.medium" precision="E9" name="p7_flux">
+    <DESCRIPTION>Source Flux in 5.1-6.1keV Band (ML_FLUX_P7)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.medium" precision="E9" name="p7_flux_error">
+    <DESCRIPTION>1-Sigma Combined Flux Error in 5.1-6.1keV Band (ML_FLUX_ERR_P7)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.medium" precision="E9" name="p7_flux_neg_err">
+    <DESCRIPTION>1-Sigma Lower Flux Error in 5.1-6.1keV Band (ML_FLUX_LOWERR_P7)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.medium" precision="E9" name="p7_flux_pos_err">
+    <DESCRIPTION>1-Sigma Upper Flux Error in 5.1-6.1keV Band (ML_FLUX_UPERR_P7)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcmin-2" datatype="double" ucd="instr.background" precision="F9" name="p7_bkg_counts" width="13">
+    <DESCRIPTION>Background at the Source Position in 5.1-6.1keV Band (ML_BKG_P7)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure" precision="F7" name="p7_exposure" width="13">
+    <DESCRIPTION>Vignetted Exposure Time at the Source Position in 5.1-6.1keV Band (ML_EXP_P7)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="instr.det.psf" precision="F8" name="p7_eef" width="10">
+    <DESCRIPTION>Enclosed Energy Fraction in 5.1-6.1keV Band (ML_EEF_P7)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="short" ucd="phot.count;em.X-ray.medium" name="p7_aperture_counts" width="4">
+    <DESCRIPTION>Total Counts Extracted within the Aperture in 5.1-6.1keV Band (APE_CTS_P7)</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="instr.background" precision="F11" name="p7_aperture_bkg_counts" width="16">
+    <DESCRIPTION>Background Counts Extracted within the Aperture in 5.1-6.1keV Band</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure" precision="F7" name="p7_aperture_exposure" width="13">
+    <DESCRIPTION>Exposure Map Value at the Given Position in the 5.1-6.1keV Band (APE_EXP_P7)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="pixel" datatype="double" ucd="phys.angSize" precision="F7" name="p7_aperture_radius" width="10">
+    <DESCRIPTION>Extraction Radius in Pixels in the 5.1-6.1keV Band (APE_RADIUS_P7)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.probability" precision="E9" name="p7_aperture_prob">
+    <DESCRIPTION>Poisson Probability That Extracted Counts Are Background Fluctuation</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.likelihood" precision="E9" name="p8_detect_likelihood">
+    <DESCRIPTION>Detection Likelihood in 6.2-7.1keV Band (DET_LIKE_P8)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray.medium" precision="E8" name="p8_counts">
+    <DESCRIPTION>Source Net Counts in 6.2-7.1keV Band (ML_CTS_P8)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="F8" name="p8_counts_error" width="11">
+    <DESCRIPTION>1-Sigma Combined Counts Error in 6.2-7.1keV Band (ML_CTS_ERR_P8)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="E8" name="p8_counts_neg_err">
+    <DESCRIPTION>1-Sigma Lower Counts Error in 6.2-7.1keV Band (ML_CTS_LOWERR_P8)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="F8" name="p8_counts_pos_err" width="11">
+    <DESCRIPTION>1-Sigma Upper Counts Error in 6.2-7.1keV Band (ML_CTS_UPERR_P8)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray.medium" precision="E9" name="p8_count_rate">
+    <DESCRIPTION>Source Count Rate in 6.2-7.1keV Band (ML_RATE_P8)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="E8" name="p8_count_rate_error">
+    <DESCRIPTION>1-Sigma Combined Count Rate Error in 6.2-7.1keV Band (ML_RATE_ERR_P8)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="E9" name="p8_count_rate_neg_err">
+    <DESCRIPTION>1-Sigma Lower Count Rate Error in 6.2-7.1keV Band (ML_RATE_LOWERR_P8)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="E8" name="p8_count_rate_pos_err">
+    <DESCRIPTION>1-Sigma Upper Count Rate Error in 6.2-7.1keV Band (ML_RATE_UPERR_P8)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray.medium" precision="E9" name="p8_flux">
+    <DESCRIPTION>Source Flux in 6.2-7.1keV Band (ML_FLUX_P8)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.medium" precision="E9" name="p8_flux_error">
+    <DESCRIPTION>1-Sigma Combined Flux Error in 6.2-7.1keV Band (ML_FLUX_ERR_P8)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.medium" precision="E9" name="p8_flux_neg_err">
+    <DESCRIPTION>1-Sigma Lower Flux Error in 6.2-7.1keV Band (ML_FLUX_LOWERR_P8)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.medium" precision="E9" name="p8_flux_pos_err">
+    <DESCRIPTION>1-Sigma Upper Flux Error in 6.2-7.1keV Band (ML_FLUX_UPERR_P8)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcmin-2" datatype="double" ucd="instr.background" precision="F9" name="p8_bkg_counts" width="12">
+    <DESCRIPTION>Background at the Source Position in 6.2-7.1keV Band (ML_BKG_P8)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure" precision="F7" name="p8_exposure" width="13">
+    <DESCRIPTION>Vignetted Exposure Time at the Source Position in 6.2-7.1keV Band (ML_EXP_P8)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="instr.det.psf" precision="F8" name="p8_eef" width="10">
+    <DESCRIPTION>Enclosed Energy Fraction in 6.2-7.1keV Band (ML_EEF_P8)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="short" ucd="phot.count;em.X-ray.medium" name="p8_aperture_counts" width="3">
+    <DESCRIPTION>Total Counts Extracted within the Aperture in 6.2-7.1keV Band (APE_CTS_P8)</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="instr.background" precision="F11" name="p8_aperture_bkg_counts" width="16">
+    <DESCRIPTION>Background Counts Extracted within the Aperture in 6.2-7.1keV Band</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure" precision="F7" name="p8_aperture_exposure" width="13">
+    <DESCRIPTION>Exposure Map Value at the Given Position in the 6.2-7.1keV Band (APE_EXP_P8)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="pixel" datatype="double" ucd="phys.angSize" precision="F7" name="p8_aperture_radius" width="10">
+    <DESCRIPTION>Extraction Radius in Pixels in the 6.2-7.1keV Band (APE_RADIUS_P8)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.probability" precision="E9" name="p8_aperture_prob">
+    <DESCRIPTION>Poisson Probability That Extracted Counts Are Background Fluctuation</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.likelihood" precision="E9" name="p9_detect_likelihood">
+    <DESCRIPTION>Detection Likelihood in 7.2-8.2keV Band (DET_LIKE_P9)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray.medium" precision="E8" name="p9_counts">
+    <DESCRIPTION>Source Net Counts in 7.2-8.2keV Band (ML_CTS_P9)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="F8" name="p9_counts_error" width="11">
+    <DESCRIPTION>1-Sigma Combined Counts Error in 7.2-8.2keV Band (ML_CTS_ERR_P9)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="E8" name="p9_counts_neg_err">
+    <DESCRIPTION>1-Sigma Lower Counts Error in 7.2-8.2keV Band (ML_CTS_LOWERR_P9)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="F8" name="p9_counts_pos_err" width="11">
+    <DESCRIPTION>1-Sigma Upper Counts Error in 7.2-8.2keV Band (ML_CTS_UPERR_P9)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray.medium" precision="E9" name="p9_count_rate">
+    <DESCRIPTION>Source Count Rate in 7.2-8.2keV Band (ML_RATE_P9)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="E8" name="p9_count_rate_error">
+    <DESCRIPTION>1-Sigma Combined Count Rate Error in 7.2-8.2keV Band (ML_RATE_ERR_P9)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="E9" name="p9_count_rate_neg_err">
+    <DESCRIPTION>1-Sigma Lower Count Rate Error in 7.2-8.2keV Band (ML_RATE_LOWERR_P9)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray.medium" precision="E8" name="p9_count_rate_pos_err">
+    <DESCRIPTION>1-Sigma Upper Count Rate Error in 7.2-8.2keV Band (ML_RATE_UPERR_P9)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray.medium" precision="E9" name="p9_flux">
+    <DESCRIPTION>Source Flux in 7.2-8.2keV Band (ML_FLUX_P9)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.medium" precision="E9" name="p9_flux_error">
+    <DESCRIPTION>1-Sigma Combined Flux Error in 7.2-8.2keV Band (ML_FLUX_ERR_P9)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.medium" precision="E9" name="p9_flux_neg_err">
+    <DESCRIPTION>1-Sigma Lower Flux Error in 7.2-8.2keV Band (ML_FLUX_LOWERR_P9)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray.medium" precision="E9" name="p9_flux_pos_err">
+    <DESCRIPTION>1-Sigma Upper Flux Error in 7.2-8.2keV Band (ML_FLUX_UPERR_P9)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcmin-2" datatype="double" ucd="instr.background;em.X-ray.medium" precision="F10" name="p9_bkg_counts" width="13">
+    <DESCRIPTION>Background at the Source Position in 7.2-8.2keV Band (ML_BKG_P9)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure" precision="F7" name="p9_exposure" width="13">
+    <DESCRIPTION>Vignetted Exposure Time at the Source Position in 7.2-8.2keV Band (ML_EXP_P9)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="instr.det.psf" precision="F8" name="p9_eef" width="10">
+    <DESCRIPTION>Enclosed Energy Fraction in 7.2-8.2keV Band (ML_EEF_P9)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="short" ucd="phot.count;em.X-ray.medium" name="p9_aperture_counts" width="3">
+    <DESCRIPTION>Total Counts Extracted within the Aperture in 7.2-8.2keV Band (APE_CTS_P9)</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="instr.background" precision="F11" name="p9_aperture_bkg_counts" width="16">
+    <DESCRIPTION>Background Counts Extracted within the Aperture in 7.2-8.2keV Band</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure" precision="F7" name="p9_aperture_exposure" width="13">
+    <DESCRIPTION>Exposure Map Value at the Given Position in the 7.2-8.2keV Band (APE_EXP_P9)</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="pixel" datatype="double" ucd="phys.angSize" precision="F7" name="p9_aperture_radius" width="10">
+    <DESCRIPTION>Extraction Radius in Pixels in the 7.2-8.2keV Band (APE_RADIUS_P9)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.probability" precision="E9" name="p9_aperture_prob">
+    <DESCRIPTION>Poisson Probability That Extracted Counts Are Background Fluctuation</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="int" ucd="phot.count;em.X-ray.soft" name="s_aperture_counts" width="6">
+    <DESCRIPTION>Total Counts Extracted within the Aperture in 0.5-2.0keV Band (APE_CTS_S)</DESCRIPTION>
+    <VALUES null="-2147483648"/>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="instr.background" precision="F9" name="s_aperture_bkg_counts" width="14">
+    <DESCRIPTION>Background Counts Extracted within the Aperture in 0.5-2.0keV Band</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure" precision="F7" name="s_aperture_exposure" width="13">
+    <DESCRIPTION>Exposure Map Value at the Given Position in the 0.5-2.0keV Band (APE_EXP_S)</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.probability" precision="E17" name="s_aperture_prob">
+    <DESCRIPTION>Poisson Probability That Extracted Counts Are Background Fluctuation</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="short" ucd="meta.code" name="srcpos_snr_flag" width="1">
+    <DESCRIPTION>Flag Indicates Source May Lie within an Overdense Region Near Supernova Remnant</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD datatype="short" ucd="meta.code" name="srcpos_bps_flag" width="1">
+    <DESCRIPTION>Flag Indicates Source May Lie within an Overdense Region Near Bright Source</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD datatype="short" ucd="meta.code" name="srcpos_scl_flag" width="1">
+    <DESCRIPTION>Flag Indicates Source May Lie within an Overdense Region Near Stellar Cluster</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD datatype="short" ucd="meta.code" name="srcpos_lga_flag" width="1">
+    <DESCRIPTION>Flag Indicates Source May Lie within an Overdense Region Near Local Large Galaxy</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD datatype="short" ucd="meta.code" name="srcpos_gc_flag" width="1">
+    <DESCRIPTION>Flag Indicates Source May Lie within an Overdense Region Near Galaxy Cluster</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD datatype="short" ucd="meta.code" name="no_radec_err_flag" width="1">
+    <DESCRIPTION>Boolean Flag Indicates Source Contained No Position Uncertainty</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD datatype="short" ucd="meta.code" name="no_ext_err_flag" width="1">
+    <DESCRIPTION>Boolean Flag Indicates Source Contained No Extent Error</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD datatype="short" ucd="meta.code" name="no_cts_err_flag" width="1">
+    <DESCRIPTION>Boolean Flag Indicates Source Contained No Counts Error</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD datatype="short" ucd="meta.code" name="optical_flag" width="1">
+    <DESCRIPTION>Boolean Flag Indicates Source Matched within 15-arcsec of a Bright Optical Star</DESCRIPTION>
+    <VALUES null="-32768"/>
+   </FIELD>
+   <FIELD datatype="double" name="__x_ra_dec"/>
+   <FIELD datatype="double" name="__y_ra_dec"/>
+   <FIELD datatype="double" name="__z_ra_dec"/>
+   <DATA>
+    <BINARY>
+     <STREAM encoding="base64">
+
+     </STREAM>
+    </BINARY>
+   </DATA>
+  </TABLE>
+ </RESOURCE>
+ <RESOURCE utype="adhoc:service" type="meta">
+  <PARAM datatype="char" arraysize="*" name="standardID" value="ivo://ivoa.net/std/DataLink#links-1.1"/>
+  <PARAM datatype="char" arraysize="*" name="accessURL" value="https://heasarc.gsfc.nasa.gov/xamin/vo/datalink/erass1main?datalink_key&amp;"/>
+  <GROUP name="inputParams">
+   <PARAM ref="DataLinkID" datatype="char" arraysize="*" name="id" value=""/>
+  </GROUP>
+ </RESOURCE>
+</VOTABLE>

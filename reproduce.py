@@ -1,10 +1,10 @@
-"""Recompute J130505 from public data in a temporary workspace. No network or credentials required."""
+"""Recompute J094807 and J130505 from archived observations. No network or credentials required."""
 
 import contextlib
 import hashlib
-import os
 import shutil
 import sys
+import subprocess
 import tempfile
 from pathlib import Path
 import numpy as np
@@ -48,7 +48,7 @@ def check_spectra(k, raw, res):
     print("Verified DESI spectrum against the original byte ranges.")
 
 
-def run_analysis():
+def analyze_j130505():
     from astrometry import k, oids, raw, res, center, z, geometry, position
     from spectra import optical, xray, diff
     from lemur import verify
@@ -90,35 +90,90 @@ def run_analysis():
     return ratio
 
 
-def main():
-    check_files()
-    output = ROOT / "build"
-    output.mkdir(exist_ok=True)
+def verify_tables(
+    reference, generated, count, *, recursive=False, rtol=1e-6, atol=1e-8
+):
+    """Check the numerical outputs, including small physical units and exact event counts."""
+    files = sorted(reference.rglob("*.csv") if recursive else reference.glob("*.csv"))
+    if len(files) != count:
+        raise RuntimeError(f"Expected {count} reference tables in {reference}")
+    for path in files:
+        rel = path.relative_to(reference)
+        a = pd.read_csv(path)
+        b = pd.read_csv(generated / rel)
+        pd.testing.assert_frame_equal(a, b, check_exact=False, rtol=rtol, atol=atol)
+        for col in a.select_dtypes(include=["integer", "bool"]).columns:
+            pd.testing.assert_series_equal(a[col], b[col], check_exact=True)
+        for col in (
+            "flux",
+            "fluerr",
+            "standard",
+            "hard",
+            "soft",
+            "soft_above08",
+            "UL_B",
+            "UL_S",
+        ):
+            if col in a and a[col].dtype.kind == "f":
+                np.testing.assert_allclose(a[col], b[col], rtol=rtol, atol=1e-22)
+        print("Verified", path.relative_to(ROOT / "results"))
+
+
+def j094807(output):
+    # Keep this pipeline's local modules isolated from the original J130505 modules.
+    data = ROOT / "data" / "j094807"
+    with tempfile.TemporaryDirectory() as td:
+        temp = Path(td)
+        for name in ("raw", "match"):
+            shutil.copytree(data / name, temp / name)
+        for log in data.glob("*.tsv"):
+            shutil.copy(log, temp)
+        for shared in (
+            "aciss_2am_cy26.arf",
+            "aciss_2am_cy26.rmf",
+            "aciss_aimpt_cy26.arf",
+        ):
+            shutil.copy(ROOT / "data" / "raw" / shared, temp / "raw")
+        with (output / "J094807.log").open("w", encoding="utf-8") as log:
+            subprocess.run(
+                [sys.executable, str(ROOT / "analysis" / "j094807" / "run.py")],
+                cwd=temp,
+                stdout=log,
+                check=True,
+            )
+        verify_tables(ROOT / "results" / "J094807", temp / "res", 38, recursive=True)
+        shutil.copytree(temp / "res", output / "J094807", dirs_exist_ok=True)
+        shutil.copyfile(temp / "J094807.png", output / "J094807.png")
+
+
+def j130505(output):
     with tempfile.TemporaryDirectory() as td, contextlib.chdir(td):
         shutil.copytree(ROOT / "data" / "raw", "raw")
         shutil.copytree(ROOT / "data" / "spectrum", "res")
         with (output / "analysis.log").open(
             "w", encoding="utf-8"
         ) as log, contextlib.redirect_stdout(log):
-            ratio = run_analysis()
-        files = sorted((ROOT / "results").glob("*.csv"))
-        if len(files) != 14:
-            raise RuntimeError("Expected 14 reference tables")
-        for p in files:
-            a = pd.read_csv(p)
-            b = pd.read_csv(Path("res") / p.name)
-            pd.testing.assert_frame_equal(a, b, check_exact=False, rtol=2e-5, atol=3e-6)
-            shutil.copyfile(Path("res") / p.name, output / p.name)
-            print("Verified", p.name)
+            ratio = analyze_j130505()
+        verify_tables(ROOT / "results", Path("res"), 14, rtol=2e-5, atol=3e-6)
+        for path in (ROOT / "results").glob("*.csv"):
+            shutil.copyfile(Path("res") / path.name, output / path.name)
         shutil.copyfile("J130505-Candidate.png", output / "J130505.png")
-        visits = pd.read_csv(output / "fp_events.csv")
         print(
-            f"Confirmed {visits.on.sum()} events against {visits.bg.sum():.2f} expected background."
+            f"At the DESI redshift, J130505 gives {ratio:.1f} times the stellar estimate."
         )
-        print(
-            f"At the DESI redshift, the measured band gives {ratio:.1f} times the stellar estimate."
-        )
-        print("All tables matched. The figure, log and tables are in build/.")
+
+
+def main():
+    from combined import combine
+
+    check_files()
+    output = ROOT / "build"
+    output.mkdir(exist_ok=True)
+    j094807(output)
+    j130505(output)
+    combine(output / "J094807", output, output / "combined")
+    verify_tables(ROOT / "results" / "combined", output / "combined", 2)
+    print("All 54 result tables matched. Both figures, logs and tables are in build/.")
 
 
 if __name__ == "__main__":

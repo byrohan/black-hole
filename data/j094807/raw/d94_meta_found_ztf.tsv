@@ -1,0 +1,48 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-16T07:13:06 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-16T07:13:06	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2FA%2BA%2F675%2FA195%2Fmast&-c=147.03314119+-1.28184115&-c.rs=3&-out.max=5&-out.add=_r&-out.all=1	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=147.033141-01.281841,rs=3.	
+#Constraint -out.all=1
+
+#RESOURCE=yCat_36750195
+#Name: J/A+A/675/A195
+#Title: ZTF DR11 classification in ZTF/4MOST sky (Sanchez-Saez+, 2023)
+#INFO	ivoid=ivo://cds.vizier/j/a+a/675/a195	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/a+a/675/a195	    IVOID of underlying data collection
+#INFO	creator=Sanchez-Saez P.	    First author or institution
+#INFO	cites=bibcode:2023A&A...675A.195S	    Article or Data origin sources
+#INFO	journal=A&A	    Journal name
+#INFO	original_date=2023	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/A+A/675/A195	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.36750195	    Dataset identifier that can be used for citation
+#INFO	publication_date=2024-11-06	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_A_A_675_A195_mast:
+#Name: J/A+A/675/A195/mast
+#Title: Master catalog used to generate the LS
+#Column	_r	(F5.3)	Distance from center (147.033141-01.281841)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	recno	(I8)	Record number assigned by the VizieR team. Should Not be used for identification.	[ucd=meta.record]
+#Column	SourceId	(a33)	ID from source catalog (source_id)	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F10.6)	Right ascension from source catalog (J2000) (source_ra)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F10.6)	Declination from source catalog (J2000) (source_dec)	[ucd=pos.eq.dec;meta.main]
+#Column	Per	(a18)	Period from source catalog (source_period)	[ucd=time.period]
+#Column	Class	(a24)	Class from source catalog (source_class)	[ucd=meta.code.class]
+#Column	ClassALeRCE	(a14)	Class for the ALeRCE broker taxonomy (Sanchez-Saez et al., 2021AJ....161..141S) (classALeRCE)	[ucd=meta.code.class]
+#Column	Cat	(a16)	Name of the source catalog (source_cat)	[ucd=meta.id;meta.dataset]
+#Column	z	(F9.6)	? Redshift from the source catalog (source_redshift)	[ucd=src.redshift]
+#Column	ClassDR11	(a14)	Class adopted in this work (class_DR11)	[ucd=meta.code.class]
+_r	recno	SourceId	RAJ2000	DEJ2000	Per	Class	ClassALeRCE	Cat	z	ClassDR11
+arcsec	 	 	deg	deg	d	 	 	 	 	
+-----	--------	---------------------------------	----------	----------	------------------	------------------------	--------------	----------------	---------	--------------
+0.054	 1263883	4258407247967350784              	147.033127	-01.281846	None              	StarForming             	nonvar-galaxy 	SDSS-galaxy     	         	nonvar-galaxy
+

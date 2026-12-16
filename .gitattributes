@@ -1,3 +1,9 @@
 data/** -text
 results/** -text
 *.png binary
+*.fits binary
+*.fits.gz binary
+*.rmf binary
+*.arf binary
+# Preserve the observatories' original table padding and line endings.
+data/j094807/raw/** -whitespace

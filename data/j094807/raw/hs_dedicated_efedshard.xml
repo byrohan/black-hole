@@ -1,0 +1,599 @@
+<?xml version="1.0"?>
+<VOTABLE xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.4">
+ <RESOURCE type="results">
+  <INFO name="QUERY_STATUS" value="OK">No errors detected in query preprocessing</INFO>
+  <TABLE>
+   <DESCRIPTION>Query result for:&#xA;SELECT TOP 100 * FROM efedshard WHERE ((ra BETWEEN 155.0198431 AND 155.0452828 AND dec BETWEEN 10.6549947 AND 10.6799947) OR (ra BETWEEN 147.0205253 AND 147.0455315 AND dec BETWEEN -1.2943208 AND -1.2693208))</DESCRIPTION>
+   <FIELD datatype="char" arraysize="*" name="__row"/>
+   <FIELD datatype="char" arraysize="*" ucd="meta.id;meta.main" name="name">
+    <DESCRIPTION>Source Designation</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="int" ucd="meta.id;src" name="source_number" width="6">
+    <DESCRIPTION>Unique Identification Number for Each Source in the Hard Catalog</DESCRIPTION>
+    <VALUES null="-2147483648"/>
+   </FIELD>
+   <FIELD datatype="int" ucd="meta.id;src" name="main_source_number" width="6">
+    <DESCRIPTION>Matching Identification Number for Each Source in the Main Catalog</DESCRIPTION>
+    <VALUES null="-2147483648"/>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.ra" precision="F5" name="ra_raw">
+    <DESCRIPTION>Right Ascension, Uncorrected</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.dec" precision="F6" name="dec_raw">
+    <DESCRIPTION>Declination, Uncorrected</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcsec" datatype="double" ucd="stat.error;pos" precision="F5" name="error_radius_raw" width="9">
+    <DESCRIPTION>Combined Positional Uncertainty, Uncorrected</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.ra;meta.main" precision="F5" name="ra">
+    <DESCRIPTION>Corrected Right Ascension</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.eq.dec;meta.main" precision="F6" name="dec">
+    <DESCRIPTION>Corrected Declination</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.galactic.lon" precision="F5" name="lii">
+    <DESCRIPTION>Galactic Longitude, Corrected</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="deg" datatype="double" ucd="pos.galactic.lat" precision="F6" name="bii">
+    <DESCRIPTION>Galactic Latitude, Corrected</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcsec" datatype="double" ucd="stat.error;pos" precision="F5" name="error_radius" width="9">
+    <DESCRIPTION>Combined Positional Uncertainty, Corrected</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcsec" datatype="double" ucd="phys.angSize" precision="F4" name="source_extent" width="9">
+    <DESCRIPTION>Source Extent</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="arcsec" datatype="double" ucd="stat.error;phys.angSize" precision="F5" name="source_extent_error" width="10">
+    <DESCRIPTION>Extent Error</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.likelihood" precision="F4" name="extent_likelihood" width="10">
+    <DESCRIPTION>Extent Likelihood</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.likelihood" precision="F5" name="detect_likelihood" width="10">
+    <DESCRIPTION>Detection Likelihood Measured by PSF-Fitting</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray" precision="F5" name="count_rate" width="10">
+    <DESCRIPTION>Source Count Rate</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray" precision="F7" name="count_rate_error" width="10">
+    <DESCRIPTION>1-Sigma Count Rate Error</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray" precision="F5" name="counts" width="10">
+    <DESCRIPTION>Source Net Counts, Combining 3 Bands</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray" precision="F5" name="counts_error" width="10">
+    <DESCRIPTION>1-Sigma Counts Error</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray" precision="E5" name="flux">
+    <DESCRIPTION>Source Flux</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray" precision="E5" name="flux_error">
+    <DESCRIPTION>1-Sigma Flux Error</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/arcmin^2" datatype="double" ucd="phot.count;instr.background;em.X-ray" precision="F5" name="bkg_counts" width="10">
+    <DESCRIPTION>Background Counts at the Source Position</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="char" arraysize="*" ucd="meta.code" name="inarea90_flag">
+    <DESCRIPTION>Flag Indicates Source in the 0.2-2.3keV Exp&gt;500s Region Which Comprises 90% Area</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" precision="F5" name="tb1_detect_likelihood" width="10">
+    <DESCRIPTION>Detection Likelihood Measured by PSF-Fitting; 0.2-0.6 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" precision="F5" name="tb2_detect_likelihood" width="10">
+    <DESCRIPTION>Detection Likelihood Measured by PSF-Fitting; 0.6-2.3 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" precision="F5" name="tb3_detect_likelihood" width="10">
+    <DESCRIPTION>Detection Likelihood Measured by PSF-Fitting; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" precision="F5" name="tb1_count_rate" width="10">
+    <DESCRIPTION>Source Count Rate Measured by PSF-Fitting; 0.2-0.6 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" precision="F5" name="tb2_count_rate" width="10">
+    <DESCRIPTION>Source Count Rate Measured by PSF-Fitting; 0.6-2.3 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" precision="F5" name="tb3_count_rate" width="10">
+    <DESCRIPTION>Source Count Rate Measured by PSF-Fitting; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" precision="F7" name="tb1_count_rate_error" width="10">
+    <DESCRIPTION>1-Sigma Count Rate Error; 0.2-0.6 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" precision="F7" name="tb2_count_rate_error" width="10">
+    <DESCRIPTION>1-Sigma Count Rate Error; 0.6-2.3 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" precision="F7" name="tb3_count_rate_error" width="10">
+    <DESCRIPTION>1-Sigma Count Rate Error; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" precision="F5" name="tb1_counts" width="10">
+    <DESCRIPTION>Source Net Counts Measured from Count Rate; 0.2-0.6 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" precision="F5" name="tb2_counts" width="10">
+    <DESCRIPTION>Source Net Counts Measured from Count Rate; 0.6-2.3 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" precision="F5" name="tb3_counts" width="10">
+    <DESCRIPTION>Source Net Counts Measured from Count Rate; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" precision="F5" name="tb1_counts_error" width="10">
+    <DESCRIPTION>1-Sigma Counts Error; 0.2-0.6 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" precision="F5" name="tb2_counts_error" width="10">
+    <DESCRIPTION>1-Sigma Counts Error; 0.6-2.3 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" precision="F5" name="tb3_counts_error" width="10">
+    <DESCRIPTION>1-Sigma Counts Error; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" precision="E5" name="tb1_flux">
+    <DESCRIPTION>Source Flux Converted from Count Rate; 0.2-0.6 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" precision="E5" name="tb2_flux">
+    <DESCRIPTION>Source Flux Converted from Count Rate; 0.6-2.3 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" precision="E5" name="tb3_flux">
+    <DESCRIPTION>Source Flux Converted from Count Rate; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" precision="E5" name="tb1_flux_error">
+    <DESCRIPTION>1-Sigma Flux Error; 0.2-0.6 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" precision="E5" name="tb2_flux_error">
+    <DESCRIPTION>1-Sigma Flux Error; 0.6-2.3 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" precision="E5" name="tb3_flux_error">
+    <DESCRIPTION>1-Sigma Flux Error; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" precision="F4" name="tb1_exposure" width="10">
+    <DESCRIPTION>Vignetted Exposure Value; 0.2-0.6 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" precision="F4" name="tb2_exposure" width="10">
+    <DESCRIPTION>Vignetted Exposure Value; 0.6-2.3 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" precision="F4" name="tb3_exposure" width="10">
+    <DESCRIPTION>Vignetted Exposure Value; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/arcmin^2" datatype="double" precision="F6" name="tb1_bkg_counts" width="10">
+    <DESCRIPTION>Background at the Source Position; 0.2-0.6 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/arcmin^2" datatype="double" precision="F6" name="tb2_bkg_counts" width="10">
+    <DESCRIPTION>Background at the Source Position; 0.6-2.3 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/arcmin^2" datatype="double" precision="F6" name="tb3_bkg_counts" width="10">
+    <DESCRIPTION>Background at the Source Position; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.likelihood" precision="F5" name="b1_detect_likelihood" width="10">
+    <DESCRIPTION>Detection Likelihood Measured by Forced PSF-Fitting; 0.2-0.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.likelihood" precision="F5" name="b2_detect_likelihood" width="10">
+    <DESCRIPTION>Detection Likelihood Measured by Forced PSF-Fitting; 0.5-1 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.likelihood" precision="F5" name="b3_detect_likelihood" width="10">
+    <DESCRIPTION>Detection Likelihood Measured by Forced PSF-Fitting; 1-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.likelihood" precision="F5" name="b4_detect_likelihood" width="10">
+    <DESCRIPTION>Detection Likelihood Measured by Forced PSF-Fitting; 2-4.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.likelihood" precision="F5" name="sb_detect_likelihood" width="10">
+    <DESCRIPTION>Detection Likelihood Measured by Forced PSF-Fitting; 0.5-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.likelihood" precision="F5" name="hb_detect_likelihood" width="10">
+    <DESCRIPTION>Detection Likelihood Measured by Forced PSF-Fitting; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.likelihood" precision="F5" name="ub_detect_likelihood" width="10">
+    <DESCRIPTION>Detection Likelihood Measured by Forced PSF-Fitting; 5-8 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray" precision="F5" name="b1_count_rate" width="10">
+    <DESCRIPTION>Source Count Rate Measured by Forced PSF-Fitting; 0.2-.5keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray" precision="F5" name="b2_count_rate" width="10">
+    <DESCRIPTION>Source Count Rate Measured by Forced PSF-Fitting; 0.5-1 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray" precision="F5" name="b3_count_rate" width="10">
+    <DESCRIPTION>Source Count Rate Measured by Forced PSF-Fitting; 1-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray" precision="F5" name="b4_count_rate" width="10">
+    <DESCRIPTION>Source Count Rate Measured by Forced PSF-Fitting; 2-4.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray" precision="F5" name="sb_count_rate" width="10">
+    <DESCRIPTION>Source Count Rate Measured by Forced PSF-Fitting; 0.5-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray" precision="F5" name="hb_count_rate" width="10">
+    <DESCRIPTION>Source Count Rate Measured by Forced PSF-Fitting; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray" precision="F5" name="ub_count_rate" width="10">
+    <DESCRIPTION>Source Count Rate Measured by Forced PSF-Fitting; 5-8 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray" precision="F7" name="b1_count_rate_error" width="10">
+    <DESCRIPTION>1-Sigma Count Rate Error; 0.2-0.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray" precision="F7" name="b2_count_rate_error" width="10">
+    <DESCRIPTION>1-Sigma Count Rate Error; 0.5-1 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray" precision="F7" name="b3_count_rate_error" width="10">
+    <DESCRIPTION>1-Sigma Count Rate Error; 1-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray" precision="F7" name="b4_count_rate_error" width="10">
+    <DESCRIPTION>1-Sigma Count Rate Error; 2-4.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray" precision="F7" name="sb_count_rate_error" width="10">
+    <DESCRIPTION>1-Sigma Count Rate Error; 0.5-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray" precision="F7" name="hb_count_rate_error" width="10">
+    <DESCRIPTION>1-Sigma Count Rate Error; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="stat.error;phot.count;em.X-ray" precision="F7" name="ub_count_rate_error" width="10">
+    <DESCRIPTION>1-Sigma Count Rate Error; 5-8 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray;stat.min" precision="F7" name="b1_count_rate_lower" width="10">
+    <DESCRIPTION>1-Sigma Lower Error of Count Rate; 0.2-0.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray;stat.min" precision="F7" name="b2_count_rate_lower" width="10">
+    <DESCRIPTION>1-Sigma Lower Error of Count Rate; 0.5-1 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray;stat.min" precision="F7" name="b3_count_rate_lower" width="10">
+    <DESCRIPTION>1-Sigma Lower Error of Count Rate; 1-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray;stat.min" precision="F7" name="b4_count_rate_lower" width="10">
+    <DESCRIPTION>1-Sigma Lower Error of Count Rate; 2-4.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray;stat.min" precision="F7" name="sb_count_rate_lower" width="10">
+    <DESCRIPTION>1-Sigma Lower Error of Count Rate; 0.5-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray;stat.min" precision="F7" name="hb_count_rate_lower" width="10">
+    <DESCRIPTION>1-Sigma Lower Error of Count Rate; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray;stat.min" precision="F7" name="ub_count_rate_lower" width="10">
+    <DESCRIPTION>1-Sigma Lower Error of Count Rate; 5-8 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray;stat.max" precision="F7" name="b1_count_rate_upper" width="10">
+    <DESCRIPTION>1-Sigma Upper Error of Count Rate;</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray;stat.max" precision="F7" name="b2_count_rate_upper" width="10">
+    <DESCRIPTION>1-Sigma Upper Error of Count Rate; 0.5-1 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray;stat.max" precision="F7" name="b3_count_rate_upper" width="10">
+    <DESCRIPTION>1-Sigma Upper Error of Count Rate; 1-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray;stat.max" precision="F7" name="b4_count_rate_upper" width="10">
+    <DESCRIPTION>1-Sigma Upper Error of Count Rate; 2-4.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray;stat.max" precision="F7" name="sb_count_rate_upper" width="10">
+    <DESCRIPTION>1-Sigma Upper Error of Count Rate; 0.5-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray;stat.max" precision="F7" name="hb_count_rate_upper" width="10">
+    <DESCRIPTION>1-Sigma Upper Error of Count Rate; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/s" datatype="double" ucd="phot.count;em.X-ray;stat.max" precision="F7" name="ub_count_rate_upper" width="10">
+    <DESCRIPTION>1-Sigma Upper Error of Count Rate; 5-8 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray" precision="F5" name="b1_counts" width="10">
+    <DESCRIPTION>Source Net Counts Measured from Count Rate; 0.2-0.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray" precision="F5" name="b2_counts" width="10">
+    <DESCRIPTION>Source Net Counts Measured from Count Rate; 0.5-1 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray" precision="F5" name="b3_counts" width="10">
+    <DESCRIPTION>Source Net Counts Measured from Count Rate; 1-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray" precision="F5" name="b4_counts" width="10">
+    <DESCRIPTION>Source Net Counts Measured from Count Rate; 2-4.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray" precision="F5" name="sb_counts" width="10">
+    <DESCRIPTION>Source Net Counts Measured from Count Rate; 0.5-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray" precision="F5" name="hb_counts" width="10">
+    <DESCRIPTION>Source Net Counts Measured from Count Rate; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray" precision="F5" name="ub_counts" width="10">
+    <DESCRIPTION>Source Net Counts Measured from Count Rate; 5-8 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray" precision="F5" name="b1_counts_error" width="10">
+    <DESCRIPTION>1-Sigma Counts Error; 0.2-0.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray" precision="F5" name="b2_counts_error" width="10">
+    <DESCRIPTION>1-Sigma Counts Error; 0.5-1 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray" precision="F5" name="b3_counts_error" width="10">
+    <DESCRIPTION>1-Sigma Counts Error; 1-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray" precision="F5" name="b4_counts_error" width="10">
+    <DESCRIPTION>1-Sigma Counts Error; 2-4.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray" precision="F5" name="sb_counts_error" width="10">
+    <DESCRIPTION>1-Sigma Counts Error; 0.5-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray" precision="F5" name="hb_counts_error" width="10">
+    <DESCRIPTION>1-Sigma Counts Error; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="stat.error;phot.count;em.X-ray" precision="F5" name="ub_counts_error" width="10">
+    <DESCRIPTION>1-Sigma Counts Error; 5-8 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray;stat.min" precision="F5" name="b1_counts_lower" width="10">
+    <DESCRIPTION>1-Sigma Lower Error of Counts; 0.2-0.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray;stat.min" precision="F5" name="b2_counts_lower" width="10">
+    <DESCRIPTION>1-Sigma Lower Error of Counts; 0.5-1 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray;stat.min" precision="F5" name="b3_counts_lower" width="10">
+    <DESCRIPTION>1-Sigma Lower Error of Counts; 1-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray;stat.min" precision="F5" name="b4_counts_lower" width="10">
+    <DESCRIPTION>1-Sigma Lower Error of Counts; 2-4.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray;stat.min" precision="F5" name="sb_counts_lower" width="10">
+    <DESCRIPTION>1-Sigma Lower Error of Counts; 0.5-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray;stat.min" precision="F5" name="hb_counts_lower" width="10">
+    <DESCRIPTION>1-Sigma Lower Error of Counts; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray;stat.min" precision="F5" name="ub_counts_lower" width="10">
+    <DESCRIPTION>1-Sigma Lower Error of Counts; 5-8 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray;stat.max" precision="F5" name="b1_counts_upper" width="10">
+    <DESCRIPTION>1-Sigma Upper Error of Counts; 0.2-0.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray;stat.max" precision="F5" name="b2_counts_upper" width="10">
+    <DESCRIPTION>1-Sigma Upper Error of Counts; 0.5-1 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray;stat.max" precision="F5" name="b3_counts_upper" width="10">
+    <DESCRIPTION>1-Sigma Upper Error of Counts; 1-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray;stat.max" precision="F5" name="b4_counts_upper" width="10">
+    <DESCRIPTION>1-Sigma Upper Error of Counts; 2-4.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray;stat.max" precision="F5" name="sb_counts_upper" width="10">
+    <DESCRIPTION>1-Sigma Upper Error of Counts; 0.5-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray;stat.max" precision="F5" name="hb_counts_upper" width="10">
+    <DESCRIPTION>1-Sigma Upper Error of Counts; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;em.X-ray;stat.max" precision="F5" name="ub_counts_upper" width="10">
+    <DESCRIPTION>1-Sigma Upper Error of Counts; 5-8 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray" precision="E5" name="b1_flux">
+    <DESCRIPTION>Source Flux Converted from Count Rate; 0.2-0.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray" precision="E5" name="b2_flux">
+    <DESCRIPTION>Source Flux Converted from Count Rate; 0.5-1 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray" precision="E5" name="b3_flux">
+    <DESCRIPTION>Source Flux Converted from Count Rate; 1-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray" precision="E5" name="b4_flux">
+    <DESCRIPTION>Source Flux Converted from Count Rate; 2-4.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray" precision="E5" name="sb_flux">
+    <DESCRIPTION>Source Flux Converted from Count Rate; 0.5-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray" precision="E5" name="hb_flux">
+    <DESCRIPTION>Source Flux Converted from Count Rate; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray" precision="E5" name="ub_flux">
+    <DESCRIPTION>Source Flux Converted from Count Rate; 5-8 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray" precision="E5" name="b1_flux_error">
+    <DESCRIPTION>1-Sigma Flux Error; 0.2-0.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray" precision="E5" name="b2_flux_error">
+    <DESCRIPTION>1-Sigma Flux Error; 0.5-1 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray" precision="E5" name="b3_flux_error">
+    <DESCRIPTION>1-Sigma Flux Error; 1-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray" precision="E5" name="b4_flux_error">
+    <DESCRIPTION>1-Sigma Flux Error; 2-4.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray" precision="E5" name="sb_flux_error">
+    <DESCRIPTION>1-Sigma Flux Error; 0.5-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray" precision="E5" name="hb_flux_error">
+    <DESCRIPTION>1-Sigma Flux Error; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="stat.error;phot.flux;em.X-ray" precision="E5" name="ub_flux_error">
+    <DESCRIPTION>1-Sigma Flux Error; 5-8 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray;stat.min" precision="E5" name="b1_flux_lower">
+    <DESCRIPTION>1-Sigma Lower Error of Flux; 0.2-0.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray;stat.min" precision="E5" name="b2_flux_lower">
+    <DESCRIPTION>1-Sigma Lower Error of Flux; 0.5-1 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray;stat.min" precision="E5" name="b3_flux_lower">
+    <DESCRIPTION>1-Sigma Lower Error of Flux; 1-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray;stat.min" precision="E5" name="b4_flux_lower">
+    <DESCRIPTION>1-Sigma Lower Error of Flux; 2-4.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray;stat.min" precision="E5" name="sb_flux_lower">
+    <DESCRIPTION>1-Sigma Lower Error of Flux; 0.5-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray;stat.min" precision="E5" name="hb_flux_lower">
+    <DESCRIPTION>1-Sigma Lower Error of Flux; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray;stat.min" precision="E5" name="ub_flux_lower">
+    <DESCRIPTION>1-Sigma Lower Error of Flux; 5-8 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray;stat.max" precision="E5" name="b1_flux_upper">
+    <DESCRIPTION>1-Sigma Upper Error of Flux; 0.2-0.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray;stat.max" precision="E5" name="b2_flux_upper">
+    <DESCRIPTION>1-Sigma Upper Error of Flux; 0.5-1 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray;stat.max" precision="E5" name="b3_flux_upper">
+    <DESCRIPTION>1-Sigma Upper Error of Flux; 1-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray;stat.max" precision="E5" name="b4_flux_upper">
+    <DESCRIPTION>1-Sigma Upper Error of Flux; 2-4.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray;stat.max" precision="E5" name="sb_flux_upper">
+    <DESCRIPTION>1-Sigma Upper Error of Flux; 0.5-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray;stat.max" precision="E5" name="hb_flux_upper">
+    <DESCRIPTION>1-Sigma Upper Error of Flux; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="erg/s/cm^2" datatype="double" ucd="phot.flux;em.X-ray;stat.max" precision="E5" name="ub_flux_upper">
+    <DESCRIPTION>1-Sigma Upper Error of Flux; 5-8 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure;em.X-ray" precision="F4" name="b1_exposure" width="10">
+    <DESCRIPTION>Vignetted Exposure Value; 0.2-0.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure;em.X-ray" precision="F4" name="b2_exposure" width="10">
+    <DESCRIPTION>Vignetted Exposure Value; 0.5-1 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure;em.X-ray" precision="F4" name="b3_exposure" width="10">
+    <DESCRIPTION>Vignetted Exposure Value; 1-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure;em.X-ray" precision="F4" name="b4_exposure" width="10">
+    <DESCRIPTION>Vignetted Exposure Value; 2-4.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure;em.X-ray" precision="F4" name="sb_exposure" width="10">
+    <DESCRIPTION>Vignetted Exposure Value; 0.5-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure;em.X-ray" precision="F4" name="hb_exposure" width="10">
+    <DESCRIPTION>Vignetted Exposure Value; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure;em.X-ray" precision="F4" name="ub_exposure" width="10">
+    <DESCRIPTION>Vignetted Exposure Value; 5-8 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/arcmin^2" datatype="double" ucd="phot.count;instr.background;em.X-ray" precision="F6" name="b1_bkg_counts" width="10">
+    <DESCRIPTION>Background at the Source Position; 0.2-0.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/arcmin^2" datatype="double" ucd="phot.count;instr.background;em.X-ray" precision="F6" name="b2_bkg_counts" width="10">
+    <DESCRIPTION>Background at the Source Position; 0.5-1 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/arcmin^2" datatype="double" ucd="phot.count;instr.background;em.X-ray" precision="F6" name="b3_bkg_counts" width="10">
+    <DESCRIPTION>Background at the Source Position; 1-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/arcmin^2" datatype="double" ucd="phot.count;instr.background;em.X-ray" precision="F6" name="b4_bkg_counts" width="10">
+    <DESCRIPTION>Background at the Source Position; 2-4.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/arcmin^2" datatype="double" ucd="phot.count;instr.background;em.X-ray" precision="F6" name="sb_bkg_counts" width="10">
+    <DESCRIPTION>Background at the Source Position; 0.5-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/arcmin^2" datatype="double" ucd="phot.count;instr.background;em.X-ray" precision="F6" name="hb_bkg_counts" width="10">
+    <DESCRIPTION>Background at the Source Position; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct/arcmin^2" datatype="double" ucd="phot.count;instr.background;em.X-ray" precision="F6" name="ub_bkg_counts" width="10">
+    <DESCRIPTION>Background at the Source Position; 5-8 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="int" ucd="phot.count;em.X-ray" name="b1_aperture_counts" width="5">
+    <DESCRIPTION>Total Counts Extracted in the Aperture; 0.2-0.5 keV</DESCRIPTION>
+    <VALUES null="-2147483648"/>
+   </FIELD>
+   <FIELD unit="ct" datatype="int" ucd="phot.count;em.X-ray" name="b2_aperture_counts" width="5">
+    <DESCRIPTION>Total Counts Extracted in the Aperture; 0.5-1 keV</DESCRIPTION>
+    <VALUES null="-2147483648"/>
+   </FIELD>
+   <FIELD unit="ct" datatype="int" ucd="phot.count;em.X-ray" name="b3_aperture_counts" width="5">
+    <DESCRIPTION>Total Counts Extracted in the Aperture; 1-2 keV</DESCRIPTION>
+    <VALUES null="-2147483648"/>
+   </FIELD>
+   <FIELD unit="ct" datatype="int" ucd="phot.count;em.X-ray" name="b4_aperture_counts" width="5">
+    <DESCRIPTION>Total Counts Extracted in the Aperture; 2-4.5 keV</DESCRIPTION>
+    <VALUES null="-2147483648"/>
+   </FIELD>
+   <FIELD unit="ct" datatype="int" ucd="phot.count;em.X-ray" name="sb_aperture_counts" width="5">
+    <DESCRIPTION>Total Counts Extracted in the Aperture; 0.5-2 keV</DESCRIPTION>
+    <VALUES null="-2147483648"/>
+   </FIELD>
+   <FIELD unit="ct" datatype="int" ucd="phot.count;em.X-ray" name="hb_aperture_counts" width="5">
+    <DESCRIPTION>Total Counts Extracted in the Aperture; 2.3-5 keV</DESCRIPTION>
+    <VALUES null="-2147483648"/>
+   </FIELD>
+   <FIELD unit="ct" datatype="int" ucd="phot.count;em.X-ray" name="ub_aperture_counts" width="5">
+    <DESCRIPTION>Total Counts Extracted in the Aperture; 5-8 keV</DESCRIPTION>
+    <VALUES null="-2147483648"/>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure;em.X-ray" precision="F4" name="b1_aperture_exposure" width="10">
+    <DESCRIPTION>Vignetted Exposure Value; 0.2-0.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure;em.X-ray" precision="F4" name="b2_aperture_exposure" width="10">
+    <DESCRIPTION>Vignetted Exposure Value; 0.5-1 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure;em.X-ray" precision="F4" name="b3_aperture_exposure" width="10">
+    <DESCRIPTION>Vignetted Exposure Value; 1-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure;em.X-ray" precision="F4" name="b4_aperture_exposure" width="10">
+    <DESCRIPTION>Vignetted Exposure Value; 2-4.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure;em.X-ray" precision="F4" name="sb_aperture_exposure" width="10">
+    <DESCRIPTION>Vignetted Exposure Value; 0.5-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure;em.X-ray" precision="F4" name="hb_aperture_exposure" width="10">
+    <DESCRIPTION>Vignetted Exposure Value; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="s" datatype="double" ucd="time.duration;obs.exposure;em.X-ray" precision="F4" name="ub_aperture_exposure" width="10">
+    <DESCRIPTION>Vignetted Exposure Value; 5-8 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;instr.background;em.X-ray" precision="F7" name="b1_aperture_bkg_counts" width="10">
+    <DESCRIPTION>Background Counts in the Aperture, Excluding Nearby Sources; 0.2-0.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;instr.background;em.X-ray" precision="F7" name="b2_aperture_bkg_counts" width="10">
+    <DESCRIPTION>Background Counts in the Aperture, Excluding Nearby Sources; 0.5-1 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;instr.background;em.X-ray" precision="F7" name="b3_aperture_bkg_counts" width="10">
+    <DESCRIPTION>Background Counts in the Aperture, Excluding Nearby Sources; 1-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;instr.background;em.X-ray" precision="F7" name="b4_aperture_bkg_counts" width="10">
+    <DESCRIPTION>Background Counts in the Aperture, Excluding Nearby Sources; 2-4.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;instr.background;em.X-ray" precision="F7" name="sb_aperture_bkg_counts" width="10">
+    <DESCRIPTION>Background Counts in the Aperture, Excluding Nearby Sources; 0.5-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;instr.background;em.X-ray" precision="F7" name="hb_aperture_bkg_counts" width="10">
+    <DESCRIPTION>Background Counts in the Aperture, Excluding Nearby Sources; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="ct" datatype="double" ucd="phot.count;instr.background;em.X-ray" precision="F7" name="ub_aperture_bkg_counts" width="10">
+    <DESCRIPTION>Background Counts in the Aperture, Excluding Nearby Sources; 5-8 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="pixel" datatype="double" ucd="phys.size.radius" precision="F7" name="b1_aperture_radius" width="10">
+    <DESCRIPTION>Aperture Radius; 0.2-0.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="pixel" datatype="double" ucd="phys.size.radius" precision="F7" name="b2_aperture_radius" width="10">
+    <DESCRIPTION>Aperture Radius; 0.5-1 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="pixel" datatype="double" ucd="phys.size.radius" precision="F7" name="b3_aperture_radius" width="10">
+    <DESCRIPTION>Aperture Radius; 1-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="pixel" datatype="double" ucd="phys.size.radius" precision="F7" name="b4_aperture_radius" width="10">
+    <DESCRIPTION>Aperture Radius; 2-4.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="pixel" datatype="double" ucd="phys.size.radius" precision="F7" name="sb_aperture_radius" width="10">
+    <DESCRIPTION>Aperture Radius; 0.5-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="pixel" datatype="double" ucd="phys.size.radius" precision="F7" name="hb_aperture_radius" width="10">
+    <DESCRIPTION>Aperture Radius; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD unit="pixel" datatype="double" ucd="phys.size.radius" precision="F7" name="ub_aperture_radius" width="10">
+    <DESCRIPTION>Aperture Radius; 5-8 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.probability" precision="F7" name="b1_aperture_prob" width="10">
+    <DESCRIPTION>Poisson Probability of Being Background Fluctuation; 0.2-0.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.probability" precision="F7" name="b2_aperture_prob" width="10">
+    <DESCRIPTION>Poisson Probability of Being Background Fluctuation; 0.5-1 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.probability" precision="F7" name="b3_aperture_prob" width="10">
+    <DESCRIPTION>Poisson Probability of Being Background Fluctuation; 1-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.probability" precision="F7" name="b4_aperture_prob" width="10">
+    <DESCRIPTION>Poisson Probability of Being Background Fluctuation; 2-4.5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.probability" precision="F7" name="sb_aperture_prob" width="10">
+    <DESCRIPTION>Poisson Probability of Being Background Fluctuation; 0.5-2 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.probability" precision="F7" name="hb_aperture_prob" width="10">
+    <DESCRIPTION>Poisson Probability of Being Background Fluctuation; 2.3-5 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" ucd="stat.probability" precision="F7" name="ub_aperture_prob" width="10">
+    <DESCRIPTION>Poisson Probability of Being Background Fluctuation; 5-8 keV</DESCRIPTION>
+   </FIELD>
+   <FIELD datatype="double" name="__x_ra_dec"/>
+   <FIELD datatype="double" name="__y_ra_dec"/>
+   <FIELD datatype="double" name="__z_ra_dec"/>
+   <DATA>
+    <BINARY>
+     <STREAM encoding="base64">
+
+     </STREAM>
+    </BINARY>
+   </DATA>
+  </TABLE>
+ </RESOURCE>
+</VOTABLE>

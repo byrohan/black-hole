@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<!DOCTYPE VOTABLE SYSTEM "http://us-vo.org/xml/VOTable.dtd">
+<VOTABLE version="1.0">
+  <DEFINITIONS>
+    <COOSYS system="ICRS" />
+  </DEFINITIONS>
+  <RESOURCE ID="TODO-12345">
+    <DESCRIPTION>
+      eROSITA catalogue search.
+      For problems visit https://erosita-forum.mpe.mpg.de/
+    </DESCRIPTION>
+
+    <TABLE ID="DR2_Hard">
+      <DESCRIPTION>eROSITA DR2 eRASS:3 Hard Catalogue (Ramos-Ceja et al. 2026)</DESCRIPTION>
+      <FIELD name="iauname" datatype="char" arraysize="*" ucd="ID_MAIN"><DESCRIPTION>Official IAU name of source</DESCRIPTION></FIELD>
+<FIELD name="detuid" datatype="char" arraysize="*"><DESCRIPTION>Unique detection ID</DESCRIPTION></FIELD>
+<FIELD name="ra" datatype="double" unit="deg" ucd="POS_EQ_RA_MAIN"><DESCRIPTION>Right ascension (ICRS), corrected</DESCRIPTION></FIELD>
+<FIELD name="dec" datatype="double" unit="deg" ucd="POS_EQ_DEC_MAIN"><DESCRIPTION>Declination (ICRS), corrected</DESCRIPTION></FIELD>
+<FIELD name="ext" datatype="float" unit="arcsec"><DESCRIPTION>Source extent parameter</DESCRIPTION></FIELD>
+<FIELD name="ext_like" datatype="float"><DESCRIPTION>Extent likelihood</DESCRIPTION></FIELD>
+<FIELD name="ml_rate_0" datatype="float" unit="count.s**-1"><DESCRIPTION>Source count rate (band 0)</DESCRIPTION></FIELD>
+<FIELD name="ml_flux_0" datatype="float" unit="erg.s**-1.cm**-2"><DESCRIPTION>Source flux (band 0)</DESCRIPTION></FIELD>
+<FIELD name="det_like_0" datatype="float"><DESCRIPTION>Detection likelihood (band 0)</DESCRIPTION></FIELD>
+      <DATA>
+        <TABLEDATA>
+        <TR><TD>3eRASS J053429.8+220022</TD><TD>sm03_084069_020_ML00002_001_c030</TD><TD>83.62431766624064</TD><TD>22.006241664838008</TD><TD>0.0</TD><TD>0.0</TD><TD>126.21017456054688</TD><TD>0.0000000002657850883824864</TD><TD>76196.328125</TD></TR><TR><TD>3eRASS J053434.6+220115</TD><TD>sm03_084069_020_ML00003_001_c030</TD><TD>83.64453808349364</TD><TD>22.02100724110591</TD><TD>0.0</TD><TD>0.0</TD><TD>121.24592590332031</TD><TD>0.0000000002480894378820153</TD><TD>63463.1640625</TD></TR><TR><TD>3eRASS J053429.4+220150</TD><TD>sm03_084069_020_ML00001_001_c030</TD><TD>83.62262311288355</TD><TD>22.030642235030083</TD><TD>0.0</TD><TD>0.0</TD><TD>130.9594268798828</TD><TD>0.000000000255222037948144</TD><TD>78275.140625</TD></TR>
+        </TABLEDATA>
+      </DATA>
+    </TABLE>
+
+  </RESOURCE>
+</VOTABLE>

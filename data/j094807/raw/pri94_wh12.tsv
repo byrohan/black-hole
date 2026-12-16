@@ -1,0 +1,50 @@
+#
+#   VizieR Astronomical Server vizier.cfa.harvard.edu
+#    Date: 2026-12-16T07:49:28 [V7.6.1]
+#   In case of problem, please report to:	cds-question@unistra.fr
+#
+#
+#Coosys	J2000:	eq_FK5 J2000
+#INFO	service_protocol=ASU	  IVOID of the protocol through which the data was retrieved
+#INFO	request_date=2026-12-16T07:49:28	  Query execution date
+#INFO	request=https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-c=147.03314119+-1.28184115&-c.rs=160&-out.max=12&-out.add=_r%2C_RAJ2000%2C_DEJ2000&-sort=_r&-source=J%2FApJS%2F199%2F34	  Full request URL
+#INFO	contact=cds-question@unistra.fr	  Email or URL to contact publisher
+#INFO	server_software=VizieR/7.6.1	  Software version
+#INFO	publisher=CDS	  Data centre that produced the VOTable
+#INFO	-c=147.033141-01.281841,rs=160.	
+#Constraint -source=J/ApJS/199/34
+
+#RESOURCE=yCat_21990034
+#Name: J/ApJS/199/34
+#Title: Clusters of galaxies in SDSS-III (Wen+, 2012)
+#INFO	ivoid=ivo://cds.vizier/j/apjs/199/34	    IVOID of underlying data collection
+#INFO	data_ivoid=ivo://cds.vizier/j/apjs/199/34	    IVOID of underlying data collection
+#INFO	creator=Wen Z.L.	    First author or institution
+#INFO	cites=bibcode:2012ApJS..199...34W	    Article or Data origin sources
+#INFO	journal=ApJS	    Journal name
+#INFO	original_date=2012	    Year of the article publication
+#INFO	reference_url=https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJS/199/34	    Dataset landing page
+#INFO	citation=doi:10.26093/cds/vizier.21990034	    Dataset identifier that can be used for citation
+#INFO	publication_date=2012-08-22	    Date of first publication in the data centre
+#INFO	rights_uri=https://cds.unistra.fr/vizier-org/licences_vizier.html	    Licence URI
+#Table	J_ApJS_199_34_table1:
+#Name: J/ApJS/199/34/table1
+#Title: Clusters of Galaxies Identified from the SDSS-III
+#Column	_r	(F6.2)	Distance from center (147.03314-01.28184)[FK5/J2000]	[ucd=pos.angDistance]
+#Column	_RAJ2000	(F11.7)	Right ascension (FK5, Equinox=J2000.0) (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.ra]
+#Column	_DEJ2000	(F11.7)	Declination (FK5, Equinox=J2000.0) (computed by VizieR, not part of the original data. The format may include more digits than the original data because of internal accuracy requirements in VizieR and across other CDS services)	[ucd=pos.eq.dec]
+#Column	WHL	(A16)	Cluster name (JHHMMSS.s+DDMMSS) \dicS{[WHL2012] JHHMMSS.s+DDMMSS} in Simbad.	[ucd=meta.id;meta.main]
+#Column	RAJ2000	(F9.5)	Right Ascension in decimal degrees (J2000)	[ucd=pos.eq.ra;meta.main]
+#Column	DEJ2000	(F9.5)	Declination in decimal degrees (J2000)	[ucd=pos.eq.dec;meta.main]
+#Column	zph	(F7.4)	[0.05/0.79] Photometric redshift	[ucd=src.redshift]
+#Column	zsp	(F7.4)	[0.04/0.73]? Spectroscopic redshift of brightest cluster galaxy (BCG)	[ucd=src.redshift]
+#Column	rmag	(F5.2)	BCG r band magnitude	[ucd=phot.mag;em.opt.R]
+#Column	r200	(F5.2)	Cluster r_200_ value (1)	[ucd=phys.size.radius]
+#Column	RL*	(F6.2)	Cluster richness R_L*_ (3)	[ucd=src.class.richness]
+#Column	N200	(I3)	Number of member galaxy candidates within r200	[ucd=meta.number]
+#Column	Other	(a28)	Other catalog(s) containing the cluster (2)	[ucd=meta.id;meta.dataset]
+_r	_RAJ2000	_DEJ2000	WHL	RAJ2000	DEJ2000	zph	zsp	rmag	r200	RL*	N200	Other
+arcsec	deg	deg	 	deg	deg	 	 	mag	Mpc	 	 	
+------	-----------	-----------	----------------	---------	---------	-------	-------	-----	-----	------	---	----------------------------
+141.95	147.0528100	-01.3160200	J094812.7-011858	147.05281	-01.31602	 0.5792	       	19.91	 1.07	 21.88	 12	
+

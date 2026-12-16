@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.5" xmlns="http://www.ivoa.net/xml/VOTable/v1.3"
+ xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+ xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3  https://www.ivoa.net/xml/VOTable/VOTable-1.5.xsd">
+<RESOURCE type="results">
+<LINK content-role="query" href="/NED::API/ClassificationsOfObject?TARGET=WISEA J094807.95-011654.5&amp;MAXREC=30"/>
+<TABLE ID="classifications" name="ClassificationsfObject" nrows="0">
+<GROUP  ID="QUERY" name="QUERY">
+<PARAM name="MAXREC" datatype="char" arraysize="*" value="30"/>
+<PARAM name="TARGET" datatype="char" arraysize="*" value="WISEA J094807.95-011654.5"/>
+</GROUP>
+<GROUP ID="RESPONSE"  name="RESPONSE">
+<PARAM name="QUERY_STATUS" datatype="char" arraysize="*" value="OK"/>
+<PARAM name="QUERY_TIME" datatype="char" arraysize="*" xtype="timestamp" value="20261216T075530Z"/>
+<PARAM name="RECORDS_AVAILABLE" datatype="int" value="0"/>
+<PARAM name="RECORDS_RETURNED" datatype="int" value="0"/>
+</GROUP>
+<GROUP ID="Curation" name="Curation">
+<PARAM ID="Publisher" datatype="char" name="Publisher" ucd="meta.curation" value="NASA/IPAC Extragalactic Database (NED)" arraysize="*">
+<DESCRIPTION>
+Copyright 2019-2026 Caltech, Support from NASA is acknowledged.
+This information is taken from a collection created and curated by
+the NASA/IPAC Extragalactic Database (NED), operated by the California Institute of Technology (Caltech).
+If your research benefits from the use of NED, the following acknowledgement in your paper would be appreciated:
+
+"This research has made use of the NASA/IPAC Extragalactic Database (NED), which is funded by the National Aeronautics and Space Administration and operated by the California Institute of Technology."
+
+See: https://ned.ipac.caltech.edu/Documents/Overview/Acknowledgments 
+</DESCRIPTION>
+</PARAM>
+<PARAM name="queryEngineInfo" datatype="char" arraysize="*" value="https://ned.ipac.caltech.edu/NED::API/ClassificationsOfObject" />
+</GROUP>
+<FIELD ID="row" name="No." ucd="meta.number" datatype="int" >
+<DESCRIPTION>A row number applicable to this list only</DESCRIPTION>
+</FIELD>
+<FIELD ID="class_domain" name="Domain of Classification" ucd="meta.code.class;src.class" datatype="char" arraysize="*" >
+<DESCRIPTION>Domain of Classification: Galaxy Morphology, Radio Morphology, Distance Indicator, Kinematics, Activity Type, Luminosity Class, and Hierarchy</DESCRIPTION>
+</FIELD>
+<FIELD ID="class_pub" name="Published Classification" ucd="meta.code.class;src.class" datatype="char" arraysize="*" >
+<DESCRIPTION>Published Classification</DESCRIPTION>
+</FIELD>
+<FIELD ID="refcode" name="Reference" ucd="meta.bib.bibcode" datatype="char" arraysize="*" >
+<DESCRIPTION>Bibliographic reference code</DESCRIPTION>
+<LINK content-role="query;encode:values" content-type="text/xml" href="/reflookup?refcode=" />
+</FIELD>
+<FIELD ID="class_ned" name="NED Homogenized Classification" ucd="meta.code.class;src.class" datatype="char" arraysize="*" >
+<DESCRIPTION>NED Homogenized Classification</DESCRIPTION>
+</FIELD>
+<FIELD ID="class_flag" name="NED Homogenized Classification Flag" ucd="meta.code.class;src.class" datatype="char" arraysize="*" >
+<DESCRIPTION>NED Homogenized Classification Flag</DESCRIPTION>
+</FIELD>
+<FIELD ID="class_band" name="Bandpass" ucd="instr.bandpass;src.class" datatype="char" arraysize="*" >
+<DESCRIPTION>Bandpass of Classification</DESCRIPTION>
+</FIELD>
+<FIELD ID="class_region" name="Region of Classification" ucd="src.class;obs.field" datatype="char" arraysize="*" >
+<DESCRIPTION>The spatial region to which the classification applies</DESCRIPTION>
+</FIELD>
+<FIELD ID="notes" name="Notes" ucd="meta.note" datatype="char" arraysize="*" >
+<DESCRIPTION>Notes and qualifiers</DESCRIPTION>
+</FIELD>
+<DATA>
+<TABLEDATA>
+</TABLEDATA>
+</DATA>
+</TABLE>
+</RESOURCE>
+</VOTABLE>

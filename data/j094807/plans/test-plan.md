@@ -1,0 +1,6 @@
+# J094807 follow-up
+The search already selected this peak from the stack, across visits, and by its optical counterpart. A count excess and the proximity of a galaxy are selection criteria. This document records choices before inspecting the new Chandra event energies. See the prior search plan and parent screen.
+
+* Center the event aperture on the Legacy Surveys DR10 galaxy position. Use 3 arcseconds and a 10–25 arcsecond background annulus, 0.5–7 keV. Check soft and hard photons separately at 2 keV and measure counts and detector positions by observation. Compare rates allowing for exposure time as a diagnostic only.
+* Check a narrow neutral iron feature at 6.40 keV in the galaxy rest frame using the optical redshift, a simple absorbed continuum with free slope, and a proposal response of the appropriate chip family. Treat a positive line only as a follow-up lead, check dependence on continuum. No scanning in energy. Measure hard photons in 2–4.7 keV and compare luminosities to an intentionally large binary budget at the host redshift.
+* Refit the oxygen doublet in the Sloan pixels. Examine Balmer absorption sensitivity and check [Ne V] 3426 at the oxygen velocity and width. The pipeline oxygen and Hβ measurements were already inspected.

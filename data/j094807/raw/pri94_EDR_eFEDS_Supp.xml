@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<!DOCTYPE VOTABLE SYSTEM "http://us-vo.org/xml/VOTable.dtd">
+<VOTABLE version="1.0">
+  <DEFINITIONS>
+    <COOSYS system="ICRS" />
+  </DEFINITIONS>
+  <RESOURCE ID="TODO-12345">
+    <DESCRIPTION>
+      eROSITA catalogue search.
+      For problems visit https://erosita-forum.mpe.mpg.de/
+    </DESCRIPTION>
+
+    <TABLE ID="EDR_eFEDS_Supp">
+      <DESCRIPTION>EDR eFEDS Supplementary (Brunner et al. 2022, v7.4)</DESCRIPTION>
+      <FIELD name="name" datatype="char" arraysize="*" ucd="ID_MAIN"><DESCRIPTION>Object name in IAU format</DESCRIPTION></FIELD>
+<FIELD name="ra_corr" datatype="double" unit="deg" ucd="POS_EQ_RA_MAIN"><DESCRIPTION>Right ascension (ICRS), corrected</DESCRIPTION></FIELD>
+<FIELD name="dec_corr" datatype="double" unit="deg" ucd="POS_EQ_DEC_MAIN"><DESCRIPTION>Declination (ICRS), corrected</DESCRIPTION></FIELD>
+<FIELD name="ext" datatype="float" unit="arcsec"><DESCRIPTION>Source extent parameter</DESCRIPTION></FIELD>
+<FIELD name="ext_like" datatype="float"><DESCRIPTION>Extent likelihood</DESCRIPTION></FIELD>
+<FIELD name="det_like" datatype="float"><DESCRIPTION>Detection likelihood</DESCRIPTION></FIELD>
+<FIELD name="ml_rate" datatype="float" unit="count.s**-1"><DESCRIPTION>Source count rate</DESCRIPTION></FIELD>
+<FIELD name="ml_flux" datatype="float" unit="erg.s**-1.cm**-2"><DESCRIPTION>Source flux</DESCRIPTION></FIELD>
+      <DATA>
+        <TABLEDATA>
+        
+        </TABLEDATA>
+      </DATA>
+    </TABLE>
+
+  </RESOURCE>
+</VOTABLE>

@@ -1,10 +1,10 @@
 # How the J130505 identification was tested
 
-[Main finding](README.md) · [Data sources](DATA.md) · [Python analysis](analysis/) · [Numerical results](results/)
+[Both findings](README.md) · [J094807 methods](EVIDENCE.md#discovery-1-j094807) · [Data sources](DATA.md) · [Python analysis](analysis/) · [Numerical results](results/)
 
 ## 1. Where the signal comes from
 
-J130505 emerged from an exploratory comparison of DESI galaxy positions with recent public Chandra imaging. The field target was NGC 4951. Both observations had already been seen when the candidate was selected. The procedures below test this source using those same data. The repository reproduces the follow-up measurements. It does not estimate a survey discovery rate or the probability that the source is a black hole.
+J130505 emerged from an exploratory comparison of DESI galaxy positions with recent public Chandra imaging. The field target was NGC 4951. Both observations had already been seen when the candidate was selected. The procedures below test this source using those same data. The J130505 analysis reproduces the follow-up measurements. It does not estimate a survey discovery rate or the probability that the source is a black hole.
 
 The [level-2 event files](data/raw/) contain the positions, times and measured energies of individual events. The code verifies the FITS event checksums and projects sky coordinates into each observation. In the 0.5–7 keV band, a 3″ circle at the DESI position contains 69 events in the first observation and 94 in the second. All 163 events occur in separate detector frames within their respective visits. Each passes the status and grade checks. No single detector pixel contributes more than two events per visit.
 

@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<VOTABLE xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/v1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.4">
+ <RESOURCE type="results">
+  <INFO name="QUERY_STATUS" value="OK">No errors detected in query preprocessing</INFO>
+  <TABLE>
+   <DESCRIPTION>Query result for:&#xA;SELECT obsid, COUNT(*) AS n FROM cscstackob WHERE obsid IN (26947,29327,27216,27217,29410,27218,29218,29667,30975,1431,2707,352,2071) GROUP BY obsid</DESCRIPTION>
+   <FIELD datatype="int" ucd="meta.id;obs" name="obsid">
+    <DESCRIPTION>Observation Identifier</DESCRIPTION>
+    <VALUES null="-2147483648"/>
+   </FIELD>
+   <FIELD datatype="long" name="n">
+    <VALUES null="-9223372036854775808"/>
+   </FIELD>
+   <DATA>
+    <BINARY>
+     <STREAM encoding="base64">
+AAABYAAAAAAAAAGeAAAIFwAAAAAAAACFAAAKkwAAAAAAAAGb
+     </STREAM>
+    </BINARY>
+   </DATA>
+  </TABLE>
+ </RESOURCE>
+</VOTABLE>
