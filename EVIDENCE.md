@@ -2,7 +2,7 @@
 
 [Findings](README.md) · [All nine Chandra visits](results/combined/visits.csv) · [Measurement tables](results/) · [Data sources](DATA.md)
 
-The first two fields contain clear, recurring X-ray sources. We tested whether a massive black hole in each optical galaxy could account for the position, energy and intensity of the emission. The **positions and event counts** come from Chandra. The **luminosities** assume the X-rays traveled the same distance as the corresponding galaxy. The third source was found in Webb spectra. Its evidence is the **motion of hydrogen**, which we tested against a wind, a supernova and an instrument fault.
+**All three signals repeat.** Chandra detected [J094807](#discovery-1-j094807) on seven visits and [J130505](#discovery-2-j130505) on two. Their positions agree with the optical galaxy centers. The luminosities below assume each source lies at its galaxy’s measured distance. Webb detected broad hydrogen emission in both spectra of [J061547](#discovery-3-j061547), with the fast gas displaced toward the same red source each time.
 
 ## Discovery 1. J094807
 
@@ -108,7 +108,7 @@ At the DESI redshift, the [2–4.7 keV signal](results/J130505_counts.csv) gives
 
 ## Discovery 3. J061547
 
-A compact red source sits about 0.4″ from a small blue galaxy behind the cluster SPT-CL J0615−5746. Webb program 4212 observed the cluster to study the Cosmic Gems arc and placed slits on this pair on December 23, 2023. The archive graded the redshift and left the reviewer comment blank. The spectra also hold the signature of a massive black hole.
+A compact red source sits about 0.4″ from a small blue galaxy behind the cluster SPT-CL J0615−5746. Webb program 4212 observed the cluster to study the Cosmic Gems arc and placed slits on this pair on December 23, 2023. Both slits recorded a broad hydrogen line, the signature that led us to identify J061547 as a massive black hole candidate.
 
 ### Fast hydrogen in both exposure sets
 
@@ -122,13 +122,13 @@ We fit every line with slow gas at one shared speed, then added fast gas to the 
 
 Widths are full widths at half maximum with the instrument’s blur removed. The uncertainties come from 200 refits with fresh noise. Adding the fast hydrogen lowers the Bayesian information criterion (BIC) by [103 and 134](results/J061547/models.csv). A drop above 10 is conventionally very strong evidence.
 
-The instrument does not produce this signal by itself. [Twelve other spectra](results/J061547/controls.csv) with strong Hα from the same observation went through the same search. Eleven show no fast hydrogen. The oxygen line in the J061547 spectra is brighter than Hα and has a clean base.
+The comparison spectra argue against a common instrumental artifact. [Twelve other spectra](results/J061547/controls.csv) with strong Hα from the same observation went through the same search. Eleven show no fast hydrogen. The oxygen line in the J061547 spectra is brighter than Hα and has a clean base.
 
 [Figure](assets/J061547.png) · [Line measurements](results/J061547/lines.csv) · [Fitting code](analysis/j061547/lines.py)
 
 ### Could a wind explain it?
 
-**Gas thrown out of a galaxy normally glows in oxygen as well as hydrogen.** In the slow gas here, the [O III] line at 5007 Å is 2.3 and 2.6 times as bright as Hα. A wind with the same ratio would add a broad oxygen line far above the noise. We fit the oxygen region with the exact speed profile of the fast hydrogen.
+**We tested a wind with the same oxygen-to-hydrogen ratio as the slow gas.** In the slow gas here, the [O III] line at 5007 Å is 2.3 and 2.6 times as bright as Hα. A wind with the same ratio would add a broad oxygen line far above the noise. We fit the oxygen region with the exact speed profile of the fast hydrogen.
 
 | Archive source | Fast [O III] expected from a wind | Fast [O III] measured | Shortfall |
 |---|---:|---:|---:|
@@ -139,7 +139,7 @@ Fluxes are in 10⁻¹⁸ erg cm⁻² s⁻¹. [Wind test](results/J061547/wind.cs
 
 Near a black hole the gas is so dense that atoms collide before they can emit [O III]. Hydrogen keeps shining. This is the standard signature of a broad-line region.
 
-A wind with almost no oxygen is harder to exclude. A model that lets the wind choose its own line strengths reaches a slightly lower χ² by using more parameters. The [BIC still favors the black hole](results/J061547/models.csv) in both sets, by 19 and 21. Leaving the undetected sulfur lines out of the model narrows the margins to 5 and 8.
+A wind with unusually weak oxygen emission remains a possible explanation. A model that lets the wind choose its own line strengths reaches a slightly lower χ² by using more parameters. The [BIC still favors the black hole](results/J061547/models.csv) in both sets, by 19 and 21. Leaving the undetected sulfur lines out of the model narrows the margins to 5 and 8.
 
 ### Where does the fast gas come from?
 
@@ -160,7 +160,7 @@ The red source stays compact in [six Webb filters](results/J061547/sizes.csv). T
 
 Emission lines contribute to that rise. If all of the Hβ and [O III] 4959 Å light belonged to the red source, it would supply up to 101 of the 206 nJy at 2.8 μm. The remaining light still rises by at least 1.8 times.
 
-The source has not faded. Webb imaged the field at 1.5 μm in September 2023 and again in March 2026, 144 days apart in the source’s own time. Measured against a neighboring galaxy, the [brightness ratio](results/J061547/change.csv) is 1.18 ± 0.09. Most supernovae fade substantially over that span. The redder filters, where the source is brightest, have one date each.
+The two epochs show no evidence of fading at 1.5 μm. Webb imaged the field at 1.5 μm in September 2023 and again in March 2026, 144 days apart in the source’s own time. Measured against a neighboring galaxy, the [brightness ratio](results/J061547/change.csv) is 1.17 ± 0.09. Most supernovae fade substantially over that span. The redder filters, where the source is brightest, have one date each.
 
 ### How massive is the black hole?
 

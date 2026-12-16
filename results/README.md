@@ -2,6 +2,10 @@
 
 [Overview](../README.md) · [Evidence](../EVIDENCE.md) · [Inputs](../DATA.md) · [Run the analyses](../README.md#reproduce-the-analyses)
 
+The analysis checks **67 tables**. Chandra provides nine observations of [J094807](#1-j094807) and [J130505](#2-j130505). Both Webb spectra of [J061547](#3-j061547) show broad Hα emission with a [combined width of 1,873 ± 183 km/s](J061547/power.csv).
+
+## Chandra measurements
+
 The [nine visits](combined/visits.csv) and [two source totals](combined/summary.csv) use the same 3″ aperture, 10–25″ background ring and 0.5–7 keV observed band. Each count includes background. The expected background equals the ring count times 9/525. Hard events have energies of at least 2 keV and are included in the total.
 
 | Source | Exposure (ks) | Events | Expected background | Hard events | Inferred 2–4.7 keV power at the galaxy distance |
