@@ -1,4 +1,4 @@
-"""Recompute J094807 and J130505 from archived observations. No network or credentials required."""
+"""Recompute all three candidates from archived observations. No network or credentials required."""
 
 import contextlib
 import hashlib
@@ -163,6 +163,25 @@ def j130505(output):
         )
 
 
+def j061547(output):
+    data = ROOT / "data" / "j061547"
+    with tempfile.TemporaryDirectory() as td:
+        temp = Path(td)
+        for name in ("raw", "match"):
+            shutil.copytree(data / name, temp / name)
+        with (output / "J061547.log").open("w", encoding="utf-8") as log:
+            subprocess.run(
+                [sys.executable, str(ROOT / "analysis" / "j061547" / "run.py")],
+                cwd=temp,
+                stdout=log,
+                check=True,
+            )
+        # Iterative fits can settle at slightly different points on other machines.
+        verify_tables(ROOT / "results" / "J061547", temp / "res", 13, rtol=1e-2)
+        shutil.copytree(temp / "res", output / "J061547", dirs_exist_ok=True)
+        shutil.copyfile(temp / "J061547.png", output / "J061547.png")
+
+
 def main():
     from combined import combine
 
@@ -171,9 +190,10 @@ def main():
     output.mkdir(exist_ok=True)
     j094807(output)
     j130505(output)
+    j061547(output)
     combine(output / "J094807", output, output / "combined")
     verify_tables(ROOT / "results" / "combined", output / "combined", 2)
-    print("All 54 result tables matched. Both figures, logs and tables are in build/.")
+    print("All 67 result tables matched. The figures, logs and tables are in build/.")
 
 
 if __name__ == "__main__":

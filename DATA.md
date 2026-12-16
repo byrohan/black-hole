@@ -1,6 +1,6 @@
 # Data sources and reuse
 
-[Both findings](README.md) · [Evidence](EVIDENCE.md) · [Input checksums](data/sha256.txt)
+[All findings](README.md) · [Evidence](EVIDENCE.md) · [Input checksums](data/sha256.txt)
 
 ## 1. J094807
 
@@ -25,10 +25,20 @@
 
 The analysis also uses NSF NOIRLab Astro Data Lab, NASA/IPAC NED, CDS SIMBAD and VizieR, ESA Gaia and Astropy. The stellar comparisons follow [Lehmer et al. 2016](https://arxiv.org/abs/1604.06461). The absorption approximation follows [Morrison & McCammon 1983](https://ui.adsabs.harvard.edu/abs/1983ApJ...270..119M/abstract).
 
+## 3. J061547
+
+[Archive queries](data/j061547/queries.tsv) · [Earlier identification queries](data/j061547/prior-queries.tsv) · [Comparison lists](data/j061547/match/) · [Reference tables](results/J061547/)
+
+- **Webb spectra.** [Program 4212](https://www.stsci.edu/jwst/science-execution/program-information.html?id=4212) (PI Larry Bradley) observed SPT-CL J0615−5746 with NIRSpec on December 23, 2023. The two [G395H spectra](data/j061547/raw/) are unchanged files from the [DAWN JWST Archive](https://dawn-cph.github.io/dja/), version 4 extractions. [JWST acknowledgment](data/notices/JWST.txt) · [Archive acknowledgment](data/notices/DJA.txt)
+- **Images.** The [cutout file](data/j061547/raw/nircam_cutouts.fits) holds ten Webb and two Hubble filters from the same archive. The figure combines F150W, F277W and F444W with a nonlinear brightness scale.
+- **Brightness in 2023 and 2026.** The [exposure file](data/j061547/raw/f150w_exposures.fits.gz) holds small sections of four F150W exposures from programs 4212 and [6882 (VENUS)](https://doi.org/10.17909/6myr-m048), reorganized into arrays with sky offsets in arcseconds. The query log gives the size and address of each parent exposure. These files use detector units, so the analysis reports only ratios to a neighboring galaxy.
+- **Published samples.** The [comparison list](data/j061547/match/published.csv) keeps the names and positions from [Baccus and Xu](https://arxiv.org/abs/2512.03281), [de Graaff et al.](https://doi.org/10.5281/zenodo.17665942), [Zhang et al.](https://doi.org/10.3847/1538-4365/aebc7f), the [W+26 sample](https://doi.org/10.5281/zenodo.20611335), [Barro et al.](https://github.com/guillermobc/Barro25), [RUBIES](https://doi.org/10.5281/zenodo.16758549), [Ji et al.](https://doi.org/10.5281/zenodo.25094889) and [LRD Watch](https://doi.org/10.5281/zenodo.23062632). The Zenodo records are [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [arXiv list](data/j061547/match/arxiv.csv) holds positions that a script read from paper text. It includes some misread numbers.
+- **Search scope.** The replay starts from the two J061547 spectra. The archive-wide search is outside the replay. Its [census matches](data/j061547/match/search.csv) and its [results for the same observation](data/j061547/match/controls.csv) are included as tables.
+
 ## Files and integrity
 
 For J130505 the original archive queries are recorded in [queries.tsv](data/queries.tsv). The first byte is zero-based. For partial FITS responses the last byte is the first byte plus the byte count minus one. Fetching an entire parent file can be much larger than the included slice. No fresh downloads are needed for the analysis.
 
 The LEMUR archive is listed as `fp_lemur_image.fits` in the retrieval log. Its actual format is ZIP, with SHA-256 `856d6f64341966d2210c9e7c0926ed978d1258ca0c3e003767ffb4f37bfd5450`. Only its three count maps are included. The DESI coadd byte ranges are checked against the arrays in [data/spectrum](data/spectrum/). The 64-bit target ID should be read as an integer or string.
 
-The [analysis](analysis/) regenerates the [result tables](results/) and both figures locally. All data products retain their respective providers’ terms. The contributing observatories and survey teams supplied data and do not endorse this interpretation.
+The [analysis](analysis/) regenerates the [result tables](results/) and all three figures locally. All data products retain their respective providers’ terms. The contributing observatories and survey teams supplied data and do not endorse this interpretation.

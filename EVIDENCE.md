@@ -1,8 +1,8 @@
-# Evidence for two active galactic nuclei
+# Evidence for three active galactic nuclei
 
-[Findings](README.md) · [All nine visits](results/combined/visits.csv) · [Measurement tables](results/) · [Data sources](DATA.md)
+[Findings](README.md) · [All nine Chandra visits](results/combined/visits.csv) · [Measurement tables](results/) · [Data sources](DATA.md)
 
-Both fields contain clear, recurring X-ray sources. We tested whether a massive black hole in each optical galaxy could account for the position, energy and intensity of the emission. The **positions and event counts** come from Chandra. The **luminosities** assume the X-rays traveled the same distance as the corresponding galaxy.
+The first two fields contain clear, recurring X-ray sources. We tested whether a massive black hole in each optical galaxy could account for the position, energy and intensity of the emission. The **positions and event counts** come from Chandra. The **luminosities** assume the X-rays traveled the same distance as the corresponding galaxy. The third source was found in Webb spectra. Its evidence is the **motion of hydrogen**, which we tested against a wind, a supernova and an instrument fault.
 
 ## Discovery 1. J094807
 
@@ -106,16 +106,98 @@ At the DESI redshift, the [2–4.7 keV signal](results/J130505_counts.csv) gives
 
 [Figure](assets/J130505.png) · [Event totals](results/fp_events.csv) · [Full methods, earlier records and alternative explanations](METHODS.md)
 
+## Discovery 3. J061547
+
+A compact red source sits about 0.4″ from a small blue galaxy behind the cluster SPT-CL J0615−5746. Webb program 4212 observed the cluster to study the Cosmic Gems arc and placed slits on this pair on December 23, 2023. The archive graded the redshift and left the reviewer comment blank. The spectra also hold the signature of a massive black hole.
+
+### Fast hydrogen in both exposure sets
+
+We fit every line with slow gas at one shared speed, then added fast gas to the hydrogen lines. The [NIRSpec G395H spectra](data/j061547/raw/) come from two sets of three exposures, 1.2 hours each, through slits centered on the red source and on its companion.
+
+| Archive source | Slow gas, width (km/s) | Fast hydrogen, width (km/s) | Fast Hα flux (10⁻¹⁸ erg cm⁻² s⁻¹) | Significance |
+|---|---:|---:|---:|---:|
+| 3571, centered on the red source | 132 ± 5 | **1,676 ± 288** | 18.97 ± 2.44 | 7.8σ |
+| 3572, centered on the companion | 124 ± 2 | **2,007 ± 238** | 22.06 ± 2.38 | 9.3σ |
+| **Weighted mean** | | **1,873 ± 183** | | |
+
+Widths are full widths at half maximum with the instrument’s blur removed. The uncertainties come from 200 refits with fresh noise. Adding the fast hydrogen lowers the Bayesian information criterion (BIC) by [103 and 134](results/J061547/models.csv). A drop above 10 is conventionally very strong evidence.
+
+The instrument does not produce this signal by itself. [Twelve other spectra](results/J061547/controls.csv) with strong Hα from the same observation went through the same search. Eleven show no fast hydrogen. The oxygen line in the J061547 spectra is brighter than Hα and has a clean base.
+
+[Figure](assets/J061547.png) · [Line measurements](results/J061547/lines.csv) · [Fitting code](analysis/j061547/lines.py)
+
+### Could a wind explain it?
+
+**Gas thrown out of a galaxy normally glows in oxygen as well as hydrogen.** In the slow gas here, the [O III] line at 5007 Å is 2.3 and 2.6 times as bright as Hα. A wind with the same ratio would add a broad oxygen line far above the noise. We fit the oxygen region with the exact speed profile of the fast hydrogen.
+
+| Archive source | Fast [O III] expected from a wind | Fast [O III] measured | Shortfall |
+|---|---:|---:|---:|
+| 3571 | 43.1 | **2.3 ± 1.3** | 7.2σ |
+| 3572 | 57.4 | **3.0 ± 1.4** | 8.6σ |
+
+Fluxes are in 10⁻¹⁸ erg cm⁻² s⁻¹. [Wind test](results/J061547/wind.csv)
+
+Near a black hole the gas is so dense that atoms collide before they can emit [O III]. Hydrogen keeps shining. This is the standard signature of a broad-line region.
+
+A wind with almost no oxygen is harder to exclude. A model that lets the wind choose its own line strengths reaches a slightly lower χ² by using more parameters. The [BIC still favors the black hole](results/J061547/models.csv) in both sets, by 19 and 21. Leaving the undetected sulfur lines out of the model narrows the margins to 5 and 8.
+
+### Where does the fast gas come from?
+
+The two slits also record position. We compared the center of the fast hydrogen with the center of the slow hydrogen at the same wavelength, so the comparison is independent of the telescope pointing.
+
+| Archive source | Offset of the fast gas toward the red source |
+|---|---:|
+| [3571](results/J061547/offsets.csv) | 0.21″ ± 0.03″ |
+| [3572](results/J061547/offsets.csv) | 0.10″ ± 0.02″ |
+
+The recorded telescope nods fix the direction of the slit on the sky. It runs almost exactly along the line from the companion to the red source. **Both offsets point to the red source.** The slow gas belongs to the pair as a whole.
+
+The red source stays compact in [six Webb filters](results/J061547/sizes.csv). The best-fit radius is 0.025″ or less, half of one image pixel. At this distance 0.03″ corresponds to about 600 light-years.
+
+### What kind of source is it?
+
+**It matches the Little Red Dots, a population Webb has found around growing black holes in the early universe.** The source is faint and blue in emitted ultraviolet light. It then brightens by a factor of [3.6](results/J061547/photometry.csv) between 2.1 and 2.8 μm.
+
+Emission lines contribute to that rise. If all of the Hβ and [O III] 4959 Å light belonged to the red source, it would supply up to 101 of the 206 nJy at 2.8 μm. The remaining light still rises by at least 1.8 times.
+
+The source has not faded. Webb imaged the field at 1.5 μm in September 2023 and again in March 2026, 144 days apart in the source’s own time. Measured against a neighboring galaxy, the [brightness ratio](results/J061547/change.csv) is 1.18 ± 0.09. Most supernovae fade substantially over that span. The redder filters, where the source is brightest, have one date each.
+
+### How massive is the black hole?
+
+The luminosity and width of the fast Hα line give a [virial estimate](results/J061547/power.csv). At a luminosity distance of 50,777 Mpc in the Planck18 cosmology, the line carries 5.9 and 6.8 × 10⁴² erg/s in the two sets.
+
+| Calibration | Mass from 3571 | Mass from 3572 |
+|---|---:|---:|
+| [Greene and Ho (2005)](https://arxiv.org/abs/astro-ph/0508335) | 19 million Suns | 21 million Suns |
+| [Reines et al. (2013)](https://arxiv.org/abs/1308.0328) | 31 million Suns | 33 million Suns |
+
+These relations were measured in nearby galaxies and carry a scatter of about a factor of three. Electrons in dense gas can also broaden the line in Little Red Dots. That would lower the mass, possibly by a large factor. The cluster magnifies the source. An isothermal model scaled from the [published Einstein radii](https://arxiv.org/abs/2611.33142) gives about 1.4 times at 108″ from the cluster center, which would lower the mass by 15–20%. The table applies no correction.
+
+### Earlier records of J061547
+
+The galaxy pair, its redshift and its spectra were already public. The proposed identification connects the fast hydrogen to a black hole in the red source. **We found no earlier explicit identification of a black hole here in the records checked.**
+
+- **Published samples.** The position is absent from [eight lists](results/J061547/published.csv), including the [Baccus and Xu census](https://arxiv.org/abs/2512.03281) of 227 objects and the [de Graaff et al. sample](https://doi.org/10.5281/zenodo.17665942) drawn from the same archive. Our search [recovered 151](results/J061547/selection.csv) of the census objects.
+- **The same field.** [LRD Watch](https://doi.org/10.5281/zenodo.23062632) searched this cluster for red sources in images and lists eight candidates within 3′. The nearest is 61″ away. Its catalog omits rejected and tentative objects. The [VENUS census](https://arxiv.org/abs/2611.33142) of lensing clusters describes this field and reports no black hole at this position.
+- **Papers.** A script scanned about 2,230 arXiv papers on Webb spectroscopy and early black holes. The [32,550 positions](data/j061547/match/arxiv.csv) it extracted come no closer than 63″. Two papers could not be read.
+- **Databases.** [SIMBAD and NED](results/J061547/databases.csv) have no entry within 10″ and 5″. The same queries recover the quasar 3C 273.
+
+These searches cannot establish publication priority. Unpublished work and tables outside these records would not appear. The [query records](DATA.md#3-j061547) document their scope.
+
+### What would confirm it?
+
+A deeper Webb spectrum centered on the red source alone would separate its light from the companion. It could detect fast Hβ, which remains [below the noise](results/J061547/wind.csv) here, and test for the absorption often seen in Little Red Dots. X-ray emission remains untested.
+
 ## Target identifiers
 
-| | J094807 | J130505 |
-|---|---|---|
-| Position name | J094807.95−011654.63 | J130505.73−062625.60 |
-| Right ascension, ICRS | 147.03314119° | 196.27388324° |
-| Declination, ICRS | −1.28184115° | −6.44044314° |
-| Galaxy redshift | 0.578570 ± 0.000076 | 0.595881 ± 0.000134 |
-| Spectrum | Sloan DR17 `4258407247967967232` | DESI DR1 target `39627631217349126` |
-| Optical reference | Legacy Surveys DR10 `10995455760532404` | DESI target position |
-| Field target | ACT-CL J0947.9−0120 | NGC 4951 |
+| | J094807 | J130505 | J061547 |
+|---|---|---|---|
+| Position name | J094807.95−011654.63 | J130505.73−062625.60 | J061547.11−574507.38 |
+| Right ascension, ICRS | 147.03314119° | 196.27388324° | 93.946292° |
+| Declination, ICRS | −1.28184115° | −6.44044314° | −57.752049° |
+| Galaxy redshift | 0.578570 ± 0.000076 | 0.595881 ± 0.000134 | 5.2765 ± 0.0001 |
+| Spectrum | Sloan DR17 `4258407247967967232` | DESI DR1 target `39627631217349126` | JWST program 4212, sources `3571` and `3572` |
+| Image reference | Legacy Surveys DR10 `10995455760532404` | DESI target position | DAWN JWST Archive mosaic |
+| Field target | ACT-CL J0947.9−0120 | NGC 4951 | SPT-CL J0615−5746 |
 
-Independent archival analysis, 15–16 December 2026. [Run the code](README.md#reproduce-both-analyses) · [Report an earlier identification or independent measurement](https://github.com/byrohan/black-hole/issues)
+Independent archival analysis, 15–16 December 2026. [Run the code](README.md#reproduce-the-analyses) · [Report an earlier identification or independent measurement](https://github.com/byrohan/black-hole/issues)

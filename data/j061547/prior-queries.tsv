@@ -1,0 +1,16 @@
+bytes	file	url
+195	prior_ned.csv	https://ned.ipac.caltech.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT%20%2A%20FROM%20objdir%20WHERE%20CONTAINS%28POINT%28%27J2000%27%2Cra%2Cdec%29%2CCIRCLE%28%27J2000%27%2C93.946292%2C-57.752049%2C0.0013889%29%29%3D1
+4346	prior_ned_control.csv	https://ned.ipac.caltech.edu/tap/sync?REQUEST=doQuery&LANG=ADQL&FORMAT=csv&QUERY=SELECT%20%2A%20FROM%20objdir%20WHERE%20CONTAINS%28POINT%28%27J2000%27%2Cra%2Cdec%29%2CCIRCLE%28%27J2000%27%2C187.277915%2C2.052388%2C0.0013889%29%29%3D1
+21	prior_simbad.csv	https://simbad.harvard.edu/simbad/sim-tap/sync?request=doQuery&lang=adql&format=csv&query=SELECT%20main_id%2Cra%2Cdec%2Cotype%20FROM%20basic%20WHERE%201%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C93.946292%2C-57.752049%2C0.0027778%29%29
+129	prior_simbad_control.csv	https://simbad.harvard.edu/simbad/sim-tap/sync?request=doQuery&lang=adql&format=csv&query=SELECT%20main_id%2Cra%2Cdec%2Cotype%20FROM%20basic%20WHERE%201%3DCONTAINS%28POINT%28%27ICRS%27%2Cra%2Cdec%29%2CCIRCLE%28%27ICRS%27%2C187.277915%2C2.052388%2C0.0027778%29%29
+167040	deGraaff2025_lrds_withdups_blackbody_eline_fits.fits	https://zenodo.org/api/records/17665942/files/deGraaff2025_lrds_withdups_blackbody_eline_fits.fits/content
+394560	W26_bhstar_dominated_sample_phot_catalog.fits	https://zenodo.org/api/records/20611335/files/W26_bhstar_dominated_sample_phot_catalog.fits/content
+14400	RUBIES-Hviding25-A1-lrds.fits	https://zenodo.org/api/records/16758549/files/RUBIES-Hviding25-A1-lrds.fits/content
+11520	RUBIES-Hviding25-A2-vshape-unresolved.fits	https://zenodo.org/api/records/16758549/files/RUBIES-Hviding25-A2-vshape-unresolved.fits/content
+11520	RUBIES-Hviding25-B1-bl.fits	https://zenodo.org/api/records/16758549/files/RUBIES-Hviding25-B1-bl.fits/content
+48978	LRD_MIR_photometry_v1.0.csv	https://zenodo.org/api/records/25094889/files/LRD_MIR_photometry_v1.0.csv/content
+953280	lrdwatch_dr1.fits	https://zenodo.org/api/records/23062632/files/lrdwatch_dr1.fits/content
+1275840	lrdwatch_dr1_candidates.fits	https://zenodo.org/api/records/23062632/files/lrdwatch_dr1_candidates.fits/content
+90994	apjae7de7t1_mrt.txt	https://content.cld.iop.org/journals/0004-637X/1006/2/165/revision1/apjae7de7t1_mrt.txt
+80247	apjsaebc7ft3_mrt.txt	https://content.cld.iop.org/journals/0067-0049/287/2/71/revision1/apjsaebc7ft3_mrt.txt
+34560	Barro25_LRD_NIRSpec_MBB_properties.fits	https://raw.githubusercontent.com/guillermobc/Barro25/main/Barro25_LRD_NIRSpec_MBB_properties.fits

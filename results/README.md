@@ -1,6 +1,6 @@
 # Measurement tables
 
-[Overview](../README.md) · [Evidence](../EVIDENCE.md) · [Inputs](../DATA.md) · [Run both analyses](../README.md#reproduce-both-analyses)
+[Overview](../README.md) · [Evidence](../EVIDENCE.md) · [Inputs](../DATA.md) · [Run the analyses](../README.md#reproduce-the-analyses)
 
 The [nine visits](combined/visits.csv) and [two source totals](combined/summary.csv) use the same 3″ aperture, 10–25″ background ring and 0.5–7 keV observed band. Each count includes background. The expected background equals the ring count times 9/525. Hard events have energies of at least 2 keV and are included in the total.
 
@@ -41,3 +41,18 @@ The original 14 tables keep their published paths.
 | Does the spectrum identify the host? | [Energy bands](fp_bands.csv), [hardness test](fp_hardness.csv), [optical lines](fp_lines.csv), [X-ray fits](fp_refit.csv), [survey comparison](survey.csv) |
 
 In the aperture table select `obs=all`, `rad=3`, `inner=10`, `outer=25`, `lo=2` and `hi=4.7` for the luminosity used in the summary. Import the long survey identifiers as strings or 64-bit integers to preserve every digit.
+
+## 3. J061547
+
+[13 tables](J061547/) · [Analysis code](../analysis/j061547/) · [Webb image and line profiles](../assets/J061547.png)
+
+| Question | Measurements |
+|---|---|
+| How fast is the hydrogen? | [Line fits](J061547/lines.csv), [model comparison](J061547/models.csv) |
+| Could a wind explain it? | [Oxygen and Hβ limits](J061547/wind.csv), [other spectra from the same observation](J061547/controls.csv) |
+| Where does the fast gas come from? | [Offsets along the slit](J061547/offsets.csv) |
+| What kind of source is it? | [Brightness by filter](J061547/photometry.csv), [size](J061547/sizes.csv), [2023 and 2026 exposures](J061547/brightness.csv), [change](J061547/change.csv) |
+| How massive is the black hole? | [Line luminosity and mass](J061547/power.csv) |
+| Was it already identified? | [Published samples](J061547/published.csv), [databases](J061547/databases.csv), [census recovery](J061547/selection.csv) |
+
+The `source` column gives the archive number of each exposure set. Widths are full widths at half maximum in km/s. Line fluxes are in 10⁻¹⁸ erg cm⁻² s⁻¹, filter brightness is in nJy and masses are base-10 logarithms in solar masses. In the model table, the setup `without sulfur` leaves out the undetected sulfur lines. Brightness counts are in detector units.

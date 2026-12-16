@@ -1,0 +1,11 @@
+source,entries,nearest_arcsec,within_3_arcmin,link
+Baccus & Xu 2026,227,143374.62392358837,0,https://arxiv.org/abs/2512.03281
+de Graaff et al.,134,143433.84000519093,0,https://doi.org/10.5281/zenodo.17665942
+Zhang et al. 2026,357,61321.94091228789,0,https://doi.org/10.3847/1538-4365/aebc7f
+W+26 sample,241,55159.63545058649,0,https://doi.org/10.5281/zenodo.20611335
+Barro et al.,118,148302.42664918568,0,https://github.com/guillermobc/Barro25
+RUBIES,123,250764.96695270896,0,https://doi.org/10.5281/zenodo.16758549
+Ji et al.,87,148328.16706350853,0,https://doi.org/10.5281/zenodo.25094889
+"LRD Watch, matched",448,55159.631276563065,0,https://doi.org/10.5281/zenodo.23062632
+"LRD Watch, candidates",857,60.9188745695485,8,https://doi.org/10.5281/zenodo.23062632
+Positions parsed from arXiv papers,32550,63.46276899197614,67,https://arxiv.org/abs/2507.18705

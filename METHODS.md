@@ -1,6 +1,6 @@
 # How the J130505 identification was tested
 
-[Both findings](README.md) · [J094807 methods](EVIDENCE.md#discovery-1-j094807) · [Data sources](DATA.md) · [Python analysis](analysis/) · [Numerical results](results/)
+[All findings](README.md) · [J094807 methods](EVIDENCE.md#discovery-1-j094807) · [J061547 methods](EVIDENCE.md#discovery-3-j061547) · [Data sources](DATA.md) · [Python analysis](analysis/) · [Numerical results](results/)
 
 ## 1. Where the signal comes from
 

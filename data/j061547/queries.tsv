@@ -1,0 +1,8 @@
+bytes	file	url
+4219200	spt0615-v4_g395h-f290lp_4212_3571.spec.fits	https://s3.amazonaws.com/msaexp-nirspec/extractions/spt0615-v4/spt0615-v4_g395h-f290lp_4212_3571.spec.fits
+4219200	spt0615-v4_g395h-f290lp_4212_3572.spec.fits	https://s3.amazonaws.com/msaexp-nirspec/extractions/spt0615-v4/spt0615-v4_g395h-f290lp_4212_3572.spec.fits
+2024640	nircam_cutouts.fits	https://grizli-cutout.herokuapp.com/thumb?size=5&output=fits&filters=f090w-clear,f115w-clear,f150w-clear,f200w-clear,f210m-clear,f277w-clear,f300m-clear,f356w-clear,f410m-clear,f444w-clear,f606w,f814w&coord=93.94620,-57.75201
+125976960	jw06882056001_03101_00003_nrcb4_rate.fits	https://s3.amazonaws.com/grizli-v2/HST/Pipeline/j061548m5745_sj0615-5746-6882-f150w_00056/Prep/jw06882056001_03101_00003_nrcb4_rate.fits
+125976960	jw06882056001_03101_00004_nrcb4_rate.fits	https://s3.amazonaws.com/grizli-v2/HST/Pipeline/j061548m5745_sj0615-5746-6882-f150w_00056/Prep/jw06882056001_03101_00004_nrcb4_rate.fits
+125976960	jw04212001001_03105_00001_nrca4_rate.fits	https://s3.amazonaws.com/grizli-v2/HST/Pipeline/j061548m5745_spt-cl-j0615-5746-f150w_00024/Prep/jw04212001001_03105_00001_nrca4_rate.fits
+125976960	jw04212001001_03105_00002_nrca4_rate.fits	https://s3.amazonaws.com/grizli-v2/HST/Pipeline/j061548m5745_spt-cl-j0615-5746-f150w_00024/Prep/jw04212001001_03105_00002_nrca4_rate.fits
